@@ -232,7 +232,7 @@ export const cleanToken = (token: string) => {
 
 const getPhantimalBaseUnlock = (slot: number) => {
   let baseUnlock = 'Level 1';
-  if (1 in PhantimalSkillUnlocks[slot]) {
+  if (PhantimalSkillUnlocks[slot] && 1 in PhantimalSkillUnlocks[slot]) {
     baseUnlock = `Level ${PhantimalSkillUnlocks[slot][1]}`;
   }
 

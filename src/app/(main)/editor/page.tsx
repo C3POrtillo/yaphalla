@@ -10,11 +10,10 @@ import { filterPairs } from '@/components/ascension-card/utils';
 import Container from '@/components/container/Container';
 import FormationEditor from '@/components/formation/FormationEditor';
 import { FormationProvider } from '@/components/formation/FormationProvider';
-import { generateCookies } from '@/components/formation/utils';
 import Button from '@/components/inputs/button/Button';
 import Toggle from '@/components/inputs/toggle/Toggle';
 import { ArtifactSet } from '@/utils/types';
-import { compareStrings, getCookie, joinStrings, setCookie } from '@/utils/utils';
+import { compareStrings, generateCookies, getCookie, joinStrings, setCookie } from '@/utils/utils';
 
 const maxTeams = 15;
 

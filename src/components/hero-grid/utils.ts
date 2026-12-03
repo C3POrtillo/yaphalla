@@ -1,5 +1,5 @@
 import type { UnitDivData } from '@/components/hero-grid/types';
-import type { Phantimal } from '@/utils/types';
+import type { Hero, Phantimal } from '@/utils/types';
 
 import {
   ArtifactHeroes,
@@ -12,7 +12,7 @@ import {
 } from '@/utils/types';
 import { compareStrings } from '@/utils/utils';
 
-const getRowCount = ({ isXxxlScreen, isXxlScreen, isXlScreen, isMdScreen }: Record<string, boolean>) => {
+export const getRowCount = ({ isXxxlScreen, isXxlScreen, isXlScreen, isMdScreen }: Record<string, boolean>) => {
   if (isXxxlScreen) {
     return 16;
   }
@@ -47,20 +47,20 @@ export const SeasonalPhantimals = (() =>
     );
   }))();
 
-export const getFormattedUnits = (mediaQueries: Record<string, boolean>, variant = 0) => {
-  const data = (() => {
-    switch (variant) {
-      case 3:
-        return [...HexHeroes, ...DevHeroes];
-      case 2:
-        return ArtifactHeroes;
-      case 1:
-        return [...OtherHeroes, ...SeasonalPhantimals];
-      default:
-        return [...SortedHeroes, ...SeasonalPhantimals];
-    }
-  })();
+export const getUnits = (variant = 0): Hero[] => {
+  switch (variant) {
+    case 3:
+      return [...HexHeroes, ...DevHeroes];
+    case 2:
+      return ArtifactHeroes;
+    case 1:
+      return [...OtherHeroes, ...SeasonalPhantimals];
+    default:
+      return [...SortedHeroes, ...SeasonalPhantimals];
+  }
+};
 
+export const getFormattedUnits = (mediaQueries: Record<string, boolean>, data: Hero[]) => {
   const result: UnitDivData[] = [];
   const length = getRowCount(mediaQueries);
   let index = 0;

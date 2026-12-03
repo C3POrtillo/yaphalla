@@ -5,8 +5,7 @@ import type { Ascension } from '@/utils/types';
 import type { Dispatch, FC, PropsWithChildren, SetStateAction } from 'react';
 
 import { enableExWeapon, forceExWeapon } from '@/components/ascension-card/utils';
-import { generateCookies } from '@/components/formation/utils';
-import { compareStrings, getCookie, setCookie } from '@/utils/utils';
+import { compareStrings, generateCookies, getCookie, setCookie } from '@/utils/utils';
 
 interface HeroDataProviderProps extends PropsWithChildren {
   id: number;

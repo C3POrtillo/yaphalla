@@ -9,7 +9,7 @@ import {
   TileLayout,
 } from '@/components/formation/types';
 import { Artifacts, CurrentSeason, HeroPairs, IgnoreTalents, PairSet, UnitsByTalent } from '@/utils/types';
-import { compareStrings, generateCookie, sortData } from '@/utils/utils';
+import { compareStrings, sortData } from '@/utils/utils';
 
 export const getRelativeTileLabels = (tiles: number[]) => {
   const player = [] as number[];
@@ -218,19 +218,3 @@ export const getArtifacts = (i: number) => {
       return Artifacts[CurrentSeason];
   }
 };
-
-const parseValue = (value: number | boolean | string | undefined) => {
-  switch (typeof value) {
-    case 'undefined':
-      return 'undefined';
-    case 'boolean':
-      return value ? '1' : '0';
-    default:
-      return value;
-  }
-};
-
-export const generateCookies = (
-  data: Record<string, number | boolean | string | BaseHexes | undefined>,
-  id: number | string,
-) => Object.entries(data).map(([key, value]) => generateCookie(`${id}-${key}`, parseValue(value)));

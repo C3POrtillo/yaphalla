@@ -7,10 +7,10 @@ import type { BaseHexes, ImagePath, Phantimal, Talents } from '@/utils/types';
 import type { Dispatch, DragEvent, FC, PropsWithChildren, SetStateAction } from 'react';
 
 import { AlwaysShowStates, ArenaPresets } from '@/components/formation/types';
-import { countUnits, determineFaction, generateCookies } from '@/components/formation/utils';
+import { countUnits, determineFaction } from '@/components/formation/utils';
 import { getPath } from '@/components/hex-tiles/utils';
 import { CurrentSeason, PhantimalSet, Phantimals } from '@/utils/types';
-import { compareStrings, getCookie, setCookie } from '@/utils/utils';
+import { compareStrings, generateCookies, getCookie, setCookie } from '@/utils/utils';
 
 interface FormationProviderProps extends PropsWithChildren {
   id: number;

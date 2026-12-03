@@ -126,7 +126,7 @@ const Mauler = {
 
 const Graveborn = {
   Tank: ['Callan', 'Daimon', 'Karma', 'Thoran'],
-  Support: ['Isabella', 'Ludovic', 'Niru'],
+  Support: ['Isabella', 'Ludovic', 'Niru', 'Tephesia'],
   Marksman: ['Bonnie', 'Cecia', 'Nerion', 'Senea'],
   Mage: ['Carolina', 'Eryndor', 'Shemira', 'Viperian'],
   Rogue: ['Baden', 'Nara', 'Salazer', 'Silvina', 'Shadewing'],

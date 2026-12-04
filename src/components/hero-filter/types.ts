@@ -25,6 +25,7 @@ export const Aliases = {
   'Lily May': ['lm'],
   Phraesto: phraesto,
   'Phraesto Clone': phraesto,
+  Rolan: ['Roland'],
   Salazer: ['salezar'],
   Shakir: dog,
   Talene: ['kfc', 'fried', 'chicken'],

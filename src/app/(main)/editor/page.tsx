@@ -10,11 +10,10 @@ import { filterPairs } from '@/components/ascension-card/utils';
 import Container from '@/components/container/Container';
 import FormationEditor from '@/components/formation/FormationEditor';
 import { FormationProvider } from '@/components/formation/FormationProvider';
-import { generateCookies } from '@/components/formation/utils';
 import Button from '@/components/inputs/button/Button';
 import Toggle from '@/components/inputs/toggle/Toggle';
 import { ArtifactSet } from '@/utils/types';
-import { compareStrings, getCookie, joinStrings, setCookie } from '@/utils/utils';
+import { compareStrings, generateCookies, getCookie, joinStrings, setCookie } from '@/utils/utils';
 
 const maxTeams = 15;
 
@@ -40,11 +39,12 @@ const Index: FC = () => {
     },
   ];
   const isFormation = tab === 0;
+  const isAscension = tab === 1;
   const teamButtons = teams.map((_, i) => (
     <Fragment key={i}>
       <Button
         onClick={() => {
-          if (isFormation) {
+          if (!isAscension) {
             setTeamIndex(i);
           } else {
             const target = document.getElementById(`team-${i}`);
@@ -58,10 +58,10 @@ const Index: FC = () => {
         }}
         className="flex grow justify-center"
         hierarchy="tertiary"
-        selected={isFormation && teamIndex === i}
+        selected={!isAscension && teamIndex === i}
         size="sm"
         hasActiveBorder
-        disabled={tab !== 0}
+        disabled={isAscension}
       >
         {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
       </Button>

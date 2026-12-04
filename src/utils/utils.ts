@@ -162,6 +162,20 @@ export const setCookie = (cookie: Cookie) => {
   document.cookie = cookie;
 };
 
+const parseValue = (value: number | boolean | string | undefined) => {
+  switch (typeof value) {
+    case 'undefined':
+      return 'undefined';
+    case 'boolean':
+      return value ? '1' : '0';
+    default:
+      return value;
+  }
+};
+
+export const generateCookies = (data: Record<string, number | boolean | string | undefined>, id: number | string) =>
+  Object.entries(data).map(([key, value]) => generateCookie(`${id}-${key}`, parseValue(value)));
+
 const ignore = /of|the/g;
 
 const splitNameAndCapitalize = (name: string, character: string) =>

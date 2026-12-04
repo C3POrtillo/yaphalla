@@ -375,7 +375,7 @@
     @apply p-2 rounded-lg shadow-sm shadow-black;
   }
   .container-primary {
-    @apply bg-primary-950/80 border-1 border-primary-900;
+    @apply bg-primary-950/80 border-1 border-primary-900 backdrop-blur-md;
   }
   .container-secondary {
     @apply bg-primary-700/80;

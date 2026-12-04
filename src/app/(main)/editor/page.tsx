@@ -7,6 +7,7 @@ import type { Dispatch, FC, SetStateAction } from 'react';
 
 import EditorAscension from '@/components/ascension-card/EditorAscension';
 import { filterPairs } from '@/components/ascension-card/utils';
+import BenchmarkEditor from '@/components/benchmark/BenchmarkEditor';
 import Container from '@/components/container/Container';
 import FormationEditor from '@/components/formation/FormationEditor';
 import { FormationProvider } from '@/components/formation/FormationProvider';
@@ -54,12 +55,11 @@ const Index: FC = () => {
             if (!isAscension) {
               setTeamIndex(i);
             } else {
-              const target = document.getElementById(`team-${i}`);
+              const target = document.getElementById(`team-${i + 1}`);
               if (!target) {
                 return;
               }
-
-              const top = target.getBoundingClientRect().top + window.scrollY + 264;
+              const top = target.getBoundingClientRect().top + window.scrollY - 236;
               window.scrollTo({ top, behavior: 'smooth' });
             }
           }}
@@ -68,7 +68,7 @@ const Index: FC = () => {
           selected={isSelected}
           size="sm"
           hasActiveBorder
-          disabled={isAscension}
+          // disabled={isAscension}
         >
           {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
         </Button>
@@ -91,6 +91,7 @@ const Index: FC = () => {
         {...props}
       >
         {isFormation && <FormationEditor />}
+        {isBenchmark && <BenchmarkEditor />}
       </FormationProvider>
     );
   });
@@ -158,7 +159,7 @@ const Index: FC = () => {
 
   return (
     <>
-      <Container className="min-w-full p-2 pb-0">
+      <Container className={joinStrings('min-w-full p-2 pb-0', isAscension && 'sticky top-18 z-100')}>
         <div className="flex flex-col gap-2 items-center min-w-2/3 @2xl:w-full 2xl:w-fit">
           <div className="flex flex-col w-full justify-between gap-2 xl:flex-row">
             <div className="container-primary flex flex-row gap-2">
@@ -213,9 +214,9 @@ const Index: FC = () => {
         </div>
       </Container>
       {formations}
-      <div className={joinStrings('mt-2 flex flex-col gap-4 max-w-11/12', isFormation && 'hidden')}>
+      <Container className={joinStrings('mt-2 flex flex-col gap-4 max-w-11/12 w-fit', !isAscension && 'hidden')}>
         {ascensionEditor}
-      </div>
+      </Container>
     </>
   );
 };

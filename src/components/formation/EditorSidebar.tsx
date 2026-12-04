@@ -14,7 +14,12 @@ import Button from '@/components/inputs/button/Button';
 import Toggle from '@/components/inputs/toggle/Toggle';
 import { compareStrings, isDevMode } from '@/utils/utils';
 
-const EditorSidebar: FC = () => {
+interface EditorSidebarProps {
+  variant?: 'formation' | 'benchmark';
+}
+
+const EditorSidebar: FC<EditorSidebarProps> = ({ variant = 'formation' }) => {
+  const isBenchmark = !compareStrings(variant, 'benchmark');
   const {
     drawType,
     setCurrentTile,
@@ -100,7 +105,7 @@ const EditorSidebar: FC = () => {
   ).filter(item => !!item);
 
   const subMenuProps = [
-    {
+    !isBenchmark && {
       label: 'Arena Presets',
       onClick: () => {
         setModalActive(true);
@@ -140,42 +145,6 @@ const EditorSidebar: FC = () => {
   ] as const;
 
   const advancedOptions = [
-    // <div key="Double Artifacts" className="container-primary w-full flex flex-col gap-2 items-center">
-    //   <Button
-    //     size="sm"
-    //     className="w-full flex items-center justify-center"
-    //     onClick={() => {
-    //       setDrawType(1);
-    //       setEditArena(false);
-    //       setNumber(true);
-    //       setEnemy(true);
-    //       setEmpty(true);
-    //       setPreset('Double Artifacts');
-    //       setUnits({
-    //         39: { unit: 'Yaphalla Cat Hex', type: 100 },
-    //       });
-    //       setTileData(DoubleArtifacts as unknown as number[]);
-    //     }}
-    //     hierarchy="warning"
-    //     hasActiveBorder
-    //     tooltip={
-    //       <p className="text-sm">
-    //         <span className="text-red-500">Warning:</span>
-    //         {' Strictly for Arena 1. Do not use for PVP.\n'}
-    //         Extra {spanArtifact}
-    //         {' and '}
-    //         {spanLogo}
-    //         {' tiles cannot be readded but\ncan be replaced with a '}
-    //         {spanPlayer}, {spanEnemy}, {spanBreakable}
-    //         {',\n'}
-    //         {spanUnbreakable} tile
-    //       </p>
-    //     }
-    //     solidTooltip
-    //   >
-    //     Double Artifact Arena 1
-    //   </Button>
-    // </div>,
     isDevTiles && (
       <div key="Logo Buttons" className="container-primary w-full flex flex-col gap-2 items-center">
         {<h2 className="w-full text-center text-base pb-1 border-b-2 border-primary-750 lg:text-lg">Logo</h2>}
@@ -209,20 +178,27 @@ const EditorSidebar: FC = () => {
     <div key="Tab Buttons" className="container-primary w-full flex flex-col gap-2 items-center">
       {/* {<h2 className="w-full text-center text-base pb-1 border-b-2 border-primary-750 lg:text-lg">Menu Tab</h2>} */}
       <div className="inset-black w-full flex flex-col gap-2">
-        {subMenuProps.map(({ onClick, label, ...props }) => (
-          <Button
-            key={label}
-            className="w-full"
-            size="sm"
-            onClick={onClick}
-            // selected={subMenu === i}
-            // hasActiveBorder
-            hierarchy="tertiary"
-            {...props}
-          >
-            {label}
-          </Button>
-        ))}
+        {subMenuProps.filter(Boolean).map(menuProps => {
+          if (!menuProps) {
+            return;
+          }
+          const { onClick, label, ...props } = menuProps;
+
+          return (
+            <Button
+              key={label}
+              className="w-full"
+              size="sm"
+              onClick={onClick}
+              // selected={subMenu === i}
+              // hasActiveBorder
+              hierarchy="tertiary"
+              {...props}
+            >
+              {label}
+            </Button>
+          );
+        })}
       </div>
     </div>,
   ];
@@ -241,24 +217,25 @@ const EditorSidebar: FC = () => {
 
   return (
     <div className="flex size-full flex-col items-center justify-start gap-2 self-start sm:w-fit sm:flex-col 2xl:w-52">
-      <div className="container-primary w-full flex flex-col gap-2 items-center">
-        <div className="w-full flex flex-row gap-2">
-          {tabProps.map(({ label, ...props }, i) => (
-            <Button
-              key={label}
-              className="w-full flex items-center justify-center"
-              size="sm"
-              selected={tab === i}
-              hasActiveBorder
-              solidTooltip
-              onClick={() => setTab(i)}
-              {...props}
-            >
-              {label}
-            </Button>
-          ))}
-        </div>
-        {/* {tab === 1 && (
+      {!isBenchmark && (
+        <div className="container-primary w-full flex flex-col gap-2 items-center z-10">
+          <div className="w-full flex flex-row gap-2">
+            {tabProps.map(({ label, ...props }, i) => (
+              <Button
+                key={label}
+                className="w-full flex items-center justify-center"
+                size="sm"
+                selected={tab === i}
+                hasActiveBorder
+                solidTooltip
+                onClick={() => setTab(i)}
+                {...props}
+              >
+                {label}
+              </Button>
+            ))}
+          </div>
+          {/* {tab === 1 && (
           <Toggle
             className="w-full"
             variant="switch"
@@ -270,21 +247,22 @@ const EditorSidebar: FC = () => {
             defaultChecked={background}
           />
         )} */}
-        {isDevTiles && (
-          <Toggle
-            className="w-full"
-            variant="switch"
-            value="Hide Logo"
-            onChange={e => {
-              setHideLogo(e.target.checked);
-            }}
-            defaultChecked={hideLogo}
-          />
-        )}
-      </div>
+          {isDevTiles && (
+            <Toggle
+              className="w-full"
+              variant="switch"
+              value="Hide Logo"
+              onChange={e => {
+                setHideLogo(e.target.checked);
+              }}
+              defaultChecked={hideLogo}
+            />
+          )}
+        </div>
+      )}
       <div className="flex w-full flex-col gap-2 items-center">
-        {tab === 0 && <ArtifactGrid />}
-        {tab === 1 && <div className="w-full flex flex-col gap-2 items-center">{options}</div>}
+        {(tab === 0 || isBenchmark) && <ArtifactGrid />}
+        {tab === 1 && !isBenchmark && <div className="w-full flex flex-col gap-2 items-center">{options}</div>}
         <div className="w-full flex flex-col gap-2 items-center">{advancedOptions}</div>
       </div>
     </div>

@@ -37,39 +37,47 @@ const Index: FC = () => {
       label: 'Ascensions',
       disabled: !allUnits.size,
     },
+    {
+      label: 'Benchmarks',
+    },
   ];
   const isFormation = tab === 0;
   const isAscension = tab === 1;
-  const teamButtons = teams.map((_, i) => (
-    <Fragment key={i}>
-      <Button
-        onClick={() => {
-          if (!isAscension) {
-            setTeamIndex(i);
-          } else {
-            const target = document.getElementById(`team-${i}`);
-            if (!target) {
-              return;
-            }
+  const isBenchmark = tab === 2;
+  const teamButtons = teams.map((_, i) => {
+    const isSelected = !isAscension && teamIndex === i;
 
-            const top = target.getBoundingClientRect().top + window.scrollY + 264;
-            window.scrollTo({ top, behavior: 'smooth' });
-          }
-        }}
-        className="flex grow justify-center"
-        hierarchy="tertiary"
-        selected={!isAscension && teamIndex === i}
-        size="sm"
-        hasActiveBorder
-        disabled={isAscension}
-      >
-        {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
-      </Button>
-      {(i - 4) % 5 === 0 && i < maxTeams - 1 && (
-        <hr key={`${i}-divider`} className="hidden h-full border-x-1 border-primary-750 2xl:block" />
-      )}
-    </Fragment>
-  ));
+    return (
+      <Fragment key={i}>
+        <Button
+          onClick={() => {
+            if (!isAscension) {
+              setTeamIndex(i);
+            } else {
+              const target = document.getElementById(`team-${i}`);
+              if (!target) {
+                return;
+              }
+
+              const top = target.getBoundingClientRect().top + window.scrollY + 264;
+              window.scrollTo({ top, behavior: 'smooth' });
+            }
+          }}
+          className="flex grow justify-center"
+          hierarchy="tertiary"
+          selected={isSelected}
+          size="sm"
+          hasActiveBorder
+          disabled={isAscension}
+        >
+          {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
+        </Button>
+        {(i - 4) % 5 === 0 && i < maxTeams - 1 && (
+          <hr key={`${i}-divider`} className="hidden h-full border-x-1 border-primary-750 2xl:block" />
+        )}
+      </Fragment>
+    );
+  });
   const formations = teams.map(({ units, ...props }, i) => {
     const teamSet = new Set(Object.values(units).map(({ unit }) => unit));
 
@@ -205,7 +213,9 @@ const Index: FC = () => {
         </div>
       </Container>
       {formations}
-      <div className={joinStrings('mt-2 flex flex-col gap-4', isFormation && 'hidden')}>{ascensionEditor}</div>
+      <div className={joinStrings('mt-2 flex flex-col gap-4 max-w-11/12', isFormation && 'hidden')}>
+        {ascensionEditor}
+      </div>
     </>
   );
 };

@@ -55,7 +55,7 @@ const HeroButtons: FC<HeroButtonProps> = ({
           filterFaction === undefined && filterClass === undefined
             ? validSearch
             : (matchesFaction && matchesClass) || (!!regexSearch && validSearch);
-        
+
         return isValid;
       })
       .sort((a, b) => {

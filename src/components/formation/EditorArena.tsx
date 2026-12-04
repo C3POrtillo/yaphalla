@@ -14,6 +14,7 @@ import { AlwaysShowStates, ObstacleStates, TileIndexToPosition } from '@/compone
 import { getIsTopRight, getRelativeTileLabels, processTileData } from '@/components/formation/utils';
 import ButtonTile from '@/components/hex-tiles/ButtonTile';
 // import Text from '@/components/inputs/text/Text';
+import Logo from '@/components/hex-tiles/Logo';
 import { compareStrings, getImageURL, joinStrings } from '@/utils/utils';
 
 interface EditorArena {
@@ -156,7 +157,12 @@ const EditorArena: FC<EditorArena> = ({
           hideEnemy && hideEmpty && isTopRight ? reverse : offset,
         )}
       >
-        {isLast && <ButtonArtifact index={0} label="A1" logo={isTopRight ? 'dog' : logo} {...getArtifactProps()} />}
+        {isLast && (
+          <>
+            <ButtonArtifact index={0} label="A1" {...getArtifactProps()} />
+            <Logo logo={isTopRight ? 'dog' : logo} hideLogo={hideLogo} />
+          </>
+        )}
         {tiles.map((tile, relativeIndex) => {
           const { state, index } = tile;
           const omitHex = shouldOmitHex(state, relativeIndex, tiles);
@@ -201,7 +207,10 @@ const EditorArena: FC<EditorArena> = ({
           );
         })}
         {isFirst && (
-          <ButtonArtifact index={1} label="A2" logo={(isTopRight && logo) || 'cat'} {...getArtifactProps()} isReverse />
+          <>
+            <Logo logo={(isTopRight && logo) || 'cat'} hideLogo={hideLogo} />
+            <ButtonArtifact index={1} label="A2" {...getArtifactProps()} />
+          </>
         )}
       </div>
     );

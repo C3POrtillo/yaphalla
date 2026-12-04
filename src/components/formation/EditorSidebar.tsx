@@ -132,7 +132,7 @@ const EditorSidebar: FC = () => {
         >
           <div className="flex flex-row gap-2 items-center">
             <HexImage {...getDrawImage(label, !!background)} size="2xs" disabledOverlay={selected} />
-            <span>{label}</span>
+            <span className="text-base">{label}</span>
           </div>
         </Button>
       )),
@@ -240,7 +240,7 @@ const EditorSidebar: FC = () => {
   );
 
   return (
-    <div className="flex size-full flex-col items-center justify-start gap-2 self-start sm:w-fit sm:flex-col 2xl:w-64">
+    <div className="flex size-full flex-col items-center justify-start gap-2 self-start sm:w-fit sm:flex-col 2xl:w-52">
       <div className="container-primary w-full flex flex-col gap-2 items-center">
         <div className="w-full flex flex-row gap-2">
           {tabProps.map(({ label, ...props }, i) => (

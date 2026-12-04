@@ -53,7 +53,7 @@ const SelectArtifact: FC = () => {
                 disabled
                 // disabledOverlay={disabled}
               />
-              <p className="text-lg">{artifact}</p>
+              <p className="text-base">{artifact}</p>
             </div>
           </Button>
         </div>

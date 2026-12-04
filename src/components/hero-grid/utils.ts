@@ -17,7 +17,7 @@ export const getRowCount = ({ isXxxlScreen, isXxlScreen, isXlScreen, isMdScreen 
     return 16;
   }
   if (isXxlScreen) {
-    return 10;
+    return 12;
   }
   if (isXlScreen) {
     return 8;
@@ -62,7 +62,7 @@ export const getUnits = (variant = 0): Hero[] => {
 
 export const getFormattedUnits = (mediaQueries: Record<string, boolean>, data: Hero[]) => {
   const result: UnitDivData[] = [];
-  const length = getRowCount(mediaQueries);
+  const baseLength = getRowCount(mediaQueries);
   let index = 0;
   let rowParity = 1;
 
@@ -70,6 +70,7 @@ export const getFormattedUnits = (mediaQueries: Record<string, boolean>, data: H
     if (index >= data.length) {
       break;
     }
+    const length = baseLength + (rowParity === 1 ? 0 : -1);
     const tiles = data.slice(index, index + length);
     result.push({ offset: rowParity > 0 ? '' : 'pl-8', tiles });
     rowParity *= -1;

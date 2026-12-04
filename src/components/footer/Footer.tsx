@@ -24,7 +24,7 @@ const Footer: FC = () => (
           <span>{discordNames.map(name => name)}</span>
         </span>
         <span className="border-1 border-white" />
-        <span className="text-xs whitespace-pre-wrap text-wrap">© 2025 Yaphalla</span>
+        <span className="text-xs whitespace-pre-wrap text-wrap">© {new Date().getFullYear()} Yaphalla</span>
       </div>
       <p className="text-xs w-full whitespace-pre-wrap text-wrap">
         Yaphalla is not endorsed or affiliated with Lilith Games, any of its subsidaries/affiliates, or other

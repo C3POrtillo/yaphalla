@@ -4,6 +4,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'AFK Journey';
+  src: url('/fonts/afk_journey.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+
 @theme {
   --breakpoint-xs: 525px;
   --breakpoint-3xl: 1920px;
@@ -65,6 +74,7 @@
   --color-supreme-400: #E67E22;
   --font-lato: 'Lato', sans-serif;
   --font-langar: 'Langar', cursive;
+  --font-afk-journey: 'AFK Journey', sans-serif;
 }
 
 @layer base {
@@ -454,3 +464,4 @@
     aspect-ratio: 180 / 248;
   }
 }
+

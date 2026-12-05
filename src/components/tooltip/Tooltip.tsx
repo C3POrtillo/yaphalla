@@ -5,7 +5,7 @@ import type { FC, PropsWithChildren } from 'react';
 
 import { joinStrings } from '@/utils/utils';
 
-interface TooltipProps extends PropsWithChildren {
+export interface TooltipProps extends PropsWithChildren {
   className?: string;
   pointerEvents?: boolean;
   preWrapText?: boolean;

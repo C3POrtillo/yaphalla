@@ -85,7 +85,7 @@ const CardSkill: FC<CardSkillProps> = ({
         {isFull ? (
           <ParserSkill hero={hero} hasLine={!!Levels?.length} {...props} DisplaySlot={slot} />
         ) : (
-          <p className="flex flex-col my-1 input-secondary size-sm !cursor-auto !text-white text-base lg:text-lg">
+          <p className="flex flex-col my-1 input-secondary size-sm !cursor-auto !text-white text-base">
             {SimpleDescription}
           </p>
         )}

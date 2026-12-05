@@ -72,6 +72,11 @@
   --color-legendary-400: #FF5B55;
   --color-mythic-400: #A3F1EF;
   --color-supreme-400: #E67E22;
+  --color-supreme: #76583B;
+  --color-paragon-1: #87517F;
+  --color-paragon-2: #897F49;
+  --color-paragon-3: #7A4848;
+  --color-paragon-4: #546A77;
   --font-lato: 'Lato', sans-serif;
   --font-langar: 'Langar', cursive;
   --font-afk-journey: 'AFK Journey', sans-serif;
@@ -133,6 +138,39 @@
       @apply bg-gradient-to-br from-(--celestial-300) via-(--hypogean-800) to-neutral-950;
     }
   }
+  .benchmark {
+    @apply rounded-tl-2xl rounded-br-2xl;
+  }
+  .resonance {
+    @apply rounded-tl-xl rounded-br-xl;
+  }
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"]{
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+  .benchmark::placeholder {
+    @apply text-sm pl-0 flex;
+  }
+  .benchmark.supreme {
+    @apply bg-supreme/40;
+  }
+  .benchmark.paragon-1 {
+    @apply bg-paragon-1/40;
+  }
+  .benchmark.paragon-2 {
+    @apply bg-paragon-2/40;
+  }
+  .benchmark.paragon-3 {
+    @apply bg-paragon-3/40;
+  }
+  .benchmark.paragon-4 {
+    @apply bg-paragon-4/40;
+  }
   .logo {
     @apply h-12;
     aspect-ratio: 1735 / 577;
@@ -161,7 +199,9 @@
     --webkit-transition: ease-in-out .1s;
     transition-propery: all;
   }
-  .hex-overlay:hover::after, .drag-overlay::after {
+  .hex-overlay:hover::after,
+  .group:hover .hex-overlay::after,
+  .drag-overlay::after {
     @apply bg-white opacity-20;
   }
   .disabled-overlay::after {

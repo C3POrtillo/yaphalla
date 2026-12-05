@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import type { Dispatch, FC, InputHTMLAttributes, SetStateAction } from 'react';
 
-import { joinStrings, kebabCase } from '@/utils/utils';
+import { compareStrings, joinStrings, kebabCase } from '@/utils/utils';
 
 type Options = {
   [key: string]: string[] | boolean | string;
@@ -17,6 +17,7 @@ interface TextProps extends InputHTMLAttributes<HTMLInputElement> {
   hideLabel?: boolean;
   labelClassName?: string;
   debouceTime?: number;
+  variant?: 'inset' | 'transparent';
 }
 
 const Text: FC<TextProps> = ({
@@ -34,10 +35,13 @@ const Text: FC<TextProps> = ({
   placeholder,
   debouceTime = 250,
   children,
+  variant = 'inset',
+  maxLength,
   ...props
 }) => {
   const [isValid, setValid] = useState<boolean>(validate?.(value as string) ?? true);
   const [localValue, setLocalValue] = useState<typeof value>(value);
+  const isTransparent = !compareStrings(variant, 'transparent');
 
   useEffect(() => {
     setLocalValue(value);
@@ -60,8 +64,11 @@ const Text: FC<TextProps> = ({
   );
 
   const handleChange = useCallback(
-    (e: React.ChangeEvent<HTMLInputElement>) => {
-      const newValue = e.target.value;
+    (e: React.ChangeEvent<HTMLInputElement> | React.ChangeEvent<HTMLTextAreaElement>) => {
+      let newValue = e.target.value;
+      if (maxLength) {
+        newValue = newValue.substring(0, maxLength - 1);
+      }
       setLocalValue(newValue);
       debouncedSetState?.(newValue);
       if (validate) {
@@ -73,18 +80,21 @@ const Text: FC<TextProps> = ({
 
   return (
     <div className="flex w-full flex-col gap-1">
-      <div className="flex flex-row gap-1 items-end justify-between px-1">
-        {!labelHidden && (
-          <label className={joinStrings('flex', labelClassName)} htmlFor={id}>
-            {label}
-            {required && '*'}
-          </label>
-        )}
-        {children}
-      </div>
+      {children ||
+        (!labelHidden && (
+          <div className="flex flex-row gap-1 items-end justify-between px-1">
+            {!labelHidden && (
+              <label className={joinStrings('flex', labelClassName)} htmlFor={id}>
+                {label}
+                {required && '*'}
+              </label>
+            )}
+            {children}
+          </div>
+        ))}
       <input
         className={joinStrings(
-          'inset-secondary flex w-full rounded-lg px-3 py-2 border-2',
+          !isTransparent && 'inset-secondary flex w-full rounded-lg px-3 py-2 border-2',
           isValid ? 'border-primary-950/80' : 'border-red-400',
           className,
         )}
@@ -96,6 +106,7 @@ const Text: FC<TextProps> = ({
         required={required}
         placeholder={placeholder || (labelHidden ? `${label}${required && '*'}` : placeholder)}
         autoComplete="off"
+        maxLength={maxLength}
         {...props}
       />
     </div>

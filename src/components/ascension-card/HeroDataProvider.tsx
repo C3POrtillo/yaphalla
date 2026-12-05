@@ -44,7 +44,9 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
   }, [ascension]);
 
   useEffect(() => {
-    if (!save) {return;}
+    if (!save) {
+      return;
+    }
 
     const loadCookies = () => {
       Object.entries({
@@ -64,12 +66,12 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
     };
 
     loadCookies();
-    window.addEventListener('cookies-changed', loadCookies);
+    window.addEventListener('update investment', loadCookies);
 
     return () => {
-      window.removeEventListener('cookies-changed', loadCookies);
+      window.removeEventListener('update investment', loadCookies);
     };
-  }, [save, exportId]);
+  }, []);
 
   useEffect(() => {
     if (!save) {

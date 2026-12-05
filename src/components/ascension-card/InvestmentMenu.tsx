@@ -69,7 +69,7 @@ const InvestmentMenu: FC<InvestmentMenu> = ({ variant, options, optionIcons, cal
                   onClick={() => callback(option)}
                 >
                   {compareStrings(option, 'None') ? optionIcons[i] : hideIcon}
-                  <Tooltip className="text-xs bottom-0 translate-y-full">{tooltipLabel}</Tooltip>
+                  <Tooltip className="text-xs bottom-0 translate-y-full !z-20">{tooltipLabel}</Tooltip>
                 </button>
               );
             })}

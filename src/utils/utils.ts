@@ -40,7 +40,8 @@ export const kebabCase = (string: string) =>
     .replace(wordSeparators, '-')
     .replace(notAlphaNumericSpaceOrDash, '')
     .replace(capitalizedFirstLetter, ($, ofs) => (ofs ? '-' : '') + $.trim().toLowerCase())
-    .replace(/--+/g, '-');
+    .replace(/--+/g, '-')
+    .replace(/^-|-$/g, '');
 
 export const compareStrings = (a: string, b: string) => a.localeCompare(b);
 

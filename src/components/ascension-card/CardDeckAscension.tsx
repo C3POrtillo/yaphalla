@@ -43,8 +43,8 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
       {hasLabel && <h2 className="text-lg w-full text-center">{label}</h2>}
       <div
         className={joinStrings(
-          'flex flex-row flex-wrap gap-2 size-full',
-          !isBenchmark ? 'justify-center' : 'justify-start',
+          'gap-2 size-full',
+          !isBenchmark ? 'flex flex-row flex-wrap justify-center ' : 'grid grid-cols-1 w-22',
         )}
       >
         {!isTeam &&

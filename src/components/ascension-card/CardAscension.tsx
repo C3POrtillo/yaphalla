@@ -1,4 +1,6 @@
+'use client';
 import * as htmlToImage from 'html-to-image';
+import { useState } from 'react';
 
 import type { StyleTypes } from '@/components/ascension-card/types';
 import type { FC } from 'react';
@@ -22,6 +24,7 @@ export interface CardAscensionProps {
 
 const CardAscension: FC<CardAscensionProps> = ({ styleType = 'container', cardClassName, variant = 'full' }) => {
   const { hero, type, isExport, setExport, exportId } = useHeroData();
+  const [hideExport, setHideExport] = useState<boolean>(false);
   const faction = UnitsByFaction[hero];
   const heroClass = UnitsByClass[hero];
   const isBenchmark = !compareStrings(variant, 'benchmark');
@@ -29,9 +32,10 @@ const CardAscension: FC<CardAscensionProps> = ({ styleType = 'container', cardCl
   return (
     <div
       className={joinStrings(
-        !isBenchmark && `${styleType}-primary`,
+        !isBenchmark ? `${styleType}-primary` : 'w-full',
         'relative flex flex-col gap-1 justify-start items-center',
         cardClassName,
+        hideExport && 'export-ignore',
       )}
     >
       <div
@@ -44,11 +48,21 @@ const CardAscension: FC<CardAscensionProps> = ({ styleType = 'container', cardCl
           <span
             className={joinStrings(
               'relative inline-flex flex-row align-middle',
-              isBenchmark && 'rounded-full overflow-hidden size-8 items-center justify-center',
+              isBenchmark && 'group rounded-full overflow-hidden size-8 items-center justify-center',
             )}
           >
-            <HexImage src={hero} path="unit" size={isBenchmark ? '2xs' : 'xs'} disabled />
-            {isBenchmark && <div className="absolute ring-3 ring-inset ring-amber-300 rounded-full size-8" />}
+            <HexImage src={hero} path="unit" size={isBenchmark ? '2xs' : 'xs'} />
+            {isBenchmark && (
+              <button
+                className={joinStrings(
+                  'cursor-pointer pointer-events-auto absolute ring-3 ring-inset rounded-full size-8',
+                  hideExport ? 'bg-black/50 ring-amber-500 group-hover:bg-black/20' : 'ring-amber-300',
+                )}
+                onClick={() => {
+                  setHideExport(!hideExport);
+                }}
+              />
+            )}
           </span>
           {!isBenchmark ? <h2 className="text-lg">{hero}</h2> : <EditorInvestment />}
         </div>

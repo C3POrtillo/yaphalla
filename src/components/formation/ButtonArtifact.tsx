@@ -25,7 +25,7 @@ const ButtonArtifact: FC<ButtonArtifactProps> = ({
   const { currentArtifact, setArtifact, artifactData } = useFormation();
   const key = index === 0 ? 'player' : 'enemy';
   const artifact = !!artifactData[key].length && artifactData[key][0];
-  const isArtifactDisabled = () => hideArtifacts || disableArtifacts || (hideEmptyArtifact && !artifact);
+  const isArtifactDisabled = hideArtifacts || disableArtifacts || (hideEmptyArtifact && !artifact);
 
   const handleDragStart = (e: DragEvent<HTMLButtonElement>) => {
     createDragClone(e);
@@ -36,15 +36,16 @@ const ButtonArtifact: FC<ButtonArtifactProps> = ({
       className="hex-button cursor-pointer disabled:cursor-auto"
       onClick={() => setArtifact(index, artifact)}
       onDragStart={handleDragStart}
+      disabled={isArtifactDisabled}
     >
       <HexImage
         src={artifact || 'Artifact-Hex'}
         selected={currentArtifact === index && !hideArtifacts}
         label={artifact ? undefined : label}
-        hideLabel={hideNumbers || isArtifactDisabled()}
+        hideLabel={hideNumbers || isArtifactDisabled}
         path={getArtifactPath(artifact || '')}
-        disabled={isArtifactDisabled()}
-        hideImage={isArtifactDisabled()}
+        disabled={isArtifactDisabled}
+        hideImage={isArtifactDisabled}
       />
     </button>
   );

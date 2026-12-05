@@ -7,7 +7,7 @@ import { compareStrings } from '@/utils/utils';
 export const filterPairs = (unit: string) => {
   switch (unit) {
     case 'Phraesto Clone':
-      return false;
+    case 'Zanie Turret':
     case 'Elijah':
     case 'Lailah':
       return false;

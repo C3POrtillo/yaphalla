@@ -28,7 +28,12 @@ const CardHero: FC<CardHeroProps> = ({
 }) => {
   const label = name || hero;
   const card = (
-    <div className={joinStrings(href ? 'w-full' : 'container-primary lg:max-w-1/3', 'flex flex-col gap-2 font-afk-journey')}>
+    <div
+      className={joinStrings(
+        href ? 'w-full' : 'container-primary lg:max-w-1/3',
+        'flex flex-col gap-2 font-afk-journey',
+      )}
+    >
       <div className="flex flex-row gap-2 items-center">
         <HexImage src={hero} path={getUnitPath(hero)} disabled />
         <div className="flex flex-col gap-2 w-full">

@@ -90,8 +90,8 @@ const Index: FC = () => {
         allUnits={unique ? allUnits : teamSet}
         {...props}
       >
-        {isFormation && <FormationEditor />}
-        {isBenchmark && <BenchmarkEditor />}
+        <FormationEditor className={!isFormation ? 'hidden' : ''} />
+        <BenchmarkEditor className={!isBenchmark ? 'hidden' : ''} />
       </FormationProvider>
     );
   });

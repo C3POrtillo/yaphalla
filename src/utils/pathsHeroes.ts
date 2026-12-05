@@ -11,6 +11,8 @@ export const HeroPairMap = {
   Elijah: 'Elijah & Lailah',
   Lailah: 'Elijah & Lailah',
   'Elijah & Lailah': 'Elijah & Lailah',
+  Zanie: 'Zanie',
+  'Zanie Turret': 'Zanie',
 } as Record<string, string>;
 
 export const HeroSet = (() => {

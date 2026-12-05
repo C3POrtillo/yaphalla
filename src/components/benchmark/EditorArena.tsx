@@ -5,32 +5,28 @@ import type { TileData } from '@/components/formation/types';
 import type { ModeChanges } from '@/components/hex-tiles/types';
 import type { DragEvent, FC, ReactNode } from 'react';
 
+import EditorAscension from '@/components/ascension-card/EditorAscension';
+import { filterPairs } from '@/components/ascension-card/utils';
+import { cycle } from '@/components/benchmark/utils';
 import ButtonArtifact from '@/components/formation/ButtonArtifact';
-import EditorClearButtons from '@/components/formation/EditorClearButtons';
-import EditorToggles from '@/components/formation/EditorToggles';
 import { useFormation } from '@/components/formation/FormationProvider';
 import { AlwaysShowStates, ObstacleStates, TileIndexToPosition } from '@/components/formation/types';
 import { getIsTopRight, getRelativeTileLabels, processTileData } from '@/components/formation/utils';
+import IconDetail from '@/components/hero/IconDetail';
 import ButtonTile from '@/components/hex-tiles/ButtonTile';
 import Logo from '@/components/hex-tiles/Logo';
+import { Difficulties } from '@/utils/types';
 import { compareStrings, getImageURL, joinStrings } from '@/utils/utils';
 
 interface EditorArena {
   id?: string;
   label?: string;
   hideEnemy?: boolean;
-  hideEmpty?: boolean;
-  hideNumbers?: boolean;
   hideArtifacts?: boolean;
   hideUnits?: boolean;
-  hideEmptyArtifact?: boolean;
   hideInputs?: boolean;
-  hideTalents?: boolean;
   disableAll?: boolean;
-  disableEmpty?: boolean;
   disableArtifacts?: boolean;
-  disableObstacles?: boolean;
-  onClick: (tile: TileData) => void;
   children?: ReactNode;
 }
 
@@ -38,15 +34,9 @@ const EditorArena: FC<EditorArena> = ({
   id,
   label,
   hideEnemy,
-  hideEmpty,
-  hideNumbers,
   hideArtifacts,
   hideUnits,
-  hideEmptyArtifact,
-  hideInputs = false,
-  disableAll = false,
   disableArtifacts,
-  onClick,
   children,
 }) => {
   const {
@@ -59,31 +49,30 @@ const EditorArena: FC<EditorArena> = ({
     outline,
     hideLogo,
     logo,
+    drawType,
+    updateArena,
   } = useFormation();
   const [firstPlayerRow, setFirstPlayerRow] = useState<number>();
   const [lastPlayerRow, setLastPlayerRow] = useState<number>();
+  const [difficulty, setDifficulty] = useState<Difficulties>('Endless');
   const isTopRight = getIsTopRight(tileData);
 
   const relativeTileLabel = getRelativeTileLabels(tileData);
   const getArtifactProps = () => ({
-    hideNumbers,
+    hideNumbers: true,
     hideArtifacts,
     disableArtifacts,
-    hideEmptyArtifact,
+    hideEmptyArtifact: true,
   });
 
   const getTileLabel = (state: number, index: number) => {
     const absolutePosition = TileIndexToPosition[index];
-    if (hideEmpty) {
-      if (state === 0) {
-        return;
-      }
-      const relativePosition = relativeTileLabel[hideEnemy ? 'player' : 'all'].indexOf(absolutePosition);
-
-      return 1 + relativePosition;
+    if (state === 0) {
+      return;
     }
+    const relativePosition = relativeTileLabel[hideEnemy ? 'player' : 'all'].indexOf(absolutePosition);
 
-    return absolutePosition;
+    return 1 + relativePosition;
   };
 
   const formattedTiles = useMemo(
@@ -110,23 +99,22 @@ const EditorArena: FC<EditorArena> = ({
       (currentState !== 1 && tiles.some(({ state }) => AlwaysShowStates.has(state)) && omitDirection) ||
       tiles.every(({ state }) => !AlwaysShowStates.has(state));
 
-    return hideEnemy && hideEmpty && omit && !showFirstHex;
+    return omit && !showFirstHex;
   };
 
   const shouldHideRow = (i: number) => {
     const beforeFirst = firstPlayerRow !== undefined && i < firstPlayerRow;
     const afterLast = lastPlayerRow !== undefined && i > lastPlayerRow;
-    const hideRow = hideEmpty && hideEnemy && (beforeFirst || afterLast);
+    const hideRow = beforeFirst || afterLast;
 
     return hideRow;
   };
 
   const getDisabledProps = (state: number) => {
-    const disableGrid = (state === 0 && hideEmpty) || (hideEmpty && hideEnemy && !AlwaysShowStates.has(state));
-    const disableEnemy = state === -1 && hideEnemy;
-    const disabled = disableAll;
+    const disableGrid = state === 0 || !AlwaysShowStates.has(state);
+    const disabled = true;
 
-    return { disableGrid, disableEnemy, disabled };
+    return { disableGrid, disabled };
   };
 
   const { handleDragOver, handleInternalDragStart, handleDrop } = useFormation();
@@ -137,20 +125,16 @@ const EditorArena: FC<EditorArena> = ({
     }
     const isFirst = row === 0;
     const isLast = row === formattedTiles.length - 1;
-    const relativeFirstRow = hideEmpty && hideEnemy && row === firstPlayerRow;
+    const relativeFirstRow = row === firstPlayerRow;
 
     return (
       <div
         key={row}
-        className={joinStrings(
-          'flex flex-row',
-          row && !relativeFirstRow && '-mt-5',
-          hideEnemy && hideEmpty && isTopRight ? reverse : offset,
-        )}
+        className={joinStrings('flex flex-row', row && !relativeFirstRow && '-mt-5', isTopRight ? reverse : offset)}
       >
         {isLast && (
           <>
-            <ButtonArtifact index={0} label="A1" {...getArtifactProps()} />
+            <ButtonArtifact index={0} label="A1" {...getArtifactProps()} hideArtifacts />
             <Logo logo={isTopRight ? 'dog' : logo} hideLogo={hideLogo} />
           </>
         )}
@@ -165,11 +149,10 @@ const EditorArena: FC<EditorArena> = ({
           const unit = units[index]?.unit;
           const tileLabel = getTileLabel(state, index);
           const showUnit = !hideUnits && !!unit;
-          const { disableGrid, disableEnemy, disabled } = getDisabledProps(state);
+          const { disableGrid, disabled } = getDisabledProps(state);
           const { src, path } = getTileImage(unit, state, !!talents, hideUnits, hideEnemy);
           const talentOutline = false;
           const forceOutline = !unit && ((state === 1 && outline) || talentOutline);
-          const hideNonPlayerLabel = disableGrid || (!disableEnemy && !!unit);
 
           return (
             <ButtonTile
@@ -178,15 +161,30 @@ const EditorArena: FC<EditorArena> = ({
               ariaLabel={unit ? unit : `Tile ${tileLabel}`}
               selected={!label && currentTile === index}
               label={tileLabel}
-              hideLabel={(!hideUnits && hideNonPlayerLabel) || hideNumbers}
+              hideLabel
               hideImage={disableGrid || (state === 100 && hideLogo)}
-              isEnemy={state === -1 && showUnit && !hideEnemy}
+              isEnemy={state === -1 && showUnit}
               isSwap={state === 2 && showUnit}
-              disabled={disabled || (!hideUnits && state === 100)}
+              disabled={!unit || (!hideUnits && state === 100)}
               path={path}
               forceOutline={forceOutline}
               onClick={() => {
-                onClick(tile);
+                if (!unit) {
+                  return;
+                }
+                const toggleSwap = () => {
+                  let nextDrawType = drawType;
+
+                  if (![1, 2].includes(nextDrawType)) {
+                    nextDrawType = 1;
+                  }
+                  if (state === nextDrawType) {
+                    nextDrawType = nextDrawType === 1 ? 2 : 1;
+                  }
+                  updateArena(tile, nextDrawType);
+                };
+
+                toggleSwap();
               }}
               draggable={!disabled && showUnit}
               onDragStart={showUnit ? e => handleInternalDragStart(e, tile) : undefined}
@@ -199,7 +197,7 @@ const EditorArena: FC<EditorArena> = ({
         {isFirst && (
           <>
             <Logo logo={(isTopRight && logo) || 'cat'} hideLogo={hideLogo} />
-            <ButtonArtifact index={1} label="A2" {...getArtifactProps()} />
+            <ButtonArtifact index={1} label="A2" {...getArtifactProps()} hideArtifacts />
           </>
         )}
       </div>
@@ -208,10 +206,30 @@ const EditorArena: FC<EditorArena> = ({
 
   return (
     <div className="container-primary flex size-full md:w-156 flex-col items-center gap-2">
-      {!hideInputs && <EditorToggles />}
       <div className="inset-black p-2 rounded-lg size-full flex items-center justify-center m-auto">
-        <div id={id} className="relative flex flex-col">
-          {tileDivs}
+        <div id={id} className="relative flex flex-col w-full items-end">
+          <div className="absolute top-0 left-0 w-min">
+            <EditorAscension
+              label="benchmark"
+              teams={[
+                new Set(
+                  Object.values(units)
+                    .filter(({ unit }) => filterPairs(unit))
+                    .map(({ unit }) => unit),
+                ),
+              ]}
+              variant="benchmark"
+            />
+          </div>
+          <button
+            className="top-0 right-0 w-8 hover:brightness-120 cursor-pointer pointer-events-auto"
+            onClick={() => {
+              setDifficulty(cycle(Difficulties, difficulty) as Difficulties);
+            }}
+          >
+            <IconDetail src={difficulty} className="w-full" />
+          </button>
+          <div className="flex flex-col">{tileDivs}</div>
           {['dog', 'cat'].every(check => logo && compareStrings(logo, check)) && (
             <span className="inline-flex w-full text-sm text-outline items-center justify-end whitespace-pre pt-1 pr-2">
               {'Powered by '}
@@ -222,7 +240,6 @@ const EditorArena: FC<EditorArena> = ({
           )}
         </div>
       </div>
-      {!hideInputs && <EditorClearButtons isRow />}
       {children}
     </div>
   );

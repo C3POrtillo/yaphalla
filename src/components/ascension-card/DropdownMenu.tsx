@@ -5,7 +5,7 @@ import type { FC } from 'react';
 import { useHeroData } from '@/components/ascension-card/HeroDataProvider';
 import IconAscension from '@/components/ascension-card/IconAscension';
 import IconExWeapon from '@/components/ascension-card/IconExWeapon';
-import { AscensionCardType, CardIcons, ExWeapon } from '@/components/ascension-card/types';
+import { AscensionCardType, CardIcons, ExWeapon, refineLabels } from '@/components/ascension-card/types';
 import { filterExWeapons, forceExWeapon, getSrc } from '@/components/ascension-card/utils';
 import Dropdown from '@/components/inputs/dropdown/Dropdown';
 import { Ascension } from '@/utils/types';
@@ -64,12 +64,7 @@ const DropdownMenu: FC = () => {
         </span>
       ),
       options: filteredExWeapons,
-      optionLabels: {
-        '+30': 'R1',
-        '+35': 'R2',
-        '+40': 'R3',
-        '+45': 'R4',
-      },
+      optionLabels: refineLabels,
       optionIcons: filteredExWeapons.map((src, i) => (
         <IconExWeapon key={`${src}-${i}`} src={src} type={type} size="h-6" />
       )),

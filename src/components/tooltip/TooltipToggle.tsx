@@ -60,18 +60,18 @@ const TooltipToggle: FC<TooltipToggleProps> = ({ className, children, callback }
   }, []);
 
   useEffect(() => {
-  const handleClickOutside = (event: PointerEvent) => {
-    if (tooltipRef.current && !tooltipRef.current.contains(event.target as Node)) {
-      callback();
-    }
-  };
+    const handleClickOutside = (event: PointerEvent) => {
+      if (tooltipRef.current && !tooltipRef.current.contains(event.target as Node)) {
+        callback();
+      }
+    };
 
-  document.addEventListener('pointerdown', handleClickOutside);
+    document.addEventListener('pointerdown', handleClickOutside);
 
-  return () => {
-    document.removeEventListener('pointerdown', handleClickOutside);
-  };
-}, [callback]);
+    return () => {
+      document.removeEventListener('pointerdown', handleClickOutside);
+    };
+  }, [callback]);
 
   return (
     <div ref={tooltipRef} className={joinStrings('container-primary !p-1 absolute w-fit z-10', position, className)}>

@@ -44,30 +44,32 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
   }, [ascension]);
 
   useEffect(() => {
-    if (!save) {
-      return;
-    }
-    const loadCookies = async () => {
+    if (!save) {return;}
+
+    const loadCookies = () => {
       Object.entries({
         type: setType,
         ascension: setAscension,
         exWeapon: setExWeapon,
       }).forEach(([key, set]) => {
         const cookie = getCookie(`${exportId}-${key}`);
+
         if (cookie) {
-          if (!compareStrings(cookie, 'undefined')) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(undefined as any);
-          } else {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(cookie as any);
-          }
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          set(compareStrings(cookie, 'undefined') ? (cookie as any) : (undefined as any));
         }
       });
+
       setLoaded(true);
     };
+
     loadCookies();
-  }, []);
+    window.addEventListener('cookies-changed', loadCookies);
+
+    return () => {
+      window.removeEventListener('cookies-changed', loadCookies);
+    };
+  }, [save, exportId]);
 
   useEffect(() => {
     if (!save) {
@@ -85,7 +87,7 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
         },
         exportId,
       ).forEach(cookie => {
-        setCookie(cookie);
+        setCookie(cookie, 'update investment');
       });
     };
     saveCookies();

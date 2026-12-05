@@ -66,3 +66,10 @@ export const WeaponLimits: Partial<Record<Ascension, string>> = {
   'Paragon 4': '+45',
   Crown: '+25',
 } as const;
+
+export const refineLabels = {
+  '+30': 'R1',
+  '+35': 'R2',
+  '+40': 'R3',
+  '+45': 'R4',
+} as const;

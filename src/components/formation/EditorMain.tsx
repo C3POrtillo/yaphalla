@@ -5,6 +5,7 @@ import { Suspense, useState } from 'react';
 import type { FC } from 'react';
 
 import ExportImage from '@/components/export-image/ExportImage';
+import { filter } from '@/components/export-image/utils';
 import EditorArena from '@/components/formation/EditorArena';
 import EditorSidebar from '@/components/formation/EditorSidebar';
 import { useFormation } from '@/components/formation/FormationProvider';
@@ -75,7 +76,7 @@ const EditorMain: FC = () => {
             if (!unitGrid) {
               return false;
             }
-            const image = await htmlToImage.toPng(unitGrid, { pixelRatio: 1 });
+            const image = await htmlToImage.toPng(unitGrid, { pixelRatio: 1, filter });
 
             return image;
           }}

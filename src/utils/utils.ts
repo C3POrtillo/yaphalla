@@ -158,8 +158,11 @@ export const getCookie = (key: string): string | undefined => {
 
   return match?.[1];
 };
-export const setCookie = (cookie: Cookie) => {
+export const setCookie = (cookie: Cookie, event?: string) => {
   document.cookie = cookie;
+  if (event) {
+    window.dispatchEvent(new Event(event));
+  }
 };
 
 const parseValue = (value: number | boolean | string | undefined) => {

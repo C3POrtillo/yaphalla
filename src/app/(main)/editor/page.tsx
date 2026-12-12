@@ -40,6 +40,7 @@ const Index: FC = () => {
     },
     {
       label: 'Benchmarks',
+      tooltip: <span>Beta Feature. Expect Bugs or drastic changes. Possible data/desync issues</span>,
     },
   ];
   const isFormation = tab === 0;
@@ -162,7 +163,7 @@ const Index: FC = () => {
       <Container className={joinStrings('min-w-full p-2 pb-0', isAscension && 'sticky top-18 z-100')}>
         <div className="flex flex-col gap-2 items-center min-w-2/3 @2xl:w-full 2xl:w-fit">
           <div className="flex flex-col w-full justify-between gap-2 xl:flex-row">
-            <div className="container-primary flex flex-row gap-2">
+            <div className="container-primary flex flex-row gap-2 z-10">
               {tabs.map(({ label, ...props }, i) => (
                 <Button
                   key={`${i}-${label}`}

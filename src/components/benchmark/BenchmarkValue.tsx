@@ -20,12 +20,12 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
   const [ascension, setAscension] = useState<Ascension>(defaultAscension);
   const ascensions = Ascension.filter(data => data.includes('Paragon') || !compareStrings(data, 'Supreme+'));
   const [value, setValue] = useState<string>('');
-  const [author, setAuthor] = useState<string>('');
+  const [name, setName] = useState<string>('');
   const [resonance, setResonance] = useState<string>('240');
 
   return (
     <div className={joinStrings('flex flex-col gap-0.5', !value && 'export-ignore')}>
-      <div className="flex flex-row items-center gap-2">
+      <div className="flex flex-row items-center gap-1">
         <div className="relative flex flex-row items-center ml-4 mr-2 w-32">
           <button
             className="absolute left-0 -translate-x-1/2 w-8 hover:brightness-125 cursor-pointer pointer-events-auto z-10"
@@ -78,21 +78,21 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
             value={resonance}
             setState={setResonance}
             variant="transparent"
+            maxLength={4}
             hideLabel
           />
         </div>
       </div>
       <Text
-        id={`author-${id}`}
-        className={joinStrings('ml-6 text-sm', !author && 'export-ignore')}
-        label="Author"
+        id={`name-${id}`}
+        className={joinStrings('ml-6 text-sm', !name && 'export-ignore')}
+        label="Name"
         type="text"
-        placeholder="Author"
-        value={author}
-        setState={setAuthor}
+        placeholder="Name"
+        value={name}
+        setState={setName}
         variant="transparent"
         hideLabel
-        maxLength={4}
       />
     </div>
   );

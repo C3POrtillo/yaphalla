@@ -1,9 +1,8 @@
-import Image from 'next/image';
 import { useMemo, useState } from 'react';
 
 import type { TileData } from '@/components/formation/types';
 import type { ModeChanges } from '@/components/hex-tiles/types';
-import type { DragEvent, FC, ReactNode } from 'react';
+import type { FC, ReactNode } from 'react';
 
 import EditorAscension from '@/components/ascension-card/EditorAscension';
 import { filterPairs } from '@/components/ascension-card/utils';
@@ -17,7 +16,7 @@ import ButtonTile from '@/components/hex-tiles/ButtonTile';
 import Logo from '@/components/hex-tiles/Logo';
 import Text from '@/components/inputs/text/Text';
 import { HeroPairMap } from '@/utils/pathsHeroes';
-import { compareStrings, getImageURL, joinStrings } from '@/utils/utils';
+import { compareStrings, joinStrings } from '@/utils/utils';
 
 interface EditorArena {
   id?: string;
@@ -52,10 +51,12 @@ const EditorArena: FC<EditorArena> = ({
     logo,
     drawType,
     updateArena,
+    artifactData,
   } = useFormation();
   const [firstPlayerRow, setFirstPlayerRow] = useState<number>();
   const [lastPlayerRow, setLastPlayerRow] = useState<number>();
-  const [title, setTitle] = useState<string>('Title');
+  const [title, setTitle] = useState<string>('');
+
   const isTopRight = getIsTopRight(tileData);
 
   const relativeTileLabel = getRelativeTileLabels(tileData);
@@ -118,8 +119,6 @@ const EditorArena: FC<EditorArena> = ({
     return { disableGrid, disabled };
   };
 
-  const { handleDragOver, handleInternalDragStart, handleDrop } = useFormation();
-
   const tileDivs = formattedTiles.map(({ tiles, offset, reverse }, row) => {
     if (shouldHideRow(row)) {
       return null;
@@ -135,7 +134,7 @@ const EditorArena: FC<EditorArena> = ({
       >
         {isLast && (
           <>
-            <ButtonArtifact index={0} label="A1" {...getArtifactProps()} hideArtifacts />
+            <ButtonArtifact playerType={0} label="A1" {...getArtifactProps()} hideArtifacts />
             <Logo logo={isTopRight ? 'dog' : logo} hideLogo={hideLogo} />
           </>
         )}
@@ -150,7 +149,7 @@ const EditorArena: FC<EditorArena> = ({
           const unit = units[index]?.unit;
           const tileLabel = getTileLabel(state, index);
           const showUnit = !hideUnits && !!unit;
-          const { disableGrid, disabled } = getDisabledProps(state);
+          const { disableGrid } = getDisabledProps(state);
           const { src, path } = getTileImage(unit, state, !!talents, hideUnits, hideEnemy);
           const talentOutline = false;
           const forceOutline = !unit && ((state === 1 && outline) || talentOutline);
@@ -187,10 +186,6 @@ const EditorArena: FC<EditorArena> = ({
 
                 toggleSwap();
               }}
-              draggable={!disabled && showUnit}
-              onDragStart={showUnit ? e => handleInternalDragStart(e, tile) : undefined}
-              onDragOver={handleDragOver}
-              onDrop={(e: DragEvent<HTMLButtonElement>) => handleDrop(e, tile)}
               modeChange={unit as ModeChanges}
             />
           );
@@ -198,7 +193,7 @@ const EditorArena: FC<EditorArena> = ({
         {isFirst && (
           <>
             <Logo logo={(isTopRight && logo) || 'cat'} hideLogo={hideLogo} />
-            <ButtonArtifact index={1} label="A2" {...getArtifactProps()} hideArtifacts />
+            <ButtonArtifact playerType={1} label="A2" {...getArtifactProps()} hideArtifacts />
           </>
         )}
       </div>
@@ -208,51 +203,64 @@ const EditorArena: FC<EditorArena> = ({
   return (
     <div className="container-primary flex size-full w-min flex-col items-center gap-2">
       <div className="inset-black p-2 rounded-lg size-full flex items-center justify-center m-auto">
-        <div id={id} className="relative flex flex-row w-full">
-          <EditorAscension
-            label="benchmark"
-            teams={[
-              new Set(
-                Object.values(units)
-                  .map(({ unit }) => (unit in HeroPairMap ? HeroPairMap[unit] : unit))
-                  .filter(unit => filterPairs(unit))
-                  .sort((a, b) => {
-                    const orderA = getFactionPriorityOrder(a);
-                    const orderB = getFactionPriorityOrder(b);
-                    if (orderA === orderB) {
-                      return compareStrings(a, b);
-                    }
-
-                    return orderA - orderB;
-                  }),
-              ),
-            ]}
-            variant="benchmark"
+        <div id={id} className="relative flex flex-col w-full gap-2">
+          <Text
+            id={`benchmark-title-${id}`}
+            label="Title"
+            className={joinStrings('text-center text-xl', !title && 'export-ignore')}
+            value={title}
+            setState={setTitle}
+            hideLabel
+            variant="transparent"
+            placeholder="Title"
           />
-          <div className="flex flex-col gap-2 items-start justify-center mx-1">
-            <Text
-              id={`benchmark-title-${id}`}
-              label="Title"
-              className="text-center text-xl"
-              value={title}
-              setState={setTitle}
-              hideLabel
-              variant="transparent"
-              placeholder="Title"
+          <div className="flex flex-row">
+            <EditorAscension
+              label="benchmark"
+              teams={[
+                new Set(
+                  Object.values(units)
+                    .map(({ unit }) => (unit in HeroPairMap ? HeroPairMap[unit] : unit))
+                    .filter(unit => filterPairs(unit))
+                    .sort((a, b) => {
+                      const orderA = getFactionPriorityOrder(a);
+                      const orderB = getFactionPriorityOrder(b);
+                      if (orderA === orderB) {
+                        return compareStrings(a, b);
+                      }
+
+                      return orderA - orderB;
+                    }),
+                ),
+              ]}
+              variant="benchmark"
             />
+
+            <div className="flex flex-row items-end relative ml-24">
+              <div className="absolute flex flex-col w-min left-0 -translate-x-1 z-10">
+                {Array(1)
+                  .fill(0)
+                  .map((_, i) => (
+                    <div
+                      key={`artifact-${i} h-`}
+                      className={joinStrings(
+                        'flex -mt-5',
+                        (i === 1 || i === 3) && '-translate-x-1/2',
+                        i === 2 && '-translate-x-full',
+                        !artifactData.player[0] && 'export-ignore',
+                      )}
+                    >
+                      <ButtonArtifact playerType={0} label="" />
+                    </div>
+                  ))
+                  .reverse()}
+              </div>
+              <div className="flex flex-col">{tileDivs}</div>
+            </div>
+          </div>
+          <div className="flex flex-row gap-2 items-center justify-center mx-1">
             <BenchmarkValue id={`${id}-0`} defaultAscension="Paragon 4" />
             <BenchmarkValue id={`${id}-1`} />
-          </div>
-          <div className="flex flex-col">
-            <div className="flex flex-col">{tileDivs}</div>
-            {['dog', 'cat'].every(check => logo && compareStrings(logo, check)) && (
-              <span className="inline-flex w-full text-sm text-outline items-center justify-end whitespace-pre pt-1 pr-2">
-                {'Powered by '}
-                <div className="relative logo h-6">
-                  <Image src={getImageURL('/assets/images/yaphalla-logo.png')} alt="Yaphalla" fill priority />
-                </div>
-              </span>
-            )}
           </div>
         </div>
       </div>

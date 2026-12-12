@@ -52,6 +52,7 @@ export type HeroJSON = {
   Info: HeroInfo;
   Skills: HeroSkill[];
   Story: HeroStory[];
+  Charms: string[];
 };
 
 export type HeroDetailPaths = 'factions' | 'class' | 'damage' | 'tier' | undefined;

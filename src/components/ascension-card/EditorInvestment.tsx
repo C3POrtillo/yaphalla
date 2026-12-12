@@ -1,7 +1,9 @@
+import type { Charm } from '@/components/ascension-card/types';
 import type { FC } from 'react';
 
 import { useHeroData } from '@/components/ascension-card/HeroDataProvider';
 import IconAscension from '@/components/ascension-card/IconAscension';
+import IconCharm from '@/components/ascension-card/IconCharm';
 import IconExWeapon from '@/components/ascension-card/IconExWeapon';
 import InvestmentMenu from '@/components/ascension-card/InvestmentMenu';
 import { ExWeapon } from '@/components/ascension-card/types';
@@ -10,7 +12,7 @@ import { Ascension } from '@/utils/types';
 import { compareStrings } from '@/utils/utils';
 
 const EditorInvestment: FC = () => {
-  const { type, ascension, setAscension, setExWeapon, hasEx } = useHeroData();
+  const { type, ascension, setAscension, setExWeapon, hasEx, allCharms, setCharm } = useHeroData();
   const filteredExWeapons = ExWeapon.filter(value => filterExWeapons(value, ascension));
   const variantOptions = [
     {
@@ -37,10 +39,18 @@ const EditorInvestment: FC = () => {
       optionIconPosition: 'right',
       disabled: !hasEx,
     } as const,
+    {
+      variant: 'charm',
+      options: allCharms,
+      optionIcons: allCharms.map((src, i) => <IconCharm key={`${src}-${i}`} src={src} size="size-8" />),
+      callback: (option: string | number | boolean) => {
+        setCharm(option as Charm);
+      },
+    } as const,
   ];
 
   return (
-    <div className="inline-flex flex-row gap-0.25 items-center justify-center">
+    <div className="inline-flex flex-row gap-0.25 items-center justify-start">
       {variantOptions.map((props, i) => (
         <InvestmentMenu key={`investment-${i}`} {...props} />
       ))}

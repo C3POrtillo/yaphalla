@@ -6,7 +6,7 @@ import HexImage from '@/components/hex-tiles/HexImage';
 import { createDragClone, getArtifactPath } from '@/components/hex-tiles/utils';
 
 interface ButtonArtifactProps {
-  index: number;
+  playerType: number;
   label: string;
   hideNumbers?: boolean;
   hideArtifacts?: boolean;
@@ -15,7 +15,7 @@ interface ButtonArtifactProps {
 }
 
 const ButtonArtifact: FC<ButtonArtifactProps> = ({
-  index,
+  playerType,
   label,
   hideNumbers,
   hideArtifacts,
@@ -23,7 +23,7 @@ const ButtonArtifact: FC<ButtonArtifactProps> = ({
   hideEmptyArtifact,
 }) => {
   const { currentArtifact, setArtifact, artifactData } = useFormation();
-  const key = index === 0 ? 'player' : 'enemy';
+  const key = playerType === 0 ? 'player' : 'enemy';
   const artifact = !!artifactData[key].length && artifactData[key][0];
   const isArtifactDisabled = hideArtifacts || disableArtifacts || (hideEmptyArtifact && !artifact);
 
@@ -34,13 +34,13 @@ const ButtonArtifact: FC<ButtonArtifactProps> = ({
   return (
     <button
       className="hex-button cursor-pointer disabled:cursor-auto"
-      onClick={() => setArtifact(index, artifact)}
+      onClick={() => setArtifact(playerType, artifact)}
       onDragStart={handleDragStart}
       disabled={isArtifactDisabled}
     >
       <HexImage
         src={artifact || 'Artifact-Hex'}
-        selected={currentArtifact === index && !hideArtifacts}
+        selected={currentArtifact === playerType && !hideArtifacts}
         label={artifact ? undefined : label}
         hideLabel={hideNumbers || isArtifactDisabled}
         path={getArtifactPath(artifact || '')}

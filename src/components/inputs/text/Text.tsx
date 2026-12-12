@@ -67,7 +67,7 @@ const Text: FC<TextProps> = ({
     (e: React.ChangeEvent<HTMLInputElement> | React.ChangeEvent<HTMLTextAreaElement>) => {
       let newValue = e.target.value;
       if (maxLength) {
-        newValue = newValue.substring(0, maxLength - 1);
+        newValue = newValue.substring(0, maxLength);
       }
       setLocalValue(newValue);
       debouncedSetState?.(newValue);

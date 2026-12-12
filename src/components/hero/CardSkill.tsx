@@ -1,10 +1,11 @@
 'use client';
 import { useState } from 'react';
 
+import type { HeroSkill } from '@/components/hero/types';
 import type { FC } from 'react';
 
 import ParserSkill from '@/components/hero/ParserSkill';
-import { type HeroSkill, Label, SkillMap } from '@/components/hero/types';
+import { Label, SkillMap } from '@/components/hero/types';
 import { getBaseUnlock, getLevelUnlock } from '@/components/hero/utils';
 import Toggle from '@/components/inputs/toggle/Toggle';
 import { PhantimalSet } from '@/utils/types';

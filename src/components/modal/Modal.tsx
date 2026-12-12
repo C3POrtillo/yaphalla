@@ -1,8 +1,10 @@
 'use client';
 /* eslint-disable jsx-a11y/click-events-have-key-events, jsx-a11y/no-static-element-interactions */
 import { Icon } from '@iconify/react';
-import { type FC, type PropsWithChildren, useEffect } from 'react';
+import { useEffect } from 'react';
 import { createPortal } from 'react-dom';
+
+import type { FC, PropsWithChildren } from 'react';
 
 interface ModalProps extends PropsWithChildren {
   callback: () => void;

@@ -74,7 +74,7 @@ const TooltipToggle: FC<TooltipToggleProps> = ({ className, children, callback }
   }, [callback]);
 
   return (
-    <div ref={tooltipRef} className={joinStrings('container-primary !p-1 absolute w-fit z-10', position, className)}>
+    <div ref={tooltipRef} className={joinStrings('container-primary !p-1 absolute w-fit z-50', position, className)}>
       {children}
     </div>
   );

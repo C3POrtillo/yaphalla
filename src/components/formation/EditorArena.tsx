@@ -63,7 +63,7 @@ const EditorArena: FC<EditorArena> = ({
     // background,
     // baseHex,
     drawType,
-    updateArena
+    updateArena,
   } = useFormation();
   const [firstPlayerRow, setFirstPlayerRow] = useState<number>();
   const [lastPlayerRow, setLastPlayerRow] = useState<number>();
@@ -206,24 +206,24 @@ const EditorArena: FC<EditorArena> = ({
               onDrop={(e: DragEvent<HTMLButtonElement>) => handleDrop(e, tile)}
               modeChange={unit as ModeChanges}
               onContextMenu={e => {
-              if (e.shiftKey) {
-                return;
-              }
-              const toggleSwap = () => {
-                let nextDrawType = drawType;
-
-                if (![1, 2].includes(nextDrawType)) {
-                  nextDrawType = 1;
+                if (e.shiftKey) {
+                  return;
                 }
-                if (state === nextDrawType) {
-                  nextDrawType = nextDrawType === 1 ? 2 : 1;
-                }
-                updateArena(tile, nextDrawType);
-              };
+                const toggleSwap = () => {
+                  let nextDrawType = drawType;
 
-              e.preventDefault();
-              toggleSwap();
-            }}
+                  if (![1, 2].includes(nextDrawType)) {
+                    nextDrawType = 1;
+                  }
+                  if (state === nextDrawType) {
+                    nextDrawType = nextDrawType === 1 ? 2 : 1;
+                  }
+                  updateArena(tile, nextDrawType);
+                };
+
+                e.preventDefault();
+                toggleSwap();
+              }}
             />
           );
         })}

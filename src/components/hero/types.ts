@@ -1,5 +1,6 @@
 import type { Damage, Faction, HeroClass, Tier } from '@/utils/types';
-import { Charm } from '../ascension-card/types';
+import type { Charm } from '@/components/ascension-card/types';
+
 
 type HeroInfo = {
   ID: number;

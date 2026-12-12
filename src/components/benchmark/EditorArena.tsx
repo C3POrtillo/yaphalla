@@ -179,6 +179,12 @@ const EditorArena: FC<EditorArena> = ({
                 if (!unit) {
                   return;
                 }
+              }}
+              modeChange={unit as ModeChanges}
+              onContextMenu={e => {
+                if (e.shiftKey) {
+                  return;
+                }
                 const toggleSwap = () => {
                   let nextDrawType = drawType;
 
@@ -191,9 +197,9 @@ const EditorArena: FC<EditorArena> = ({
                   updateArena(tile, nextDrawType);
                 };
 
+                e.preventDefault();
                 toggleSwap();
               }}
-              modeChange={unit as ModeChanges}
             />
           );
         })}
@@ -210,7 +216,7 @@ const EditorArena: FC<EditorArena> = ({
   return (
     <div className="container-primary flex size-full w-min flex-col items-center gap-2">
       <div className="inset-black p-2 rounded-lg size-full flex items-center justify-center m-auto">
-        <div id={id} className="relative flex flex-col w-full gap-2 items-center">
+        <div id={id} className="relative flex flex-col w-full gap-2 items-center justify-start">
           <button
             className={joinStrings(
               'group flex items-center justify-center hover:brightness-110 cursor-pointer pointer-events-auto w-32 h-8',

@@ -42,7 +42,9 @@ const Index: FC = () => {
     {
       label: 'Benchmarks',
       tooltip: (
-        <span className="text-xs">Beta Feature. Expect Bugs or drastic changes. Possible data/desync issues</span>
+        <p className="text-xs">
+          {'Beta Feature. Expect bugs or drastic changes.\nPossible data/desync issues when changing tabs'}
+        </p>
       ),
     },
   ];
@@ -166,7 +168,7 @@ const Index: FC = () => {
       <Container className={joinStrings('min-w-full p-2 pb-0', isAscension && 'sticky top-18 z-100')}>
         <div className="flex flex-col gap-2 items-center min-w-2/3 @2xl:w-full 2xl:w-fit">
           <div className="flex flex-col w-full justify-between gap-2 xl:flex-row">
-            <div className="container-primary flex flex-row gap-2 z-10">
+            <div className="container-primary flex flex-row gap-2 z-10 items-center">
               {tabs.map(({ label, ...props }, i) => (
                 <Button
                   key={`${i}-${label}`}
@@ -180,6 +182,18 @@ const Index: FC = () => {
                   {label}
                 </Button>
               ))}
+              {isBenchmark && (
+                <span className="relative group text-white hover:text-tertiary-400">
+                  <Icon icon="mdi:question-mark-circle-outline" />
+                  {
+                    <Tooltip className="text-left font-medium text-base bottom-0 translate-y-full left-1/2 -translate-x-1/2">
+                      <p className="text-xs">
+                        {'Left/Right Click to cycle icons.\nRight Click hero to set swap/alt. tile'}
+                      </p>
+                    </Tooltip>
+                  }
+                </span>
+              )}
             </div>
             <div className="container-primary flex flex-row gap-2 items-center">
               {isFormation && (
@@ -194,16 +208,6 @@ const Index: FC = () => {
                   tooltip={<p className="text-sm">Check for duplicate heroes across all teams</p>}
                   solidTooltip
                 />
-              )}
-              {isBenchmark && (
-                <span className="relative group text-white hover:text-tertiary-400 z-10">
-                  <Icon icon="mdi:question-mark-circle-outline" />
-                  {
-                    <Tooltip className="text-left font-medium text-base bottom-0 translate-y-full left-1/2 -translate-x-1/2">
-                      <span className="text-xs">Left/Right Click to cycle icons</span>
-                    </Tooltip>
-                  }
-                </span>
               )}
               <Button
                 className="inline-flex gap-1 justify-center items-center"

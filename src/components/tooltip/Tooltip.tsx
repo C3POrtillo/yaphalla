@@ -64,7 +64,7 @@ const Tooltip: FC<TooltipProps> = ({ className, pointerEvents = false, preWrapTe
     <div
       ref={tooltipRef}
       className={joinStrings(
-        'container-primary !p-1 hidden absolute w-fit z-10 !text-white group-hover:block group-active:block peer-hover:block peer-active:block backdrop-blur-md',
+        'container-primary !p-1 hidden absolute w-fit z-50 !text-white group-hover:block group-active:block peer-hover:block peer-active:block backdrop-blur-md',
         preWrapText && 'whitespace-pre',
         !pointerEvents && 'pointer-events-none',
         position,

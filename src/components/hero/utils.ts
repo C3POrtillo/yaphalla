@@ -342,7 +342,7 @@ export const getHeroAllDetails = async (hero: string, isNPC = false) => {
   }
   const { Info, Story, Skills, Charms } = (await res.json()) as HeroJSON;
 
-  return { Info, Story, Skills, Charms };
+  return { Info, Story, Skills, Charms: Charms.filter(charm => !(charm as string).startsWith("Combative"))};
 };
 
 const nullOrValue = (data: unknown) => (Number(data) === -1 ? null : data);

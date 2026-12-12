@@ -1,4 +1,5 @@
 import type { Damage, Faction, HeroClass, Tier } from '@/utils/types';
+import { Charm } from '../ascension-card/types';
 
 type HeroInfo = {
   ID: number;
@@ -52,7 +53,7 @@ export type HeroJSON = {
   Info: HeroInfo;
   Skills: HeroSkill[];
   Story: HeroStory[];
-  Charms: string[];
+  Charms: Charm[];
 };
 
 export type HeroDetailPaths = 'factions' | 'class' | 'damage' | 'tier' | undefined;

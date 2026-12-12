@@ -1,1 +1,2 @@
-export const BenchmarkSuffixes = ['T', 'B', 'M', 'K', '万', '亿', '億', 's'];
+export const BenchmarkSuffixes = ['s', 'K', 'M', 'B', 'T', '万', '亿', '億'] as const;
+export type BenchmarkSuffixes = (typeof BenchmarkSuffixes)[number];

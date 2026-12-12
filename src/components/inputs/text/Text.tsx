@@ -29,7 +29,7 @@ const Text: FC<TextProps> = ({
   setState,
   validate,
   required,
-  hideLabel: labelHidden,
+  hideLabel,
   className,
   labelClassName,
   placeholder,
@@ -80,18 +80,17 @@ const Text: FC<TextProps> = ({
 
   return (
     <div className="flex w-full flex-col gap-1">
-      {children ||
-        (!labelHidden && (
-          <div className="flex flex-row gap-1 items-end justify-between px-1">
-            {!labelHidden && (
-              <label className={joinStrings('flex', labelClassName)} htmlFor={id}>
-                {label}
-                {required && '*'}
-              </label>
-            )}
-            {children}
-          </div>
-        ))}
+      {(children || !hideLabel) && (
+        <div className="flex flex-row gap-1 items-end justify-between px-1">
+          {!hideLabel && (
+            <label className={joinStrings('flex', labelClassName)} htmlFor={id}>
+              {label}
+              {required && '*'}
+            </label>
+          )}
+          {children}
+        </div>
+      )}
       <input
         className={joinStrings(
           !isTransparent && 'inset-secondary flex w-full rounded-lg px-3 py-2 border-2',
@@ -104,7 +103,7 @@ const Text: FC<TextProps> = ({
         value={localValue}
         onChange={handleChange}
         required={required}
-        placeholder={placeholder || (labelHidden ? `${label}${required && '*'}` : placeholder)}
+        placeholder={placeholder || (hideLabel ? `${label}${required && '*'}` : placeholder)}
         autoComplete="off"
         maxLength={maxLength}
         {...props}

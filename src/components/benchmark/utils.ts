@@ -1,7 +1,14 @@
 import { UnitsByFaction } from '@/utils/types';
 
-export const cycle = <T>(values: readonly T[], current: T) => {
+export const cycle = <T>(values: readonly T[], current: T, { reverse = false }: { reverse?: boolean } = {}) => {
   const i = values.indexOf(current);
+  if (reverse) {
+    if (i === 0) {
+      return values[values.length - 1];
+    }
+
+    return values[i - 1];
+  }
   if (i === values.length - 1) {
     return values[0];
   }

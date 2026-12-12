@@ -13,6 +13,7 @@ import FormationEditor from '@/components/formation/FormationEditor';
 import { FormationProvider } from '@/components/formation/FormationProvider';
 import Button from '@/components/inputs/button/Button';
 import Toggle from '@/components/inputs/toggle/Toggle';
+import Tooltip from '@/components/tooltip/Tooltip';
 import { ArtifactSet } from '@/utils/types';
 import { compareStrings, generateCookies, getCookie, joinStrings, setCookie } from '@/utils/utils';
 
@@ -40,7 +41,9 @@ const Index: FC = () => {
     },
     {
       label: 'Benchmarks',
-      tooltip: <span>Beta Feature. Expect Bugs or drastic changes. Possible data/desync issues</span>,
+      tooltip: (
+        <span className="text-xs">Beta Feature. Expect Bugs or drastic changes. Possible data/desync issues</span>
+      ),
     },
   ];
   const isFormation = tab === 0;
@@ -178,7 +181,7 @@ const Index: FC = () => {
                 </Button>
               ))}
             </div>
-            <div className="container-primary flex flex-row gap-2">
+            <div className="container-primary flex flex-row gap-2 items-center">
               {isFormation && (
                 <Toggle
                   variant="switch"
@@ -191,6 +194,16 @@ const Index: FC = () => {
                   tooltip={<p className="text-sm">Check for duplicate heroes across all teams</p>}
                   solidTooltip
                 />
+              )}
+              {isBenchmark && (
+                <span className="relative group text-white hover:text-tertiary-400 z-10">
+                  <Icon icon="mdi:question-mark-circle-outline" />
+                  {
+                    <Tooltip className="text-left font-medium text-base bottom-0 translate-y-full left-1/2 -translate-x-1/2">
+                      <span className="text-xs">Left/Right Click to cycle icons</span>
+                    </Tooltip>
+                  }
+                </span>
               )}
               <Button
                 className="inline-flex gap-1 justify-center items-center"

@@ -1,3 +1,4 @@
+import { Icon } from '@iconify/react/dist/iconify.js';
 import { useMemo, useState } from 'react';
 
 import type { TileData } from '@/components/formation/types';
@@ -5,9 +6,11 @@ import type { ModeChanges } from '@/components/hex-tiles/types';
 import type { FC, ReactNode } from 'react';
 
 import EditorAscension from '@/components/ascension-card/EditorAscension';
-import { filterPairs } from '@/components/ascension-card/utils';
+import IconExWeapon from '@/components/ascension-card/IconExWeapon';
+import { ExWeapon } from '@/components/ascension-card/types';
+import { filterExWeapons, filterPairs } from '@/components/ascension-card/utils';
 import BenchmarkValue from '@/components/benchmark/BenchmarkValue';
-import { getFactionPriorityOrder } from '@/components/benchmark/utils';
+import { cycle, getFactionPriorityOrder } from '@/components/benchmark/utils';
 import ButtonArtifact from '@/components/formation/ButtonArtifact';
 import { useFormation } from '@/components/formation/FormationProvider';
 import { AlwaysShowStates, ObstacleStates, TileIndexToPosition } from '@/components/formation/types';
@@ -56,6 +59,10 @@ const EditorArena: FC<EditorArena> = ({
   const [firstPlayerRow, setFirstPlayerRow] = useState<number>();
   const [lastPlayerRow, setLastPlayerRow] = useState<number>();
   const [title, setTitle] = useState<string>('');
+  const [rating, setRating] = useState<ExWeapon>('+25');
+  const ratings = ExWeapon.filter(value => filterExWeapons(value, 'Supreme+'));
+
+  const ratingIsNone = !compareStrings(rating, 'None');
 
   const isTopRight = getIsTopRight(tileData);
 
@@ -203,7 +210,30 @@ const EditorArena: FC<EditorArena> = ({
   return (
     <div className="container-primary flex size-full w-min flex-col items-center gap-2">
       <div className="inset-black p-2 rounded-lg size-full flex items-center justify-center m-auto">
-        <div id={id} className="relative flex flex-col w-full gap-2">
+        <div id={id} className="relative flex flex-col w-full gap-2 items-center">
+          <button
+            className={joinStrings(
+              'group flex items-center justify-center hover:brightness-110 cursor-pointer pointer-events-auto w-32 h-8',
+              ratingIsNone && 'export-ignore',
+            )}
+            onClick={() => {
+              setRating(cycle(ratings, rating));
+            }}
+            onContextMenu={e => {
+              if (e.shiftKey) {
+                return;
+              }
+
+              e.preventDefault();
+              setRating(cycle(ratings, rating, { reverse: true }));
+            }}
+          >
+            {ratingIsNone ? (
+              <Icon className="text-lg" icon="akar-icons:eye-slashed" />
+            ) : (
+              <IconExWeapon src={rating} className="w-full" type="Card" size="h-8" />
+            )}
+          </button>
           <Text
             id={`benchmark-title-${id}`}
             label="Title"

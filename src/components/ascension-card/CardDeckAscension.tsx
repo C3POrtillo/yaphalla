@@ -17,17 +17,20 @@ interface CardDeckAscensionProps extends PropsWithChildren, CardAscensionProps {
   hasLabel?: boolean;
 }
 
-const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label, styleType }) => {
+const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label, styleType, variant = 'full' }) => {
   const { filters, ...filterProps } = useHeroFilters();
   const { regexSearch } = filters;
   const { filterClass, filterFaction } = filterProps;
   const isTeam = !!units?.size;
+  const isInset = !compareStrings(styleType || '', 'inset');
+  const isBenchmark = !compareStrings(variant, 'benchmark');
 
   return (
     <div
       id={label ? kebabCase(label) : undefined}
       className={joinStrings(
-        !compareStrings(styleType || '', 'inset') && 'container-primary',
+        isInset && 'container-primary',
+        isBenchmark && 'h-min',
         'flex flex-col gap-2 items-center justify-start',
       )}
     >
@@ -38,7 +41,12 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
       )}
 
       {hasLabel && <h2 className="text-lg w-full text-center">{label}</h2>}
-      <div className="flex flex-row flex-wrap gap-2 justify-center size-full">
+      <div
+        className={joinStrings(
+          'gap-2 size-full',
+          !isBenchmark ? 'flex flex-row flex-wrap justify-center ' : 'grid grid-cols-1 w-22',
+        )}
+      >
         {!isTeam &&
           SortedHeroes?.filter(({ hero }) => filterPairs(hero)).map((heroData, i) => {
             const { hero } = heroData;
@@ -53,14 +61,14 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
 
             return (
               <HeroDataProvider key={`${hero}-${i}`} id={i} hero={hero} save>
-                <CardAscension styleType={styleType} cardClassName={!showCard && 'hidden'} />
+                <CardAscension styleType={styleType} cardClassName={!showCard && 'hidden'} variant={variant} />
               </HeroDataProvider>
             );
           })}
         {isTeam &&
           Array.from(units, (hero, i) => (
-            <HeroDataProvider key={`${hero}-${i}`} id={i} hero={hero}>
-              <CardAscension styleType={styleType} />
+            <HeroDataProvider key={`${hero}-${i}`} id={i} hero={hero} save>
+              <CardAscension styleType={styleType} variant={variant} />
             </HeroDataProvider>
           ))}
       </div>

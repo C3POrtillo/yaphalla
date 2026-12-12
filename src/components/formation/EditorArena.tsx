@@ -159,7 +159,7 @@ const EditorArena: FC<EditorArena> = ({
       >
         {isLast && (
           <>
-            <ButtonArtifact index={0} label="A1" {...getArtifactProps()} />
+            <ButtonArtifact playerType={0} label="A1" {...getArtifactProps()} />
             <Logo logo={isTopRight ? 'dog' : logo} hideLogo={hideLogo} />
           </>
         )}
@@ -209,7 +209,7 @@ const EditorArena: FC<EditorArena> = ({
         {isFirst && (
           <>
             <Logo logo={(isTopRight && logo) || 'cat'} hideLogo={hideLogo} />
-            <ButtonArtifact index={1} label="A2" {...getArtifactProps()} />
+            <ButtonArtifact playerType={1} label="A2" {...getArtifactProps()} />
           </>
         )}
       </div>

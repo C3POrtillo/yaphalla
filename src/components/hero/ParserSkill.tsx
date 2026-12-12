@@ -80,7 +80,7 @@ const ParserSkill: FC<ParserSkillProps> = ({ Description, Args, PlusArgs, prefix
     <>
       <div className="flex flex-col my-1 input-secondary size-sm !cursor-auto !text-white">
         {prefix}
-        <div className="inline-block text-base whitespace-pre-wrap lg:text-lg">{skill}</div>
+        <div className="inline-block text-base whitespace-pre-wrap">{skill}</div>
       </div>
       {hasLine && <hr className="w-full border-b-1 border-primary-750" />}
     </>

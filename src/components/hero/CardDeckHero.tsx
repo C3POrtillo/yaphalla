@@ -1,7 +1,8 @@
 'use client';
-import { type FC, useState } from 'react';
+import { useState } from 'react';
 
 import type { HeroDetailProps } from '@/components/hero/HeroDetail';
+import type { FC } from 'react';
 
 import Container from '@/components/container/Container';
 import CardHero from '@/components/hero/CardHero';

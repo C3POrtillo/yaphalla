@@ -22,7 +22,7 @@ const SkillKeyword: FC<SkillKeywordProps> = ({ value, label }) => {
   return (
     <div className="relative inline-flex group justify-center align-bottom">
       <div className="inline-flex items-center align-baseline whitespace-pre gap-0.25">
-        {<span className="text-green-400 underline decoration-dotted">{value}</span>}
+        {<span className="text-green-400 underline underline-offset-4 decoration-dotted decoration-2">{value}</span>}
       </div>
       {(!!keywordTooltip || typeof keywordTooltip === 'string') && (
         <Tooltip

@@ -7,11 +7,13 @@ import type { Dispatch, FC, SetStateAction } from 'react';
 
 import EditorAscension from '@/components/ascension-card/EditorAscension';
 import { filterPairs } from '@/components/ascension-card/utils';
+import BenchmarkEditor from '@/components/benchmark/BenchmarkEditor';
 import Container from '@/components/container/Container';
 import FormationEditor from '@/components/formation/FormationEditor';
 import { FormationProvider } from '@/components/formation/FormationProvider';
 import Button from '@/components/inputs/button/Button';
 import Toggle from '@/components/inputs/toggle/Toggle';
+import Tooltip from '@/components/tooltip/Tooltip';
 import { ArtifactSet } from '@/utils/types';
 import { compareStrings, generateCookies, getCookie, joinStrings, setCookie } from '@/utils/utils';
 
@@ -37,39 +39,51 @@ const Index: FC = () => {
       label: 'Ascensions',
       disabled: !allUnits.size,
     },
+    {
+      label: 'Benchmarks',
+      tooltip: (
+        <p className="text-xs">
+          {'Beta Feature. Expect bugs or drastic changes.\nPossible data/desync issues when changing tabs'}
+        </p>
+      ),
+    },
   ];
   const isFormation = tab === 0;
   const isAscension = tab === 1;
-  const teamButtons = teams.map((_, i) => (
-    <Fragment key={i}>
-      <Button
-        onClick={() => {
-          if (!isAscension) {
-            setTeamIndex(i);
-          } else {
-            const target = document.getElementById(`team-${i}`);
-            if (!target) {
-              return;
-            }
+  const isBenchmark = tab === 2;
+  const teamButtons = teams.map((_, i) => {
+    const isSelected = !isAscension && teamIndex === i;
 
-            const top = target.getBoundingClientRect().top + window.scrollY + 264;
-            window.scrollTo({ top, behavior: 'smooth' });
-          }
-        }}
-        className="flex grow justify-center"
-        hierarchy="tertiary"
-        selected={!isAscension && teamIndex === i}
-        size="sm"
-        hasActiveBorder
-        disabled={isAscension}
-      >
-        {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
-      </Button>
-      {(i - 4) % 5 === 0 && i < maxTeams - 1 && (
-        <hr key={`${i}-divider`} className="hidden h-full border-x-1 border-primary-750 2xl:block" />
-      )}
-    </Fragment>
-  ));
+    return (
+      <Fragment key={i}>
+        <Button
+          onClick={() => {
+            if (!isAscension) {
+              setTeamIndex(i);
+            } else {
+              const target = document.getElementById(`team-${i + 1}`);
+              if (!target) {
+                return;
+              }
+              const top = target.getBoundingClientRect().top + window.scrollY - 236;
+              window.scrollTo({ top, behavior: 'smooth' });
+            }
+          }}
+          className="flex grow justify-center"
+          hierarchy="tertiary"
+          selected={isSelected}
+          size="sm"
+          hasActiveBorder
+          // disabled={isAscension}
+        >
+          {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
+        </Button>
+        {(i - 4) % 5 === 0 && i < maxTeams - 1 && (
+          <hr key={`${i}-divider`} className="hidden h-full border-x-1 border-primary-750 2xl:block" />
+        )}
+      </Fragment>
+    );
+  });
   const formations = teams.map(({ units, ...props }, i) => {
     const teamSet = new Set(Object.values(units).map(({ unit }) => unit));
 
@@ -82,7 +96,8 @@ const Index: FC = () => {
         allUnits={unique ? allUnits : teamSet}
         {...props}
       >
-        {isFormation && <FormationEditor />}
+        <FormationEditor className={!isFormation ? 'hidden' : ''} />
+        <BenchmarkEditor className={!isBenchmark ? 'hidden' : ''} />
       </FormationProvider>
     );
   });
@@ -150,10 +165,10 @@ const Index: FC = () => {
 
   return (
     <>
-      <Container className="min-w-full p-2 pb-0">
+      <Container className={joinStrings('min-w-full p-2 pb-0', isAscension && 'sticky top-18 z-100')}>
         <div className="flex flex-col gap-2 items-center min-w-2/3 @2xl:w-full 2xl:w-fit">
           <div className="flex flex-col w-full justify-between gap-2 xl:flex-row">
-            <div className="container-primary flex flex-row gap-2">
+            <div className="container-primary flex flex-row gap-2 z-10 items-center">
               {tabs.map(({ label, ...props }, i) => (
                 <Button
                   key={`${i}-${label}`}
@@ -167,8 +182,20 @@ const Index: FC = () => {
                   {label}
                 </Button>
               ))}
+              {isBenchmark && (
+                <span className="relative group text-white hover:text-tertiary-400">
+                  <Icon icon="mdi:question-mark-circle-outline" />
+                  {
+                    <Tooltip className="text-left font-medium text-base bottom-0 translate-y-full left-1/2 -translate-x-1/2">
+                      <p className="text-xs">
+                        {'Left/Right Click to cycle icons.\nRight Click hero to set swap/alt. tile'}
+                      </p>
+                    </Tooltip>
+                  }
+                </span>
+              )}
             </div>
-            <div className="container-primary flex flex-row gap-2">
+            <div className="container-primary flex flex-row gap-2 items-center">
               {isFormation && (
                 <Toggle
                   variant="switch"
@@ -205,7 +232,9 @@ const Index: FC = () => {
         </div>
       </Container>
       {formations}
-      <div className={joinStrings('mt-2 flex flex-col gap-4', isFormation && 'hidden')}>{ascensionEditor}</div>
+      <Container className={joinStrings('mt-2 flex flex-col gap-4 max-w-11/12 w-fit', !isAscension && 'hidden')}>
+        {ascensionEditor}
+      </Container>
     </>
   );
 };

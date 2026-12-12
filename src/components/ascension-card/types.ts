@@ -66,3 +66,30 @@ export const WeaponLimits: Partial<Record<Ascension, string>> = {
   'Paragon 4': '+45',
   Crown: '+25',
 } as const;
+
+export const refineLabels = {
+  '+30': 'R1',
+  '+35': 'R2',
+  '+40': 'R3',
+  '+45': 'R4',
+} as const;
+
+export const charmsByColor = {
+  blue: ['Focus', 'Glory', 'Resolute', 'Sturdy'],
+  green: ['Healer', 'Recovering', 'Wizard'],
+  indigo: ['Acute', 'Combat', 'Mystic', 'Ruthless'],
+  orange: ['Balanced', 'Bloodlust', 'Cheetah'],
+  purple: ['Arcane', 'Blast', 'Destructive'],
+  red: ['Butcher', 'Reaper', 'Titanic'],
+  teal: ['Gale', 'Overloaded', 'Swift'],
+  white: ['Eagle', 'Energy', 'Insight', 'Sorcery'],
+  yellow: ['Bear', 'Ironwall', 'Vigorous'],
+} as const;
+
+type CharmColor = keyof typeof charmsByColor;
+
+export type Charm = 'None' | (typeof charmsByColor)[CharmColor][number];
+
+export const colorByCharms = Object.fromEntries(
+  Object.entries(charmsByColor).flatMap(([color, charms]) => charms.map(charm => [charm, color])),
+) as Record<Charm, CharmColor>;

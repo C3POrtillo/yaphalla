@@ -17,7 +17,7 @@ export const getRowCount = ({ isXxxlScreen, isXxlScreen, isXlScreen, isMdScreen 
     return 16;
   }
   if (isXxlScreen) {
-    return 12;
+    return 11;
   }
   if (isXlScreen) {
     return 8;

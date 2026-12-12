@@ -108,7 +108,7 @@ const HeroGrid: FC<HeroGridProps> = ({ disabled, ...props }) => {
     <div className="container-primary w-full flex flex-col grow gap-2 p-2 max-h-fit">
       <HeroFilter {...filterProps}>{unitOptions}</HeroFilter>
       <div className="inset-black scroll-bar-thin scroll-bar-auto relative flex grow flex-row justify-center min-h-[41rem] max-h-[41rem] overflow-auto">
-        <div className="z-10 flex flex-row flex-wrap pt-8 h-max mb-2 w-min">
+        <div className="z-10 flex flex-row flex-wrap pt-8 h-max mb-5 w-min">
           <HeroButtons disabled={disabled} variant={variant} isHighlight={isHighlight} {...filterProps} {...props} />
         </div>
       </div>

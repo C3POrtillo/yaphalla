@@ -99,13 +99,13 @@ const ParserTale: FC<ParserTaleProps> = ({ hero, StoryID, Story, IsDefaultUnlock
           alt={`Tale ${StoryID}`}
           fill
         />
-        <div className="absolute text-outline inset-0 z-10 flex size-full items-center justify-center text-center text-2xl text-tertiary-600 pt-2">
+        <div className="absolute text-outline inset-0 z-10 flex size-full items-center justify-center text-center text-xl text-tertiary-600 pt-2 font-afk-journey font-thin">
           {StoryID}
         </div>
       </div>
       <div
         className={joinStrings(
-          'inset-secondary text-lg text-left size-full min-h-16 inline-block ease-in-out text-lg lg:text-xl !text-white',
+          'inset-secondary text-left size-full min-h-16 inline-block ease-in-out text-lg !text-white font-afk-journey font-thin',
           !isOpen && 'blur-sm',
         )}
       >

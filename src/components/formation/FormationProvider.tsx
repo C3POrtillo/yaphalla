@@ -62,7 +62,7 @@ interface FormationContextType {
   setBaseHex: Dispatch<SetStateAction<BaseHexes | undefined>>;
   outline: BaseHexes | undefined;
   setOutline: Dispatch<SetStateAction<BaseHexes | undefined>>;
-  updateArena: (tile: TileData) => void;
+  updateArena: (tile: TileData, nextDrawType?: number) => void;
   updateUnit: (tile: TileData) => void;
   addUnit: (unit: string, sameUnit: boolean) => void;
   playerFaction?: Talents;
@@ -110,7 +110,7 @@ export const FormationProvider: FC<FormationProviderProps> = ({
   const [tileData, setTileData] = useState<number[]>([...ArenaPresets['Arena I']]);
   const [preset, setPreset] = useState<string>('Arena I');
   const [currentTile, setCurrentTile] = useState<number>();
-  const [drawType, setDrawType] = useState<number>(0);
+  const [drawType, setDrawType] = useState<number>(1);
   const [hideTalents, setHideTalents] = useState<boolean>(true);
   const [hideEmpty, setHideEmpty] = useState<boolean>(true);
   const [hideEnemy, setHideEnemy] = useState<boolean>(true);
@@ -134,11 +134,16 @@ export const FormationProvider: FC<FormationProviderProps> = ({
   const validDropOccurred = useRef<boolean>(false);
 
   const updateArena = useCallback(
-    (tile: TileData) =>
+    (tile: TileData, nextDrawType?: number) =>
       setTileData(prev =>
         prev.map((prevTile, index) => {
           if (tile.index === index) {
             setPreset('Custom');
+            if (nextDrawType !== undefined) {
+              setDrawType(nextDrawType);
+
+              return nextDrawType;
+            }
 
             if (prevTile === drawType) {
               setUnits(prevUnits => {

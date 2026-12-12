@@ -4,6 +4,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'AFK Journey';
+  src: url('/fonts/afk_journey.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+}
+
+
 @theme {
   --breakpoint-xs: 525px;
   --breakpoint-3xl: 1920px;
@@ -63,8 +72,32 @@
   --color-legendary-400: #FF5B55;
   --color-mythic-400: #A3F1EF;
   --color-supreme-400: #E67E22;
+  --color-supreme: #76583B;
+  --color-paragon-1: #87517F;
+  --color-paragon-2: #897F49;
+  --color-paragon-3: #730A15;
+  --color-paragon-4: #546A77;
+  --color-charm-blue: #0F4595;
+  --color-charm-blue-light: #9AB7E3;
+  --color-charm-green: #0D6838;
+  --color-charm-green-light: #90CEAD;
+  --color-charm-indigo: #2A2A8E;
+  --color-charm-indigo-light: #8F8FD1;
+  --color-charm-orange: #723009;
+  --color-charm-orange-light: #EAA982;
+  --color-charm-purple: #550D86;
+  --color-charm-purple-light: #BB8CDB;
+  --color-charm-red: #80101C;
+  --color-charm-red-light: #EC8894;
+  --color-charm-teal: #0D4556;
+  --color-charm-teal-light: #87B0BC;
+  --color-charm-white: #706FA9;
+  --color-charm-white-light: #CACAE3;
+  --color-charm-yellow: #834B00;
+  --color-charm-yellow-light: #FFCD8A;
   --font-lato: 'Lato', sans-serif;
   --font-langar: 'Langar', cursive;
+  --font-afk-journey: 'AFK Journey', sans-serif;
 }
 
 @layer base {
@@ -123,6 +156,66 @@
       @apply bg-gradient-to-br from-(--celestial-300) via-(--hypogean-800) to-neutral-950;
     }
   }
+  .benchmark {
+    @apply rounded-tl-2xl rounded-br-2xl;
+  }
+  .resonance {
+    @apply rounded-tl-xl rounded-br-xl;
+  }
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type="number"]{
+    -moz-appearance: textfield;
+    appearance: textfield;
+  }
+  .benchmark::placeholder {
+    @apply text-sm pl-0 flex;
+  }
+  .benchmark.supreme {
+    @apply bg-supreme/40;
+  }
+  .benchmark.paragon-1 {
+    @apply bg-paragon-1/40;
+  }
+  .benchmark.paragon-2 {
+    @apply bg-paragon-2/40;
+  }
+  .benchmark.paragon-3 {
+    @apply bg-paragon-3/40;
+  }
+  .benchmark.paragon-4 {
+    @apply bg-paragon-4/40;
+  }
+  .charm-blue {
+    @apply inset-ring-charm-blue bg-charm-blue-light border-charm-blue;
+  }
+  .charm-green {
+    @apply inset-ring-charm-green bg-charm-green-light border-charm-green;
+  }
+  .charm-indigo {
+    @apply inset-ring-charm-indigo bg-charm-indigo-light border-charm-indigo;
+  }
+  .charm-orange {
+    @apply inset-ring-charm-orange bg-charm-orange-light border-charm-orange;
+  }
+  .charm-purple {
+    @apply inset-ring-charm-purple bg-charm-purple-light border-charm-purple;
+  }
+  .charm-red {
+    @apply inset-ring-charm-red bg-charm-red-light border-charm-red;
+  }
+  .charm-teal {
+    @apply inset-ring-charm-teal bg-charm-teal-light border-charm-teal;
+  }
+  .charm-white {
+    @apply inset-ring-charm-white bg-charm-white-light border-charm-white;
+  }
+  .charm-yellow {
+    @apply inset-ring-charm-yellow bg-charm-yellow-light border-charm-yellow;
+  }
   .logo {
     @apply h-12;
     aspect-ratio: 1735 / 577;
@@ -151,7 +244,9 @@
     --webkit-transition: ease-in-out .1s;
     transition-propery: all;
   }
-  .hex-overlay:hover::after, .drag-overlay::after {
+  .hex-overlay:hover::after,
+  .group:hover .hex-overlay::after,
+  .drag-overlay::after {
     @apply bg-white opacity-20;
   }
   .disabled-overlay::after {
@@ -375,7 +470,7 @@
     @apply p-2 rounded-lg shadow-sm shadow-black;
   }
   .container-primary {
-    @apply bg-primary-950/80 border-1 border-primary-900;
+    @apply bg-primary-950/80 border-1 border-primary-900 backdrop-blur-md;
   }
   .container-secondary {
     @apply bg-primary-700/80;
@@ -454,3 +549,4 @@
     aspect-ratio: 180 / 248;
   }
 }
+

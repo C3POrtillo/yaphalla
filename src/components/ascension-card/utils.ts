@@ -1,13 +1,16 @@
 import type { ExWeapon } from '@/components/ascension-card/types';
 
 import { WeaponLimits } from '@/components/ascension-card/types';
-import { Ascension } from '@/utils/types';
+import { Ascension, PhantimalSet } from '@/utils/types';
 import { compareStrings } from '@/utils/utils';
 
 export const filterPairs = (unit: string) => {
+  if (PhantimalSet.has(unit)) {
+    return false;
+  }
   switch (unit) {
     case 'Phraesto Clone':
-      return false;
+    case 'Zanie Turret':
     case 'Elijah':
     case 'Lailah':
       return false;

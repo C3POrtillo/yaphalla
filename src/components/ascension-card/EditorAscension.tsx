@@ -6,19 +6,21 @@ import CardDeckAscension from '@/components/ascension-card/CardDeckAscension';
 
 interface EditorAscensionProps extends CardAscensionProps {
   teams?: Set<string>[];
+  label?: string;
   hasLabel?: boolean;
 }
 
-const EditorAscension: FC<EditorAscensionProps> = ({ teams, styleType, hasLabel }) =>
+const EditorAscension: FC<EditorAscensionProps> = ({ teams, styleType, label, hasLabel, variant = 'full' }) =>
   teams?.map(
     (units, i) =>
       !!units.size && (
         <CardDeckAscension
           key={`ascension-deck-${i}`}
           units={units}
-          label={`Team ${i + 1}`}
+          label={label ? `${label} ${i + 1}` : `Team ${i + 1}`}
           hasLabel={hasLabel}
           styleType={styleType}
+          variant={variant}
         />
       ),
   );

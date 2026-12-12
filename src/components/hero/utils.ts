@@ -340,9 +340,9 @@ export const getHeroAllDetails = async (hero: string, isNPC = false) => {
   if (res.status !== 200) {
     return null;
   }
-  const { Info, Story, Skills } = (await res.json()) as HeroJSON;
+  const { Info, Story, Skills, Charms } = (await res.json()) as HeroJSON;
 
-  return { Info, Story, Skills };
+  return { Info, Story, Skills, Charms };
 };
 
 const nullOrValue = (data: unknown) => (Number(data) === -1 ? null : data);
@@ -408,6 +408,7 @@ export const formatApiData = async (hero: string, id: string) => {
       description: Description,
       tier: UnitRarity,
       damageType: DamageType,
+      charms: heroData.Charms,
       ...images,
       tierImage: getImageURL(`${imagePath}tier/${UnitRarity.toLocaleLowerCase()}.png`),
       damageTypeImage: getImageURL(`${imagePath}damage/${DamageType.toLocaleLowerCase()}.png`),

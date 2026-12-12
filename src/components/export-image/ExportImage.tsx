@@ -14,6 +14,7 @@ interface ExportImageProps extends ButtonProps {
   onClick: () => void;
   hasContainer?: boolean;
   size?: 'sm' | 'base';
+  className?: string;
 }
 
 const ExportImage: FC<ExportImageProps> = ({
@@ -23,6 +24,7 @@ const ExportImage: FC<ExportImageProps> = ({
   hasContainer = true,
   selected,
   size = 'base',
+  className,
 }) => {
   const handleClick = async (action: (image: string, file: string | undefined) => Promise<void>) => {
     const image = await getImage();
@@ -55,6 +57,7 @@ const ExportImage: FC<ExportImageProps> = ({
       className={joinStrings(
         hasContainer && 'container-primary',
         'w-full flex flex-col grow gap-2 items-center lg:flex-row',
+        className,
       )}
     >
       {buttons.map(({ onClick, label, icon, ...props }) => (

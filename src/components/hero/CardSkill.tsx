@@ -1,10 +1,11 @@
 'use client';
 import { useState } from 'react';
 
+import type { HeroSkill } from '@/components/hero/types';
 import type { FC } from 'react';
 
 import ParserSkill from '@/components/hero/ParserSkill';
-import { type HeroSkill, Label, SkillMap } from '@/components/hero/types';
+import { Label, SkillMap } from '@/components/hero/types';
 import { getBaseUnlock, getLevelUnlock } from '@/components/hero/utils';
 import Toggle from '@/components/inputs/toggle/Toggle';
 import { PhantimalSet } from '@/utils/types';
@@ -85,7 +86,7 @@ const CardSkill: FC<CardSkillProps> = ({
         {isFull ? (
           <ParserSkill hero={hero} hasLine={!!Levels?.length} {...props} DisplaySlot={slot} />
         ) : (
-          <p className="flex flex-col my-1 input-secondary size-sm !cursor-auto !text-white text-base lg:text-lg">
+          <p className="flex flex-col my-1 input-secondary size-sm !cursor-auto !text-white text-base">
             {SimpleDescription}
           </p>
         )}

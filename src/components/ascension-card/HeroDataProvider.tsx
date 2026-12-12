@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react';
 
-import type { AscensionCardType, ExWeapon } from '@/components/ascension-card/types';
+import type { AscensionCardType, Charm, ExWeapon } from '@/components/ascension-card/types';
 import type { Ascension } from '@/utils/types';
 import type { Dispatch, FC, PropsWithChildren, SetStateAction } from 'react';
 
@@ -26,6 +26,9 @@ interface HeroDataContextType {
   isExport: boolean;
   setExport: Dispatch<SetStateAction<boolean>>;
   hasEx: boolean;
+  allCharms: Charm[];
+  charm: Charm;
+  setCharm: Dispatch<SetStateAction<Charm>>;
 }
 
 const HeroDataContext = createContext<HeroDataContextType | undefined>(undefined);
@@ -36,8 +39,29 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
   const [type, setType] = useState<AscensionCardType>('Card');
   const [ascension, setAscension] = useState<Ascension>('Supreme+');
   const [exWeapon, setExWeapon] = useState<ExWeapon>('+5');
+  const [allCharms, setAllCharms] = useState<Charm[]>([]);
+  const [charm, setCharm] = useState<Charm>('None');
   const hasEx = enableExWeapon(ascension);
   const exportId = `${hero}-${id}`;
+
+  useEffect(() => {
+    const getAllCharms = async () => {
+      try {
+        const res = await fetch(`/api/heroes/${hero}`);
+        const { charms } = (await res.json()) as { charms: string[] };
+        setAllCharms([
+          'None',
+          ...charms
+            .filter(data => data.endsWith('VI'))
+            .map(data => data.split(' ')[0] as Charm)
+            .sort((a, b) => compareStrings(a, b)),
+        ]);
+      } catch {
+        return null;
+      }
+    };
+    getAllCharms();
+  }, []);
 
   useEffect(() => {
     setExWeapon(forceExWeapon(exWeapon, ascension));
@@ -47,26 +71,30 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
     if (!save) {
       return;
     }
-    const loadCookies = async () => {
+
+    const loadCookies = () => {
       Object.entries({
         type: setType,
         ascension: setAscension,
         exWeapon: setExWeapon,
       }).forEach(([key, set]) => {
         const cookie = getCookie(`${exportId}-${key}`);
+
         if (cookie) {
-          if (!compareStrings(cookie, 'undefined')) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(undefined as any);
-          } else {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(cookie as any);
-          }
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          set(compareStrings(cookie, 'undefined') ? (cookie as any) : (undefined as any));
         }
       });
+
       setLoaded(true);
     };
+
     loadCookies();
+    window.addEventListener('update investment', loadCookies);
+
+    return () => {
+      window.removeEventListener('update investment', loadCookies);
+    };
   }, []);
 
   useEffect(() => {
@@ -85,7 +113,7 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
         },
         exportId,
       ).forEach(cookie => {
-        setCookie(cookie);
+        setCookie(cookie, 'update investment');
       });
     };
     saveCookies();
@@ -106,6 +134,9 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
         isExport,
         setExport,
         hasEx,
+        allCharms,
+        charm,
+        setCharm,
       }}
     >
       {children}

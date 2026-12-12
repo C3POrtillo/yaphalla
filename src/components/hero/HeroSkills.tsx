@@ -11,7 +11,7 @@ interface HeroSkillsProps {
 }
 
 const HeroSkills: FC<HeroSkillsProps> = ({ hero, skills, isNPC }) => (
-  <div className="w-full flex flex-row flex-wrap justify-center">
+  <div className="w-full flex flex-row flex-wrap justify-center font-afk-journey font-thin">
     {skills
       .filter(Boolean)
       .sort(({ DisplaySlot: a }, { DisplaySlot: b }) => sortData(a, b))

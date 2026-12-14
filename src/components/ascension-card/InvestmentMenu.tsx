@@ -32,14 +32,12 @@ const InvestmentMenu: FC<InvestmentMenu> = ({ variant, options, optionIcons, cal
   const isCharm = !compareStrings(variant, 'charm');
   const charmIsNone = !compareStrings(charm, 'None');
   const hideIcon = <Icon className="text-lg" icon="akar-icons:eye-slashed" />;
+  const ignoreInvestment =
+    ((isExWeapon && (exIsNoneOr0 || !hasEx)) || (isAscension && ascensionIsNone) || (isCharm && charmIsNone)) &&
+    'export-ignore';
 
   return (
-    <div
-      className={joinStrings(
-        'flex relative',
-        ((isExWeapon ? exIsNoneOr0 || !hasEx : ascensionIsNone) || (isCharm && charmIsNone)) && 'export-ignore',
-      )}
-    >
+    <div className={joinStrings('flex relative', ignoreInvestment)}>
       {!(isExWeapon && ascensionIsNone) && (
         <button
           className="cursor-pointer pointer-events-auto group input-tertiary rounded-sm p-0.5"

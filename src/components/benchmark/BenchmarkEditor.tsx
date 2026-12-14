@@ -17,9 +17,6 @@ const BenchmarkEditor: FC<ComponentPropsWithoutRef<'section'>> = ({ className })
         <Container className={joinStrings('2xl:max-w-[1920px]', className)}>
           <EditorMain />
         </Container>
-        {modalActive && (
-          <Modal callback={() => setModalActive(false)}>{subMenu === 1 && <SelectBackgroundHex />}</Modal>
-        )}
       </>
     )
   );

@@ -10,6 +10,7 @@ export const CommunityLogos = {
   'the-eight': 'TheEight',
   bloodletter: 'Bloodletter',
   sabs: 'Sabs',
+  babao: 'Babao'
 } as const;
 
 export type CommunityLogos = keyof typeof CommunityLogos;

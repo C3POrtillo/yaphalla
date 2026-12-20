@@ -130,7 +130,7 @@ const Graveborn = {
   Marksman: ['Bonnie', 'Cecia', 'Nerion', 'Senea'],
   Mage: ['Carolina', 'Eryndor', 'Shemira', 'Viperian'],
   Rogue: ['Baden', 'Nara', 'Salazer', 'Silvina', 'Shadewing'],
-  Warrior: ['Hodgkin', 'Igor', 'Valka', 'Zorya'],
+  Warrior: ['Grezhul', 'Hodgkin', 'Igor', 'Valka', 'Zorya'],
 } as ClassData;
 
 const Celestial = {

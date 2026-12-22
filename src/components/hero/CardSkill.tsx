@@ -38,7 +38,7 @@ const CardSkill: FC<CardSkillProps> = ({
   );
 
   return (
-    <div className="container-primary flex flex-col size-full">
+    <div className="container-primary flex flex-col size-full max-h-100 overflow-auto scroll-bar-auto scroll-bar-thin !px-1">
       <span className="text-xs lg:text-sm">
         {heroLabel || bossLabel}
         {hasLabel && ' - '}
@@ -48,9 +48,8 @@ const CardSkill: FC<CardSkillProps> = ({
           </span>
         )}
       </span>
-
       <div className="flex flex-row items-end justify-between pb-1 border-b-2 border-tertiary-600">
-        <h3>{DisplayName}</h3>
+        <h3 className="font-medium">{DisplayName}</h3>
         <Toggle
           value={`${hero}-${DisplayName}`}
           variant="switch"

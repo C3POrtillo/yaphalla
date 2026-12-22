@@ -37,7 +37,7 @@ const CardHero: FC<CardHeroProps> = ({
       <div className="flex flex-row gap-2 items-center">
         <HexImage src={hero} path={getUnitPath(hero)} disabled />
         <div className="flex flex-col gap-2 w-full">
-          <h2 className="w-full border-tertiary-600 border-b-2 pb-1 !font-thin !text-lg">
+          <h2 className="w-full border-tertiary-600 border-b-2 pb-1 !font-medium !text-lg">
             {hasDetails && title ? `${hero} - ${title}` : label}
           </h2>
           <HeroDetail hero={hero} {...props}>
@@ -45,7 +45,7 @@ const CardHero: FC<CardHeroProps> = ({
           </HeroDetail>
         </div>
       </div>
-      {hasDetails && description && <p className="px-2 !font-thin">{description}</p>}
+      {hasDetails && description && <p className="px-2 !font-thin text-base">{description}</p>}
     </div>
   );
 

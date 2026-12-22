@@ -51,7 +51,7 @@ const CardAscension: FC<CardAscensionProps> = ({ styleType = 'container', cardCl
               isBenchmark && 'group rounded-full overflow-hidden size-8 items-center justify-center',
             )}
           >
-            <HexImage src={hero} path="unit" size={isBenchmark ? '2xs' : 'xs'} />
+            <HexImage src={hero} path="unit" size={isBenchmark ? '2xs' : 'xs'} disabled={!isBenchmark} />
             {isBenchmark && (
               <button
                 className={joinStrings(

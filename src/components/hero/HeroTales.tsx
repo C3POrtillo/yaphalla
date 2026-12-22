@@ -11,7 +11,7 @@ interface HeroTalesProps {
 
 const HeroTales: FC<HeroTalesProps> = ({ hero, tales }) =>
   !!tales && (
-    <div className="container-primary flex flex-col gap-1 w-full">
+    <div className="container-transparent flex flex-col gap-1 w-full">
       <h2 className="pb-2">Tales</h2>
       {tales
         .sort(({ StoryID: a }, { StoryID: b }) => sortData(a, b))

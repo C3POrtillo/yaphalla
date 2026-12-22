@@ -1,4 +1,5 @@
 import type { ExWeapon } from '@/components/ascension-card/types';
+import type { Faction } from '@/utils/types';
 
 import { WeaponLimits } from '@/components/ascension-card/types';
 import { Ascension, PhantimalSet } from '@/utils/types';
@@ -72,4 +73,23 @@ export const getSrc = (src: ExWeapon, omitPlus = false) => {
   }
 
   return omitPlus ? srcAsNumber : src;
+};
+
+export const getBackgroundColor = (faction: Faction) => {
+  switch (faction) {
+    case 'Lightbearer':
+      return 'gradient-lightbearer';
+    case 'Wilder':
+      return 'gradient-wilder';
+    case 'Mauler':
+      return 'gradient-mauler';
+    case 'Graveborn':
+      return 'gradient-graveborn';
+    case 'Celestial':
+      return 'gradient-celestial';
+    case 'Hypogean':
+      return 'gradient-hypogean';
+    case 'Dimensional':
+      return 'gradient-dimensional';
+  }
 };

@@ -19,7 +19,7 @@ interface RootProps extends PropsWithChildren {
 }
 
 const Root: FC<RootProps> = ({ head, children, hideBreadcrumbs }) => (
-  <html lang="en">
+  <html lang="en" className="scroll-bar-color">
     {/* eslint-disable-next-line @next/next/no-head-element */}
     <head>{head}</head>
     <body className="h-[100vh] snap-y">

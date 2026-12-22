@@ -30,7 +30,7 @@ const CardHero: FC<CardHeroProps> = ({
   const card = (
     <div
       className={joinStrings(
-        href ? 'w-full' : 'container-primary lg:max-w-1/3',
+        href ? 'w-full' : 'container-transparent lg:max-w-1/3',
         'flex flex-col gap-2 font-afk-journey',
       )}
     >

@@ -105,7 +105,7 @@ const ParserTale: FC<ParserTaleProps> = ({ hero, StoryID, Story, IsDefaultUnlock
       </div>
       <div
         className={joinStrings(
-          'inset-secondary text-left size-full min-h-16 inline-block ease-in-out text-lg !text-white font-afk-journey font-thin',
+          'inset-black text-left size-full min-h-16 inline-block ease-in-out text-lg !text-white font-afk-journey font-thin',
           !isOpen && 'blur-sm',
         )}
       >

@@ -54,7 +54,7 @@ const InvestmentMenu: FC<InvestmentMenu> = ({ variant, options, optionIcons, cal
       )}
       {isOpen && (
         <TooltipToggle
-          className="absolute bottom-0 left-1/2 right-0 translate-y-full -translate-x-1/2 export-ignore"
+          className="bottom-0 left-1/2 right-0 translate-y-full -translate-x-1/2 export-ignore"
           callback={() => setOpen(false)}
         >
           <div

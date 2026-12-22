@@ -234,7 +234,7 @@
   .hex-icon {
     aspect-ratio: 18 / 20;
   }
-  .hex-overlay::after, .drag-overlay::after {
+  :is(.hex-overlay, .drag-overlay)::after {
     @apply absolute opacity-0 inset-0 pointer-events-none disabled:bg-none;
     content: "";
     mask-image: var(--hex-mask); 
@@ -244,9 +244,7 @@
     --webkit-transition: ease-in-out .1s;
     transition-propery: all;
   }
-  .hex-overlay:hover::after,
-  .group:hover .hex-overlay::after,
-  .drag-overlay::after {
+  :is(.hex-overlay:hover, .drag-overlay, .group:hover .hex-overlay)::after {
     @apply bg-white opacity-20;
   }
   .disabled-overlay::after {
@@ -474,6 +472,9 @@
   }
   .container-secondary {
     @apply bg-primary-700/80;
+  }
+  :is(.container-primary, .container-secondary):has([data-open="true"]) {
+    z-index: 10;
   }
   .inset, .inset-primary, .inset-secondary, .inset-black {
     box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.50) inset;

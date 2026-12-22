@@ -76,7 +76,7 @@ const Dropdown: FC<DropdownProps> = ({
         <Icon icon={`mdi:${icon}`} />
       </Button>
       {isOpen && (
-        <div className="absolute z-10 top-full  w-full rounded-md !rounded-t-none border-primary-750 border-1 border-t-0 overflow-hidden">
+        <div className="absolute z-10 top-full w-full rounded-md !rounded-t-none border-primary-750 border-1 border-t-0 overflow-hidden" data-open={isOpen}>
           <div className="scroll-bar-auto scroll-bar-thin scroll-bar-left flex flex-col gap-1 p-1 bg-primary-950 max-h-50 overflow-y-auto">
             {!!filterId && (
               <div className="flex grow">

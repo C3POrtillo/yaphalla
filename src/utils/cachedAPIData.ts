@@ -1,0 +1,4368 @@
+export const CachedAPIData = {
+  Chippy: {
+    id: '002cw',
+    faction: 'Lightbearer',
+    class: 'Tank',
+    name: 'Chippy',
+    title: 'Acorn Knight',
+    description: 'An unreliable Hamster Warrior that has a small chance in dealing high damage with normal attacks.',
+    tier: 'R',
+    damageType: 'Physical',
+    charms: ['Magic Charm II', 'Magic Charm III', 'Magic Charm IV', 'Magic Charm V', 'Balanced Charm VI'],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Chippy.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Chippy.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/r.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Lucca: {
+    id: '004Zx',
+    faction: 'Lightbearer',
+    class: 'Tank',
+    name: 'Lucca',
+    title: 'Stalwart Fighter',
+    description: 'A brave tank capable of protecting teammates behind.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Focus Charm VI',
+      'Insight Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lucca.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lucca.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Lucius: {
+    id: '002uL',
+    faction: 'Lightbearer',
+    class: 'Tank',
+    name: 'Lucius',
+    title: 'The Lightbringer',
+    description: 'A Support Tank who can grant shields to multiple allies.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Wizard Charm VI',
+      'Recovering Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lucius.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lucius.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Temesia: {
+    id: '00fZb',
+    faction: 'Lightbearer',
+    class: 'Tank',
+    name: 'Temesia',
+    title: 'Lightsavior',
+    description: "A fearless Tank excels at sustainable charging and smashing the enemies' backline.",
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Temesia.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Temesia.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Evie: {
+    id: '01977',
+    faction: 'Lightbearer',
+    class: 'Support',
+    name: 'Evie',
+    title: 'Royal Envoy',
+    description:
+      'A Support who excels at infiltrating enemy lines and assisting allies from the enemy side of the battlefield.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Cheetah Charm VI',
+      'Wizard Charm VI',
+      'Recovering Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Evie.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Evie.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Fay: {
+    id: '01ijs',
+    faction: 'Lightbearer',
+    class: 'Support',
+    name: 'Fay',
+    title: 'Colorful Dancer',
+    description: 'A Support who wields an ancient gemstone that can enhance allies over a large area.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Sturdy Charm VI',
+      'Wizard Charm VI',
+      'Recovering Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Fay.png',
+    portraitImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Fay.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Hugin: {
+    id: '014K3',
+    faction: 'Lightbearer',
+    class: 'Support',
+    name: 'Hugin',
+    title: 'Maverick Smith',
+    description: 'A Support capable of enhancing allies and wielding an anvil.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Swift Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Hugin.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Hugin.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Peggy: {
+    id: '015d3',
+    faction: 'Lightbearer',
+    class: 'Support',
+    name: 'Peggy',
+    title: "Empire's Jewel",
+    description:
+      'The precious princess of the Lightbearer Empire, guarded by the royal guard as she heals her friends with her magic conch.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Healer Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Peggy.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Peggy.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Rowan: {
+    id: '015m7',
+    faction: 'Lightbearer',
+    class: 'Support',
+    name: 'Rowan',
+    title: 'The Roamer',
+    description: 'A witty Support who is skilled at providing high Energy and HP recovery for allies.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Ironwall Charm VI',
+      'Cheetah Charm VI',
+      'Wizard Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Rowan.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Rowan.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Atalanta: {
+    id: '024HK',
+    faction: 'Lightbearer',
+    class: 'Marksman',
+    name: 'Atalanta',
+    title: 'Fortune Finder',
+    description: 'A nimble Marksman who knows how to deal AoE damage at medium and short-range distances.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Butcher Charm VI',
+      'Sturdy Charm VI',
+      'Overloaded Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Atalanta.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Atalanta.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Gwyneth: {
+    id: '022iO',
+    faction: 'Lightbearer',
+    class: 'Marksman',
+    name: 'Gwyneth',
+    title: 'Dragonslayer Knight',
+    description:
+      'A master of the greatbow, this Marksman fires devastating arrows that punch straight through enemy defenses.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Gwyneth.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Gwyneth.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Marilee: {
+    id: '022Jr',
+    faction: 'Lightbearer',
+    class: 'Marksman',
+    name: 'Marilee',
+    title: "Forest's Arrow",
+    description: 'A deft Marksman who is better positioned farther from enemies.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Glory Charm VI',
+      'Mystic Charm VI',
+      'Overloaded Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Marilee.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Marilee.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Silven: {
+    id: '022HB',
+    faction: 'Lightbearer',
+    class: 'Marksman',
+    name: 'Silven',
+    title: 'Heir of Glory',
+    description:
+      'A Marksman with a strong sense of chivalry, skilled in using magic to control flying swords and manipulate gravity.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Blast Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Silven.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Silven.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Zanie: {
+    id: '025Pk',
+    faction: 'Lightbearer',
+    class: 'Marksman',
+    name: 'Zanie',
+    title: 'Timeless Tinkerer',
+    description: 'A Marksman who specializes in machinery and can deploy turrets during combat.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Vigorous Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Zanie.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Zanie.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  'Zanie Turret': {
+    id: '02oem',
+    faction: 'Lightbearer',
+    class: 'Marksman',
+    name: 'Zanie Turret',
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Zanie_Turret.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Zanie_Turret.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+  },
+  Cassadee: {
+    id: '036Iv',
+    faction: 'Lightbearer',
+    class: 'Mage',
+    name: 'Cassadee',
+    title: 'Azure Prodigy',
+    description: 'A Mage who is skilled at dealing AoE damage and imbuing buffs to allies.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Cheetah Charm VI',
+      'Mystic Charm VI',
+      'Ruthless Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Cassadee.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Cassadee.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Cyran: {
+    id: '034rd',
+    faction: 'Lightbearer',
+    class: 'Mage',
+    name: 'Cyran',
+    title: 'Umbral Weaver',
+    description: 'An ambitious Mage who casts a wide range of spells to confound enemies in battle.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Ironwall Charm VI',
+      'Mystic Charm VI',
+      'Gale Charm VI',
+      'Destructive Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Cyran.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Cyran.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Hammie: {
+    id: '032lM',
+    faction: 'Lightbearer',
+    class: 'Mage',
+    name: 'Hammie',
+    title: 'Acorn Mage',
+    description: 'A Hamster Mage who is passionate about food, and providing healing and bonuses to nearby allies.',
+    tier: 'R',
+    damageType: 'Magic',
+    charms: ['Magic Charm II', 'Magic Charm III', 'Magic Charm IV', 'Magic Charm V', 'Balanced Charm VI'],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Hammie.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Hammie.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/r.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Mirael: {
+    id: '032vZ',
+    faction: 'Lightbearer',
+    class: 'Mage',
+    name: 'Mirael',
+    title: 'Scarlet Sorceress',
+    description: 'A destructive Mage who is feeble but skilled at dealing high damage.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Glory Charm VI',
+      'Cheetah Charm VI',
+      'Sorcery Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Mirael.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Mirael.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Estrilda: {
+    id: '042CX',
+    faction: 'Lightbearer',
+    class: 'Rogue',
+    name: 'Estrilda',
+    title: 'Knight of Valor',
+    description:
+      "A light cavalry warrior who fights for her family's honor, moving freely across the battlefield and piercing enemy defenses with her lance.",
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Estrilda.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Estrilda.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Sinbad: {
+    id: '042HB',
+    faction: 'Lightbearer',
+    class: 'Rogue',
+    name: 'Sinbad',
+    title: 'Seaside Savant',
+    description: 'An agile Rogue adept at assessing the battlefield and countering the enemy.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Cheetah Charm VI',
+      'Insight Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Sinbad.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Sinbad.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Vala: {
+    id: '04b9E',
+    faction: 'Lightbearer',
+    class: 'Rogue',
+    name: 'Vala',
+    title: 'Phantom of Oakenfell',
+    description:
+      'An Assassin who can switch between ranged attack and melee attack modes during battles, and pose a huge threat to backline enemies.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Reaper Charm VI',
+      'Insight Charm VI',
+      'Destructive Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Vala.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Vala.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Walker: {
+    id: '042OQ',
+    faction: 'Lightbearer',
+    class: 'Rogue',
+    name: 'Walker',
+    title: 'Wildland Outlaw',
+    description: 'A steadfast Rogue who undertakes the bounties of the mightiest enemies and defeats them.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Butcher Charm VI',
+      'Vigorous Charm VI',
+      'Insight Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Walker.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Walker.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Korin: {
+    id: '054UY',
+    faction: 'Lightbearer',
+    class: 'Warrior',
+    name: 'Korin',
+    title: 'Wood Warden',
+    description: 'A Warrior who has magic arms and is skilled at dealing high damage to ranged enemies.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Glory Charm VI',
+      'Insight Charm VI',
+      'Healer Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Korin.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Korin.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Orion: {
+    id: '055aO',
+    faction: 'Lightbearer',
+    class: 'Warrior',
+    name: 'Orion',
+    title: 'Golden Prince',
+    description: 'The Prince of the Lightbearer Empire who fights with masterful swordplay and enchantments.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Orion.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Orion.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Perseus: {
+    id: '0514K',
+    faction: 'Lightbearer',
+    class: 'Warrior',
+    name: 'Perseus',
+    title: 'Chosen Champion',
+    description: 'A Warrior blessed by the God of Harvest, skilled with spear and shield.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Perseus.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Perseus.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Sonja: {
+    id: '055pX',
+    faction: 'Lightbearer',
+    class: 'Warrior',
+    name: 'Sonja',
+    title: 'Crimson Queenpin',
+    description: 'A dashing Warrior who forms alliances and shares power with allies.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Insight Charm VI',
+      'Wizard Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Sonja.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Sonja.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Thane: {
+    id: '055sU',
+    faction: 'Lightbearer',
+    class: 'Warrior',
+    name: 'Thane',
+    title: 'The Exalted',
+    description:
+      'A master Lightbearer swordsman who dominates the battlefield with swift, precise strikes. He constantly hones his skills through sparring.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Cheetah Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Thane.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Thane.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Valen: {
+    id: '055zP',
+    faction: 'Lightbearer',
+    class: 'Warrior',
+    name: 'Valen',
+    title: 'Roving Swordsman',
+    description: 'A Warrior who is skilled at dealing AoE damage and becomes stronger under his enhanced mode.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Valen.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Valen.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/lightbearer.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  'Granny Dahnie': {
+    id: '1040t',
+    faction: 'Wilder',
+    class: 'Tank',
+    name: 'Granny Dahnie',
+    title: 'Forest Guardian',
+    description:
+      "A Wilder Tank who owns Glimmerbloom equipment, can absorb enemies' Energy, and can reduce enemies' Haste when taking damage.",
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Resolute Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Granny_Dahnie.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Granny_Dahnie.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Thador: {
+    id: '102Js',
+    faction: 'Wilder',
+    class: 'Tank',
+    name: 'Thador',
+    title: 'Ironsworn General',
+    description: 'A tough and reliable Tank who can summon ritual zones.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Focus Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Thador.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Thador.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Ulmus: {
+    id: '105xk',
+    faction: 'Wilder',
+    class: 'Tank',
+    name: 'Ulmus',
+    title: 'Grove Keeper',
+    description: 'A resilient Tank who can withstand attacks and become more offensive in battle.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Bear Charm VI',
+      'Healer Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Ulmus.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Ulmus.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Damian: {
+    id: '112e2',
+    faction: 'Wilder',
+    class: 'Support',
+    name: 'Damian',
+    title: 'Woody Wonder',
+    description:
+      'An intelligent Support hero who uses all sorts of inventions and gizmos to heal allies and disrupt enemy attacks.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Eagle Charm VI',
+      'Wizard Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Damian.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Damian.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Hewynn: {
+    id: '112m3',
+    faction: 'Wilder',
+    class: 'Support',
+    name: 'Hewynn',
+    title: 'Tender Leaf',
+    description: 'A tender water spirit who is skilled at continuous healing.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Ironwall Charm VI',
+      'Insight Charm VI',
+      'Recovering Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Hewynn.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Hewynn.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Lorsan: {
+    id: '112uq',
+    faction: 'Wilder',
+    class: 'Support',
+    name: 'Lorsan',
+    title: 'Windweaver Protector',
+    description: 'A free-spirited Support who transfers damage between enemies by linking them with wind magic.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Healer Charm VI',
+      'Energy Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lorsan.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lorsan.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Solise: {
+    id: '112HY',
+    faction: 'Wilder',
+    class: 'Support',
+    name: 'Solise',
+    title: 'Floral Wonder',
+    description:
+      'A gentle but strong-minded Mage with a deep bond to nature, able to channel both healing and offensive magic at will.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Solise.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Solise.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Velara: {
+    id: '112Na',
+    faction: 'Wilder',
+    class: 'Support',
+    name: 'Velara',
+    title: 'Pale Votary',
+    description: 'A support who summons a circle that weakens enemies and empowers allies within it.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Sturdy Charm VI',
+      'Wizard Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Velara.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Velara.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Bryon: {
+    id: '124mv',
+    faction: 'Wilder',
+    class: 'Marksman',
+    name: 'Bryon',
+    title: 'Evergreen Sentinel',
+    description: 'A magical Marksman who is gifted with extraordinary perception and has a falcon to fight with.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Arcane Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Bryon.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Bryon.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Indris: {
+    id: '122ow',
+    faction: 'Wilder',
+    class: 'Marksman',
+    name: 'Indris',
+    title: 'Chain Breaker',
+    description: 'An incredibly skilled archer who can fire several arrows at once to hit targets.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Cheetah Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Indris.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Indris.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Lyca: {
+    id: '12a04',
+    faction: 'Wilder',
+    class: 'Marksman',
+    name: 'Lyca',
+    title: 'Keeper of Glades',
+    description: "A Marksman who is skilled at lowering enemy's Phys DEF and imbuing buffs to allies.",
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Insight Charm VI',
+      'Mystic Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lyca.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lyca.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Arden: {
+    id: '134ix',
+    faction: 'Wilder',
+    class: 'Mage',
+    name: 'Arden',
+    title: 'Oak Sage',
+    description: 'A wise Mage who can summon lightning to attack enemies under control effects.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Arden.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Arden.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Parisa: {
+    id: '132Bi',
+    faction: 'Wilder',
+    class: 'Mage',
+    name: 'Parisa',
+    title: 'Ode to Flowers',
+    description:
+      "An elegant mage who enhances her own ATK SPD and that of her allies, she's especially powerful at taking down grouped enemies.",
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Cheetah Charm VI',
+      'Swift Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Parisa.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Parisa.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Pippa: {
+    id: '135dA',
+    faction: 'Wilder',
+    class: 'Mage',
+    name: 'Pippa',
+    title: 'The Muddled Magician',
+    description:
+      'A scatterbrained young Mage who constantly bungles things, yet somehow walks away unscathed every time.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Swift Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Pippa.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Pippa.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Tasi: {
+    id: '13aUc',
+    faction: 'Wilder',
+    class: 'Mage',
+    name: 'Tasi',
+    title: 'Fairy of Dreams',
+    description: 'A lively and agile Mage, skilled at inflicting control effects on multiple enemies.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Tasi.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Tasi.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Eironn: {
+    id: '142gu',
+    faction: 'Wilder',
+    class: 'Rogue',
+    name: 'Eironn',
+    title: 'Stormsword',
+    description: 'A Rogue skilled at attracting enemies and working well with allies who can deal AoE damage.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Cheetah Charm VI',
+      'Mystic Charm VI',
+      'Energy Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Eironn.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Eironn.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Faramor: {
+    id: '14DF1',
+    faction: 'Wilder',
+    class: 'Rogue',
+    name: 'Faramor',
+    title: 'Silverfang Mantle',
+    description: 'A devout Rogue, relentless in hunting down enemies with healing powers.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Mystic Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Faramor.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Faramor.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Lenya: {
+    id: '144XA',
+    faction: 'Wilder',
+    class: 'Rogue',
+    name: 'Lenya',
+    title: 'Wild Cyclone',
+    description: 'An agile Rogue who excels in duels against the most powerful enemy.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Focus Charm VI',
+      'Sorcery Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lenya.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lenya.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  'Lily May': {
+    id: '141k5',
+    faction: 'Wilder',
+    class: 'Rogue',
+    name: 'Lily May',
+    title: 'Twilight Tracker',
+    description: "An agile Rogue who can interrupt enemy's Ultimate and continue to grow throughout the battle.",
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Eagle Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lily_May.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lily_May.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Ravion: {
+    id: '142Fb',
+    faction: 'Wilder',
+    class: 'Rogue',
+    name: 'Ravion',
+    title: "Twilight's Burden",
+    description:
+      'A Rogue who wields throwing blades and assigns objectives to allies, unlocking battle bonuses when allies complete them.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Gale Charm VI',
+      'Destructive Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Ravion.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Ravion.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Florabelle: {
+    id: '152Sv',
+    faction: 'Wilder',
+    class: 'Warrior',
+    name: 'Florabelle',
+    title: 'Blooming Maiden',
+    description: 'A warrior adept at summoning various creatures to continuously deal damage.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Cheetah Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Florabelle.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Florabelle.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Kafra: {
+    id: '154Ta',
+    faction: 'Wilder',
+    class: 'Warrior',
+    name: 'Kafra',
+    title: 'Gale Rider',
+    description: "A determined Warrior who doesn't hesitate to charge at enemies in front.",
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Ironwall Charm VI',
+      'Insight Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Kafra.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Kafra.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Pang: {
+    id: '15apa',
+    faction: 'Wilder',
+    class: 'Warrior',
+    name: 'Pang',
+    title: 'Bamboo Guardian',
+    description:
+      "A serene Warrior who empowers allies when their Energy is high. He always says his true strength isn't in his weapon, but in his mind.",
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Butcher Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Pang.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Pang.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Tilaya: {
+    id: '152Jx',
+    faction: 'Wilder',
+    class: 'Warrior',
+    name: 'Tilaya',
+    title: 'Wild Blade',
+    description: 'A Warrior with a massive sword who fights by harnessing the power of plants.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Vigorous Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Tilaya.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Tilaya.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/wilder.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Antandra: {
+    id: '204dO',
+    faction: 'Mauler',
+    class: 'Tank',
+    name: 'Antandra',
+    title: 'Desert Fury',
+    description: 'A brave Tank to provide an ally sustained protection in a battle.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Antandra.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Antandra.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Gerda: {
+    id: '204Ed',
+    faction: 'Mauler',
+    class: 'Tank',
+    name: 'Gerda',
+    title: 'Soothing Siren',
+    description: 'A fearless Tank who excels at disrupting enemy attacks in battle.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Glory Charm VI',
+      'Cheetah Charm VI',
+      'Mystic Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Gerda.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Gerda.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Hepler: {
+    id: '202m2',
+    faction: 'Mauler',
+    class: 'Tank',
+    name: 'Hepler',
+    title: 'Master of Forms',
+    description: 'A strange Tank who protects allies in battle with his signature transfiguration magic.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+      'Recovering Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Hepler.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Hepler.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Lumont: {
+    id: '202uM',
+    faction: 'Mauler',
+    class: 'Tank',
+    name: 'Lumont',
+    title: 'Benign Horn',
+    description: 'A courageous Tank who is skilled at absorbing damage and melee combat.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Cheetah Charm VI',
+      'Sturdy Charm VI',
+      'Insight Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lumont.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lumont.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Koko: {
+    id: '219PT',
+    faction: 'Mauler',
+    class: 'Support',
+    name: 'Koko',
+    title: 'Wild Child',
+    description: 'A cute and kind Support to provide allies with a temporary DMG Reduction.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Koko.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Koko.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Mikola: {
+    id: '212vY',
+    faction: 'Mauler',
+    class: 'Support',
+    name: 'Mikola',
+    title: 'Warbeat Compere',
+    description:
+      'A lively Support capable of conjuring an arena at the heart of the battlefield, rewarding allies upon its capture.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Mikola.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Mikola.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  'Smokey & Meerky': {
+    id: '2118V',
+    faction: 'Mauler',
+    class: 'Support',
+    name: 'Smokey & Meerky',
+    title: 'Wasteland Apothecary',
+    description: 'A Support who can heal and imbue buffs to nearby allies continuously.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Ironwall Charm VI',
+      'Eagle Charm VI',
+      'Healer Charm VI',
+      'Recovering Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Smokey_Meerky.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Smokey_Meerky.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Kazim: {
+    id: '224Tf',
+    faction: 'Mauler',
+    class: 'Marksman',
+    name: 'Kazim',
+    title: "Falcon's Vow",
+    description: 'A sworn Marksman who excels at hunting enemies knocked into the air.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Swift Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Kazim.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Kazim.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Nazrik: {
+    id: '222xr',
+    faction: 'Mauler',
+    class: 'Marksman',
+    name: 'Nazrik',
+    title: 'Soulstalker',
+    description: 'A Marksman blessed by the Herdmaster, skilled at taking down enemies with deadly spear strikes.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Arcane Charm VI',
+      'Ruthless Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Nazrik.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Nazrik.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Odie: {
+    id: '22ai7',
+    faction: 'Mauler',
+    class: 'Marksman',
+    name: 'Odie',
+    title: 'Desert Defender',
+    description: 'A Marksman who is skilled at war of attrition and dealing continuous damage.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Blast Charm VI',
+      'Insight Charm VI',
+      'Gale Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Odie.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Odie.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Rhys: {
+    id: '22aGv',
+    faction: 'Mauler',
+    class: 'Marksman',
+    name: 'Rhys',
+    title: 'Fiery Cavalier',
+    description: 'A fiery-tempered Marksman who can continue moving while attacking.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Rhys.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Rhys.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Alsa: {
+    id: '238zH',
+    faction: 'Mauler',
+    class: 'Mage',
+    name: 'Alsa',
+    title: 'Desert Flare',
+    description: 'A graceful Mage skilled at outmaneuvering opponents.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Vigorous Charm VI',
+      'Mystic Charm VI',
+      'Overloaded Charm VI',
+      'Destructive Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Alsa.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Alsa.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Gala: {
+    id: '239ho',
+    faction: 'Mauler',
+    class: 'Mage',
+    name: 'Gala',
+    title: 'Daughter of Dawn',
+    description: 'A wise and kind-hearted Mage who wields a wide range of powerful spells.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Recovering Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Gala.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Gala.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Satrana: {
+    id: '233Ri',
+    faction: 'Mauler',
+    class: 'Mage',
+    name: 'Satrana',
+    title: 'Ember Enchantress',
+    description:
+      "A Keeper of Flames who can sustain tremendous damage, reduce enemy's Vitality, and deal continuous damage.",
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Cheetah Charm VI',
+      'Sturdy Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Satrana.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Satrana.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Voracia: {
+    id: '232vN',
+    faction: 'Mauler',
+    class: 'Mage',
+    name: 'Voracia',
+    title: 'Feastweaver',
+    description: 'An elegant gourmet and deadly Mage who effortlessly slices through enemies in battle.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Blast Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Voracia.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Voracia.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Seth: {
+    id: '24aNs',
+    faction: 'Mauler',
+    class: 'Rogue',
+    name: 'Seth',
+    title: 'Swift Shadow',
+    description: 'A swift Assassin who is skilled at ambushing injured targets.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Arcane Charm VI',
+      'Mystic Charm VI',
+      'Ruthless Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Seth.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Seth.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Shakir: {
+    id: '242Hv',
+    faction: 'Mauler',
+    class: 'Rogue',
+    name: 'Shakir',
+    title: 'Furious Howl',
+    description: 'A ferocious Warrior who can dominate the battlefield, especially in his Wolf Mode.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Blast Charm VI',
+      'Eagle Charm VI',
+      'Mystic Charm VI',
+      'Overloaded Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Shakir.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Shakir.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Soren: {
+    id: '245pY',
+    faction: 'Mauler',
+    class: 'Rogue',
+    name: 'Soren',
+    title: 'Silent Fury',
+    description: 'A silent yet fierce Rogue, adept at using terrain to outmatch enemies.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Soren.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Soren.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Brutus: {
+    id: '252bf',
+    faction: 'Mauler',
+    class: 'Warrior',
+    name: 'Brutus',
+    title: 'Blood Claw',
+    description: 'A valiant warrior who is indomitable in the front line.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Ironwall Charm VI',
+      'Focus Charm VI',
+      'Cheetah Charm VI',
+      'Insight Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Brutus.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Brutus.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Kordan: {
+    id: '252su',
+    faction: 'Mauler',
+    class: 'Warrior',
+    name: 'Kordan',
+    title: 'Ironblood Chieftain',
+    description: 'A Warrior who thrives in head-on combat and becomes stronger with each kill.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Eagle Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Kordan.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Kordan.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Kruger: {
+    id: '252sG',
+    faction: 'Mauler',
+    class: 'Warrior',
+    name: 'Kruger',
+    title: 'Dauntless Warrior',
+    description: "A brave Warrior who can destroy enemies' Phys DEF and vanish them.",
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Focus Charm VI',
+      'Cheetah Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Kruger.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Kruger.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Zandrok: {
+    id: '251g0',
+    faction: 'Mauler',
+    class: 'Warrior',
+    name: 'Zandrok',
+    title: 'Watchful Edge',
+    description: 'A fierce and resolute centaur warrior, his charges can obliterate anything that stands in his way.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Cheetah Charm VI',
+      'Insight Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Zandrok.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Zandrok.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/mauler.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Callan: {
+    id: '302c6',
+    faction: 'Graveborn',
+    class: 'Tank',
+    name: 'Callan',
+    title: 'Grim Soulkeeper',
+    description: 'A steadfast Tank, masterfully wielding his shield to defend his allies with unwavering strength.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Cheetah Charm VI',
+      'Insight Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Callan.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Callan.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Daimon: {
+    id: '302e1',
+    faction: 'Graveborn',
+    class: 'Tank',
+    name: 'Daimon',
+    title: 'Forsaken Child',
+    description: 'A tank who uses shields and drains life force from enemies to protect himself and allies.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Mystic Charm VI',
+      'Ruthless Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Daimon.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Daimon.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Karma: {
+    id: '304Td',
+    faction: 'Graveborn',
+    class: 'Tank',
+    name: 'Karma',
+    title: 'Twinborn Malice',
+    description: 'A ruthless tank who knocks down enemies with a giant axe and poisonous potions.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Bear Charm VI',
+      'Sturdy Charm VI',
+      'Recovering Charm VI',
+      'Overloaded Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Karma.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Karma.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Thoran: {
+    id: '302Jt',
+    faction: 'Graveborn',
+    class: 'Tank',
+    name: 'Thoran',
+    title: 'Fallen King',
+    description: 'A Tank who can revive himself and reflect damage back to attackers.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Glory Charm VI',
+      'Bear Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Thoran.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Thoran.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Isabella: {
+    id: '31fB7',
+    faction: 'Graveborn',
+    class: 'Support',
+    name: 'Isabella',
+    title: 'The Taken Soul',
+    description: "An introverted Support who can track allies' buffs and reapplies them again.",
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Cheetah Charm VI',
+      'Healer Charm VI',
+      'Wizard Charm VI',
+      'Mystic Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Isabella.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Isabella.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Ludovic: {
+    id: '312nh',
+    faction: 'Graveborn',
+    class: 'Support',
+    name: 'Ludovic',
+    title: 'Wreathed Eternalist',
+    description: "A reticent Support who heals allies and absorbs enemies' life force through everbloom flowers.",
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Insight Charm VI',
+      'Healer Charm VI',
+      'Wizard Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Ludovic.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Ludovic.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Niru: {
+    id: '31abH',
+    faction: 'Graveborn',
+    class: 'Support',
+    name: 'Niru',
+    title: 'Soul Collector',
+    description:
+      'A Support who is well-versed in enchantments that can ensure allies remain helpful in the field in spirit form.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Focus Charm VI',
+      'Sturdy Charm VI',
+      'Eagle Charm VI',
+      'Recovering Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Niru.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Niru.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Tephesia: {
+    id: '313oT',
+    faction: 'Graveborn',
+    class: 'Support',
+    name: 'Tephesia',
+    title: 'Lady Languor',
+    description: 'An indolent vampire who commands her thralls through blood pacts to aid her in battle.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Tephesia.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Tephesia.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Bonnie: {
+    id: '322b2',
+    faction: 'Graveborn',
+    class: 'Marksman',
+    name: 'Bonnie',
+    title: 'Obsidian Claws',
+    description: 'A Marksman skilled at using dark magic to weaken enemies and transforming into mist to avoid danger.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Insight Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Bonnie.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Bonnie.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Cecia: {
+    id: '324oF',
+    faction: 'Graveborn',
+    class: 'Marksman',
+    name: 'Cecia',
+    title: 'Requiem of Thorns',
+    description: 'A Marksman who has control effects and can summon a powerful servant.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Glory Charm VI',
+      'Insight Charm VI',
+      'Gale Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Cecia.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Cecia.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Nerion: {
+    id: '322xF',
+    faction: 'Graveborn',
+    class: 'Marksman',
+    name: 'Nerion',
+    title: 'Bereaved Tide',
+    description:
+      'A Marksman who commands the power of the ocean. Once his enemies start to drown in his tides, they are as good as dead.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Ironwall Charm VI',
+      'Swift Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Nerion.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Nerion.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Senea: {
+    id: '325oH',
+    faction: 'Graveborn',
+    class: 'Marksman',
+    name: 'Senea',
+    title: 'Deathless Songstress',
+    description:
+      'A marksman who captivates crowds with her singing and cripples enemies with relentless normal attacks and projectiles.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Bear Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Senea.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Senea.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Carolina: {
+    id: '334yh',
+    faction: 'Graveborn',
+    class: 'Mage',
+    name: 'Carolina',
+    title: 'Candlelight Specter',
+    description:
+      'A Mage who is skilled at controlling enemies and dealing extra damage to enemies under control effects.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Cheetah Charm VI',
+      'Mystic Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Carolina.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Carolina.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Eryndor: {
+    id: '33cZZ',
+    faction: 'Graveborn',
+    class: 'Mage',
+    name: 'Eryndor',
+    title: 'Veiled Viceroy',
+    description: 'A mage who lurks in the shadows, outwitting his opponents through cunning trickery.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Bear Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Eryndor.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Eryndor.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Shemira: {
+    id: '3343U',
+    faction: 'Graveborn',
+    class: 'Mage',
+    name: 'Shemira',
+    title: 'Corpsemaker',
+    description: 'A mage skilled in commanding ghosts, capable of stealing health during combat.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Cheetah Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Shemira.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Shemira.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Viperian: {
+    id: '331Hy',
+    faction: 'Graveborn',
+    class: 'Mage',
+    name: 'Viperian',
+    title: 'Shadow Serpent',
+    description: 'A Graveborn Mage who specializes in life rituals and is able to deal a lot of AoE damage.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Bear Charm VI',
+      'Insight Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Viperian.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Viperian.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Baden: {
+    id: '344ki',
+    faction: 'Graveborn',
+    class: 'Rogue',
+    name: 'Baden',
+    title: 'The Abomination',
+    description: 'A Rogue who commands phantoms in battle, striking enemies down with various combat techniques.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Glory Charm VI',
+      'Ironwall Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Baden.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Baden.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Nara: {
+    id: '34a9H',
+    faction: 'Graveborn',
+    class: 'Rogue',
+    name: 'Nara',
+    title: 'Wrathful Wraith',
+    description: 'A cold-blooded killer, lethal against those who dare to show a moment of weakness.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Insight Charm VI',
+      'Swift Charm VI',
+      'Energy Charm VI',
+      'Destructive Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Nara.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Nara.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Salazer: {
+    id: '343QL',
+    faction: 'Graveborn',
+    class: 'Rogue',
+    name: 'Salazer',
+    title: 'Lash of Bantus',
+    description: 'A Rogue who can imprison enemies with low HP.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Focus Charm VI',
+      'Bear Charm VI',
+      'Mystic Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Salazer.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Salazer.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Shadewing: {
+    id: '341v0',
+    faction: 'Graveborn',
+    class: 'Rogue',
+    name: 'Shadewing',
+    title: 'Undying Vow',
+    description:
+      'A Rogue who fights with instinct and curse, he deals continuous damage that slowly pushes his enemies toward death.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Destructive Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Shadewing.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Shadewing.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Silvina: {
+    id: '3446j',
+    faction: 'Graveborn',
+    class: 'Rogue',
+    name: 'Silvina',
+    title: 'The Taken Breath',
+    description:
+      'An Assassin who can prevent enemies from casting skills, and teleport to their side instantly at the start of battle.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Focus Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Silvina.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Silvina.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Grezhul: {
+    id: '3527T',
+    faction: 'Graveborn',
+    class: 'Warrior',
+    name: 'Grezhul',
+    title: 'The Corrupted',
+    description:
+      "Under the influence of a mysterious power, you can't gather detailed information about this character.",
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Grezhul.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Grezhul.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Hodgkin: {
+    id: '35303',
+    faction: 'Graveborn',
+    class: 'Warrior',
+    name: 'Hodgkin',
+    title: 'Reviled Captain',
+    description: "A brutal Warrior who deals AoE damage without regard for teammates' safety.",
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Bear Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Hodgkin.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Hodgkin.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Igor: {
+    id: '359yq',
+    faction: 'Graveborn',
+    class: 'Warrior',
+    name: 'Igor',
+    title: 'Mad Dagger',
+    description: 'An agile Warrior who can jump between tombstones to deal AoE damage.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Titanic Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Igor.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Igor.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Valka: {
+    id: '355zP',
+    faction: 'Graveborn',
+    class: 'Warrior',
+    name: 'Valka',
+    title: 'Forsaken Blade',
+    description: 'A gentle yet determined Warrior, masterful in the art of the greatsword.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Valka.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Valka.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Zorya: {
+    id: '355R6',
+    faction: 'Graveborn',
+    class: 'Warrior',
+    name: 'Zorya',
+    title: 'Watcher in Stone',
+    description: 'A Warrior who can turn into stone and quickly recover HP.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Ruthless Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Zorya.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Zorya.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/graveborn.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Alna: {
+    id: '408zF',
+    faction: 'Celestial',
+    class: 'Tank',
+    name: 'Alna',
+    title: 'Frozen Mother',
+    description: 'A stalwart Tank who summons swirling snowstorms to shield allies from incoming damage.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Vigorous Charm VI',
+      'Cheetah Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Alna.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Alna.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Dunlingr: {
+    id: '402t8',
+    faction: 'Celestial',
+    class: 'Tank',
+    name: 'Dunlingr',
+    title: 'Eternal Voice',
+    description: 'A formidable tank who can impose an order that everyone on the battlefield must follow.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Dunlingr.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Dunlingr.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Elijah: {
+    id: '412gE',
+    faction: 'Celestial',
+    class: 'Support',
+    name: 'Elijah',
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Elijah.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Elijah.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+  },
+  'Elijah & Lailah': {
+    id: '411gS',
+    faction: 'Celestial',
+    class: 'Support',
+    name: 'Elijah & Lailah',
+    title: 'Celestial Twins',
+    description:
+      'A pair of divine beings united as one, specializing in linking allies and boosting their strength with powerful buffs.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Mystic Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Elijah_Lailah.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Elijah_Lailah.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Lailah: {
+    id: '412tw',
+    faction: 'Celestial',
+    class: 'Support',
+    name: 'Lailah',
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lailah.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lailah.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+  },
+  Rolan: {
+    id: '415m4',
+    faction: 'Celestial',
+    class: 'Support',
+    name: 'Rolan',
+    title: 'First Crown',
+    description: 'The first king of the Lightbearer Empire, a commanding Support who rallies his allies in battle.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Rolan.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Rolan.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Aliceth: {
+    id: '42OLC',
+    faction: 'Celestial',
+    class: 'Marksman',
+    name: 'Aliceth',
+    title: 'Radiant Wings',
+    description:
+      'A Marksman who transforms her wings into a mighty bow and empowers an ally with divine power to strike enemies under her mark.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Recovering Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Aliceth.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Aliceth.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Dionel: {
+    id: '422ex',
+    faction: 'Celestial',
+    class: 'Marksman',
+    name: 'Dionel',
+    title: 'Venus of Dawn',
+    description:
+      'An outstanding Marksman who makes a big difference under allied reinforcement and continuously deals massive AoE damage.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Titanic Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Dionel.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Dionel.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Aurora: {
+    id: '4329u',
+    faction: 'Celestial',
+    class: 'Mage',
+    name: 'Aurora',
+    title: 'Celestial of Dreams',
+    description: 'A Celestial Mage who governs the realm of dreams and has the power to turn them into reality.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Ironwall Charm VI',
+      'Insight Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Aurora.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Aurora.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Marene: {
+    id: '432vu',
+    faction: 'Celestial',
+    class: 'Mage',
+    name: 'Marene',
+    title: 'Roaring Tempest',
+    description: 'A hotheaded Mage who unleashes raging storms to vanquish her enemies.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Glory Charm VI',
+      'Gale Charm VI',
+      'Destructive Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Marene.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Marene.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Talene: {
+    id: '432J2',
+    faction: 'Celestial',
+    class: 'Mage',
+    name: 'Talene',
+    title: 'Resurging Flame',
+    description:
+      'An elegant Mage who specializes in converting HP into magic power and possesses the ability of self-resurrection.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Ironwall Charm VI',
+      'Insight Charm VI',
+      'Healer Charm VI',
+      'Destructive Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Talene.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Talene.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Athalia: {
+    id: '4414c',
+    faction: 'Celestial',
+    class: 'Rogue',
+    name: 'Athalia',
+    title: 'Harbinger of Justice',
+    description:
+      "A master Rogue wielding a sword lance with unmatched skill, specializes in eliminating the enemy's top damage dealer with devastating, pinpoint strikes.",
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Ironwall Charm VI',
+      'Insight Charm VI',
+      'Overloaded Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Athalia.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Athalia.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Sylphira: {
+    id: '4420i',
+    faction: 'Celestial',
+    class: 'Rogue',
+    name: 'Sylphira',
+    title: 'Sovereign of Song',
+    description: 'A Rogue who commands the power of melody, capable of defeating enemies by playing different tunes.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Butcher Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Sylphira.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Sylphira.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Baelran: {
+    id: '451rh',
+    faction: 'Celestial',
+    class: 'Warrior',
+    name: 'Baelran',
+    title: 'Dawnblade',
+    description: 'A noble, fearless Warrior who grows stronger as the battle goes on.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Ironwall Charm VI',
+      'Insight Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Baelran.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Baelran.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Scarlita: {
+    id: '453N4',
+    faction: 'Celestial',
+    class: 'Warrior',
+    name: 'Scarlita',
+    title: 'Herald of Compassion',
+    description:
+      'A solemn Warrior who excels at turning the tides in crucial moments and ensuring victory with allies.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Sturdy Charm VI',
+      'Healer Charm VI',
+      'Destructive Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Scarlita.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Scarlita.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/celestial.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Gunnar: {
+    id: '502l6',
+    faction: 'Hypogean',
+    class: 'Tank',
+    name: 'Gunnar',
+    title: 'Iron Doom',
+    description: 'A Tank who specializes in heavy bombardment, supporting allies with powerful long-range fire.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Focus Charm VI',
+      'Wizard Charm VI',
+      'Swift Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Gunnar.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Gunnar.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Phraesto: {
+    id: '503rp',
+    faction: 'Hypogean',
+    class: 'Tank',
+    name: 'Phraesto',
+    title: 'Misty Scorpion',
+    description: 'A cunning Tank who is good at confusing enemies with powerful illusions.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Ironwall Charm VI',
+      'Bear Charm VI',
+      'Sturdy Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Phraesto.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Phraesto.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  'Phraesto Clone': {
+    id: '502x6',
+    faction: 'Hypogean',
+    class: 'Tank',
+    name: 'Phraesto Clone',
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Phraesto_Clone.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Phraesto_Clone.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/tank.png',
+  },
+  Contess: {
+    id: '512R3',
+    faction: 'Hypogean',
+    class: 'Support',
+    name: 'Contess',
+    title: 'Abyssal Rulekeeper',
+    description: 'A capricious rule-enforcing Hypogean Support who punishes enemies that violate her rules.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Bloodlust Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Cheetah Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Contess.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Contess.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Reinier: {
+    id: '5130i',
+    faction: 'Hypogean',
+    class: 'Support',
+    name: 'Reinier',
+    title: 'Symmetric Sin',
+    description:
+      'A Hypogean who pursues order and is good at using spatial magic to send enemies into another dimension.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Sturdy Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Reinier.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Reinier.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Kulu: {
+    id: '529Ro',
+    faction: 'Hypogean',
+    class: 'Marksman',
+    name: 'Kulu',
+    title: 'Blast Master',
+    description:
+      'A Marksman with a passion for explosions. She can split the battlefield and relentlessly bombard enemies stuck on their side.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Cheetah Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Kulu.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Kulu.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Lamentis: {
+    id: '522XL',
+    faction: 'Hypogean',
+    class: 'Marksman',
+    name: 'Lamentis',
+    title: 'Cosmic Hellion',
+    description: 'A trigger-happy Marksman who calls on apostles to help him tear through the enemy.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Glory Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lamentis.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lamentis.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/marksman.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Aster: {
+    id: '534iJ',
+    faction: 'Hypogean',
+    class: 'Mage',
+    name: 'Aster',
+    title: 'Chaos Observer',
+    description:
+      'An ancient being from the Sea of Stars, heralding its arrival with blazing stars and devouring all things with black holes.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Reaper Charm VI',
+      'Blast Charm VI',
+      'Cheetah Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Aster.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Aster.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Cryonaia: {
+    id: '532Hb',
+    faction: 'Hypogean',
+    class: 'Mage',
+    name: 'Cryonaia',
+    title: 'Arctic Revenant',
+    description: 'An archmage who looks down on all, wielding the power to freeze everything in her path.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Ironwall Charm VI',
+      'Focus Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Cryonaia.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Cryonaia.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Mehira: {
+    id: '532vI',
+    faction: 'Hypogean',
+    class: 'Mage',
+    name: 'Mehira',
+    title: 'Mind Cager',
+    description:
+      "A bewitching Hypogean Mage who manipulates her enemies' desire and overpowers them through her loyal minions.",
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Wizard Charm VI',
+      'Mystic Charm VI',
+      'Ruthless Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Mehira.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Mehira.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Berial: {
+    id: '542aq',
+    faction: 'Hypogean',
+    class: 'Rogue',
+    name: 'Berial',
+    title: 'Sinister Jester',
+    description: 'An Assassin excels at dodging damage by hiding in shadow and dealing damage to the isolated target.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Reaper Charm VI',
+      'Arcane Charm VI',
+      'Sturdy Charm VI',
+      'Resolute Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Berial.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Berial.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Saida: {
+    id: '545ob',
+    faction: 'Hypogean',
+    class: 'Rogue',
+    name: 'Saida',
+    title: 'Vampiric Vine',
+    description:
+      'A cunning Rogue who values survival above all, she plants Drain Seeds to siphon life and Energy from her enemies.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Ironwall Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Saida.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Saida.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/rogue.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Aneva: {
+    id: '554i2',
+    faction: 'Hypogean',
+    class: 'Warrior',
+    name: 'Aneva',
+    title: 'Abyssal Slayer',
+    description: 'A ruthless killing machine who tears through enemies with a chainsaw.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Recovering Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Aneva.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Aneva.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Harak: {
+    id: '554HB',
+    faction: 'Hypogean',
+    class: 'Warrior',
+    name: 'Harak',
+    title: 'Deepsea Ravager',
+    description: 'A ravenous Warrior who continuously hunts for targets to devour in battle.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Butcher Charm VI',
+      'Ironwall Charm VI',
+      'Focus Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Harak.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Harak.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/hypogean.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Pandora: {
+    id: '61WIa',
+    faction: 'Dimensional',
+    class: 'Support',
+    name: 'Pandora',
+    title: 'Hope Unleashed',
+    description: 'A Support wielding a mysterious box that lets her bring havoc and chaos to the battlefield.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Vigorous Charm VI',
+      'Recovering Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Pandora.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Pandora.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  'Sherlock Holmes': {
+    id: '617PB',
+    faction: 'Dimensional',
+    class: 'Support',
+    name: 'Sherlock Holmes',
+    title: 'Master of Deduction',
+    description: "A brilliant detective who deduces his enemies' next moves and counters them before they can act.",
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Insight Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Sherlock_Holmes.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Sherlock_Holmes.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/support.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Frieren: {
+    id: '631a2',
+    faction: 'Dimensional',
+    class: 'Mage',
+    name: 'Frieren',
+    title: 'The Legendary Mage',
+    description:
+      'A thousand-year-old elven Mage. While she struggles to read human emotions, her curiosity for magic knows no bounds.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Swift Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Frieren.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Frieren.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Lucy: {
+    id: '639Z4',
+    faction: 'Dimensional',
+    class: 'Mage',
+    name: 'Lucy',
+    title: 'Celestial Spirit Mage',
+    description: 'A Celestial Spirit Mage who can summon Celestial Spirits using Gate Keys to assist in battle.',
+    tier: 'A',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Eagle Charm VI',
+      'Swift Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Lucy.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Lucy.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Marcille: {
+    id: '63kAY',
+    faction: 'Dimensional',
+    class: 'Mage',
+    name: 'Marcille',
+    title: 'Elven Mage',
+    description:
+      "The most brilliant female student in the school's history, she weaves a colorful tapestry of spells through chanting.",
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Vigorous Charm VI',
+      'Swift Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Marcille.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Marcille.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  'Yamato & Gabumon': {
+    id: '634l9',
+    faction: 'Dimensional',
+    class: 'Mage',
+    name: 'Yamato & Gabumon',
+    title: 'Cool Duo',
+    description:
+      'Yamato is a level-headed, responsible fifth grader who holds the Crest of Friendship. His partner is Gabumon, a Digimon who cares deeply about his friends.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Blast Charm VI',
+      'Arcane Charm VI',
+      'Vigorous Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Yamato_Gabumon.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Yamato_Gabumon.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/mage.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  Himmel: {
+    id: '652mh',
+    faction: 'Dimensional',
+    class: 'Warrior',
+    name: 'Himmel',
+    title: 'The Legendary Hero',
+    description:
+      'A hopeless do-gooder with a flair for the dramatic. Though driven by a grand quest to defeat the Demon King, he can never resist stopping to help anyone in need along the way.',
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Arcane Charm VI',
+      'Sorcery Charm VI',
+      'Combat Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Himmel.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Himmel.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Laios: {
+    id: '654X3',
+    faction: 'Dimensional',
+    class: 'Warrior',
+    name: 'Laios',
+    title: 'Dungeon Adventurer',
+    description:
+      "An adventurer who loves monsters. He's able to collect ingredients from them and cook meals to provide buffs to allies.",
+    tier: 'A',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Ironwall Charm VI',
+      'Gale Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Laios.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Laios.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/a.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+  Natsu: {
+    id: '6554R',
+    faction: 'Dimensional',
+    class: 'Warrior',
+    name: 'Natsu',
+    title: 'Fire Dragon Slayer Mage',
+    description: 'A Dragon Slayer Mage who wields Fire Dragon Slayer Magic.',
+    tier: 'S',
+    damageType: 'Magic',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Vigorous Charm VI',
+      'Swift Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Natsu.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Natsu.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/magic.png',
+  },
+  'Taichi & Agumon': {
+    id: '652GY',
+    faction: 'Dimensional',
+    class: 'Warrior',
+    name: 'Taichi & Agumon',
+    title: 'Courage Duo',
+    description:
+      'Taichi is a fifth grader with strong leadership and the drive to take action, and he holds the Crest of Courage. His partner is Agumon, an energetic Digimon.',
+    tier: 'S',
+    damageType: 'Physical',
+    charms: [
+      'Magic Charm II',
+      'Magic Charm III',
+      'Magic Charm IV',
+      'Magic Charm V',
+      'Balanced Charm VI',
+      'Acute Charm VI',
+      'Ironwall Charm VI',
+      'Mystic Charm VI',
+      'Sorcery Charm VI',
+    ],
+    hexImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/images/hexes/unit/Taichi_Agumon.png',
+    portraitImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/portraits/Taichi_Agumon.png',
+    factionImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/factions/dimensional.png',
+    classImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/class/warrior.png',
+    tierImage: 'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/tier/s.png',
+    damageTypeImage:
+      'https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/damage/physical.png',
+  },
+} as const;
+
+export default CachedAPIData;

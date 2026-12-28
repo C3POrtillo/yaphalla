@@ -36,6 +36,10 @@ const InvestmentMenu: FC<InvestmentMenu> = ({ variant, options, optionIcons, cal
     ((isExWeapon && (exIsNoneOr0 || !hasEx)) || (isAscension && ascensionIsNone) || (isCharm && charmIsNone)) &&
     'export-ignore';
 
+  if (options.length === 0) {
+    return;
+  }
+
   return (
     <div className={joinStrings('flex relative', ignoreInvestment)}>
       {!(isExWeapon && ascensionIsNone) && (

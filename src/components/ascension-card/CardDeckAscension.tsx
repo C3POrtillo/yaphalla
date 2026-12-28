@@ -21,9 +21,10 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
   const { filters, ...filterProps } = useHeroFilters();
   const { regexSearch } = filters;
   const { filterClass, filterFaction } = filterProps;
-  const isTeam = !!units?.size;
   const isInset = !compareStrings(styleType || '', 'inset');
   const isBenchmark = !compareStrings(variant, 'benchmark');
+  const isTeam = !!units?.size;
+  const isAllHeroes = !isTeam && !isBenchmark;
 
   return (
     <div
@@ -34,7 +35,7 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
         'flex flex-col gap-2 items-center justify-start',
       )}
     >
-      {!isTeam && (
+      {isAllHeroes && (
         <div className="container-primary w-full">
           <HeroFilter className="h-full" {...filterProps} />
         </div>
@@ -47,7 +48,7 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
           !isBenchmark ? 'flex flex-row flex-wrap justify-center' : 'grid grid-cols-1 w-22',
         )}
       >
-        {!isTeam &&
+        {isAllHeroes &&
           SortedHeroes?.filter(({ hero }) => unitCanBeInvested(hero)).map((heroData, i) => {
             const { hero } = heroData;
             const { matchesClass, matchesDamage, matchesFaction, matchesTier, validSearch } = filterHero(

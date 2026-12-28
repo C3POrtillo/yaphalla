@@ -5,7 +5,8 @@ import type { Ascension } from '@/utils/types';
 import type { Dispatch, FC, PropsWithChildren, SetStateAction } from 'react';
 
 import { enableExWeapon, forceExWeapon } from '@/components/ascension-card/utils';
-import { compareStrings, generateCookies, getCookie, setCookie } from '@/utils/utils';
+import CachedAPIData from '@/utils/cachedAPIData';
+import { compareStrings } from '@/utils/utils';
 
 interface HeroDataProviderProps extends PropsWithChildren {
   id: number;
@@ -34,34 +35,31 @@ interface HeroDataContextType {
 const HeroDataContext = createContext<HeroDataContextType | undefined>(undefined);
 
 export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children, save }) => {
+  const cachedAPIData = CachedAPIData[hero as keyof typeof CachedAPIData];
   const [loaded, setLoaded] = useState<boolean>(false);
   const [isExport, setExport] = useState<boolean>(false);
   const [type, setType] = useState<AscensionCardType>('Card');
   const [ascension, setAscension] = useState<Ascension>('Supreme+');
   const [exWeapon, setExWeapon] = useState<ExWeapon>('+5');
-  const [allCharms, setAllCharms] = useState<Charm[]>([]);
   const [charm, setCharm] = useState<Charm>('None');
   const hasEx = enableExWeapon(ascension);
-  const exportId = `${hero}-${id}`;
+  const allCharms: Charm[] = (() => {
+    if (!('charms' in cachedAPIData)) {
+      return [];
+    }
 
-  useEffect(() => {
-    const getAllCharms = async () => {
-      try {
-        const res = await fetch(`/api/heroes/${hero}`);
-        const { charms } = (await res.json()) as { charms: string[] };
-        setAllCharms([
-          'None',
-          ...charms
-            .filter(data => data.endsWith('VI'))
-            .map(data => data.split(' ')[0] as Charm)
-            .sort((a, b) => compareStrings(a, b)),
-        ]);
-      } catch {
-        return null;
-      }
-    };
-    getAllCharms();
-  }, []);
+    const charms = cachedAPIData.charms
+      .filter(data => data.endsWith('VI'))
+      .map(data => data.split(' ')[0] as Charm)
+      .sort((a, b) => compareStrings(a, b));
+
+    if (charms.length === 0) {
+      return [];
+    }
+
+    return ['None', ...charms];
+  })();
+  const exportId = `${hero}-${id}`;
 
   useEffect(() => {
     setExWeapon(forceExWeapon(exWeapon, ascension));
@@ -72,55 +70,46 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
       return;
     }
 
-    const loadCookies = () => {
+    const loadStorage = () => {
       Object.entries({
         type: setType,
         ascension: setAscension,
         exWeapon: setExWeapon,
       }).forEach(([key, set]) => {
-        let cookie: string | number | boolean | undefined = getCookie(`${exportId}-${key}`);
+        const value = localStorage.getItem(`${exportId}-${key}`);
 
-        if (cookie) {
-          if (!compareStrings(cookie, 'undefined')) {
-            cookie = undefined;
-          }
+        if (value !== null) {
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
-          set(cookie as any);
+          set(value === 'undefined' ? undefined : (value as any));
         }
       });
 
       setLoaded(true);
     };
 
-    loadCookies();
-    window.addEventListener('update investment', loadCookies);
+    loadStorage();
+    window.addEventListener('update investment', loadStorage);
 
     return () => {
-      window.removeEventListener('update investment', loadCookies);
+      window.removeEventListener('update investment', loadStorage);
     };
   }, []);
 
   useEffect(() => {
-    if (!save) {
+    if (!save || !loaded) {
       return;
     }
-    const saveCookies = async () => {
-      if (!loaded) {
-        return;
-      }
-      generateCookies(
-        {
-          type,
-          ascension,
-          exWeapon,
-        },
-        exportId,
-      ).forEach(cookie => {
-        setCookie(cookie, 'update investment');
-      });
-    };
-    saveCookies();
-  }, [type, ascension, exWeapon, save]);
+
+    Object.entries({
+      type,
+      ascension,
+      exWeapon,
+    }).forEach(([key, value]) => {
+      localStorage.setItem(`${exportId}-${key}`, value === undefined ? 'undefined' : String(value));
+    });
+
+    window.dispatchEvent(new Event('update investment'));
+  }, [type, ascension, exWeapon, save, loaded]);
 
   return (
     <HeroDataContext.Provider

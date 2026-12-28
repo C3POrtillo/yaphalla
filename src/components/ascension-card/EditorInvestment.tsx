@@ -51,7 +51,7 @@ const EditorInvestment: FC = () => {
 
   return (
     <div className="inline-flex flex-row gap-0.25 items-center justify-start">
-      {variantOptions.map((props, i) => (
+      {variantOptions.filter(Boolean).map((props, i) => (
         <InvestmentMenu key={`investment-${i}`} {...props} />
       ))}
     </div>

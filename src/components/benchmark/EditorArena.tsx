@@ -5,7 +5,7 @@ import type { TileData } from '@/components/formation/types';
 import type { ModeChanges } from '@/components/hex-tiles/types';
 import type { FC, ReactNode } from 'react';
 
-import EditorAscension from '@/components/ascension-card/EditorAscension';
+import CardDeckAscension from '@/components/ascension-card/CardDeckAscension';
 import IconExWeapon from '@/components/ascension-card/IconExWeapon';
 import { ExWeapon } from '@/components/ascension-card/types';
 import { filterExWeapons, unitCanBeInvested } from '@/components/ascension-card/utils';
@@ -213,6 +213,22 @@ const EditorArena: FC<EditorArena> = ({
     );
   });
 
+  const benchmarkUnits = useMemo(
+    () =>
+      new Set(
+        Object.values(units)
+          .map(({ unit }) => (unit in HeroPairMap ? HeroPairMap[unit] : unit))
+          .filter(unit => unitCanBeInvested(unit))
+          .sort((a, b) => {
+            const orderA = getFactionPriorityOrder(a);
+            const orderB = getFactionPriorityOrder(b);
+
+            return orderA === orderB ? compareStrings(a, b) : orderA - orderB;
+          }),
+      ),
+    [units],
+  );
+
   return (
     <div className="container-primary flex size-full w-min flex-col items-center gap-2">
       <div className="inset-black p-2 rounded-lg size-full flex items-center justify-center m-auto">
@@ -251,27 +267,7 @@ const EditorArena: FC<EditorArena> = ({
             placeholder="Title"
           />
           <div className="flex flex-row">
-            <EditorAscension
-              label="benchmark"
-              teams={[
-                new Set(
-                  Object.values(units)
-                    .map(({ unit }) => (unit in HeroPairMap ? HeroPairMap[unit] : unit))
-                    .filter(unit => unitCanBeInvested(unit))
-                    .sort((a, b) => {
-                      const orderA = getFactionPriorityOrder(a);
-                      const orderB = getFactionPriorityOrder(b);
-                      if (orderA === orderB) {
-                        return compareStrings(a, b);
-                      }
-
-                      return orderA - orderB;
-                    }),
-                ),
-              ]}
-              variant="benchmark"
-            />
-
+            <CardDeckAscension units={benchmarkUnits} label="benchmark" variant="benchmark" />
             <div className="flex flex-row items-end relative ml-24">
               <div className="absolute flex flex-col w-min left-0 -translate-x-1 z-10">
                 {Array(1)

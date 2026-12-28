@@ -1,5 +1,7 @@
 export const TalentRequiredUnits = 3;
 
+export const FormationStorageKey = 'yapbuilder-teams';
+
 type UnitType = {
   unit: string;
   type: number;

@@ -2,13 +2,13 @@
 import { Icon } from '@iconify/react/dist/iconify.js';
 import { Fragment, useEffect, useState } from 'react';
 
-import type { UnitFormationData } from '@/components/formation/types';
 import type { FC } from 'react';
 
 import BenchmarkEditor from '@/components/benchmark/BenchmarkEditor';
 import Container from '@/components/container/Container';
 import FormationEditor from '@/components/formation/FormationEditor';
 import { FormationProvider } from '@/components/formation/FormationProvider';
+import { FormationStorageKey, type UnitFormationData } from '@/components/formation/types';
 import Button from '@/components/inputs/button/Button';
 import Toggle from '@/components/inputs/toggle/Toggle';
 import Tooltip from '@/components/tooltip/Tooltip';
@@ -91,7 +91,7 @@ const Index: FC = () => {
   });
 
   useEffect(() => {
-    const loadCookies = async () => {
+    const loadCookiesAndStorage = async () => {
       Object.entries({
         unique: setUnique,
         teamIndex: setTeamIndex,
@@ -109,9 +109,13 @@ const Index: FC = () => {
           set(cookie as any);
         }
       });
+      const storedTeams = localStorage.getItem(FormationStorageKey);
+      if (storedTeams) {
+        setTeams(JSON.parse(storedTeams));
+      }
       setLoaded(true);
     };
-    loadCookies();
+    loadCookiesAndStorage();
   }, []);
 
   useEffect(() => {
@@ -131,6 +135,10 @@ const Index: FC = () => {
     };
     saveCookies();
   }, [unique, teamIndex]);
+
+  useEffect(() => {
+    localStorage.setItem(FormationStorageKey, JSON.stringify(teams));
+  }, [teams]);
 
   return (
     <>

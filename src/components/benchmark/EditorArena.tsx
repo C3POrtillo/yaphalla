@@ -44,7 +44,6 @@ const EditorArena: FC<EditorArena> = ({
 }) => {
   const {
     preset,
-    isPreset,
     tileData,
     currentTile,
     units,
@@ -55,10 +54,11 @@ const EditorArena: FC<EditorArena> = ({
     drawType,
     updateArena,
     artifactData,
+    title,
+    setTitle,
   } = useFormation();
   const [firstPlayerRow, setFirstPlayerRow] = useState<number>();
   const [lastPlayerRow, setLastPlayerRow] = useState<number>();
-  const [title, setTitle] = useState<string>('');
   const [rating, setRating] = useState<ExWeapon>('+25');
   const ratings = ExWeapon.filter(value => filterExWeapons(value, 'Supreme+'));
 
@@ -86,7 +86,7 @@ const EditorArena: FC<EditorArena> = ({
 
   const formattedTiles = useMemo(
     () => processTileData(tileData, false, setFirstPlayerRow, setLastPlayerRow),
-    [preset, isPreset, tileData],
+    [preset, tileData],
   );
 
   const shouldOmitHex = (currentState: number, relativeIndex: number, tiles: TileData[]) => {

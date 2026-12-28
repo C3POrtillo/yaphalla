@@ -164,7 +164,7 @@ const Other = {
   Tank: ['Guywin'],
   Support: [],
   Marksman: ['Joey'],
-  Mage: [],
+  Mage: ['Falling Starcore'],
   Rogue: [],
   Warrior: ['Hogan', 'Midnight Hunter'],
 } as ClassData;

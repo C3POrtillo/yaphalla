@@ -2,13 +2,10 @@ import type { ExWeapon } from '@/components/ascension-card/types';
 import type { Faction } from '@/utils/types';
 
 import { WeaponLimits } from '@/components/ascension-card/types';
-import { Ascension, PhantimalSet } from '@/utils/types';
+import { Ascension, HeroSet } from '@/utils/types';
 import { compareStrings } from '@/utils/utils';
 
-export const filterPairs = (unit: string) => {
-  if (PhantimalSet.has(unit)) {
-    return false;
-  }
+export const unitCanBeInvested = (unit: string) => {
   switch (unit) {
     case 'Phraesto Clone':
     case 'Zanie Turret':
@@ -16,7 +13,7 @@ export const filterPairs = (unit: string) => {
     case 'Lailah':
       return false;
     default:
-      return true;
+      return HeroSet.has(unit);
   }
 };
 

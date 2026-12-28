@@ -4,7 +4,7 @@ import type { FC, PropsWithChildren } from 'react';
 
 import CardAscension from '@/components/ascension-card/CardAscension';
 import { HeroDataProvider } from '@/components/ascension-card/HeroDataProvider';
-import { filterPairs } from '@/components/ascension-card/utils';
+import { unitCanBeInvested } from '@/components/ascension-card/utils';
 import HeroFilter from '@/components/hero-filter/HeroFilter';
 import { filterHero } from '@/components/hero-filter/utils';
 import { SortedHeroes } from '@/utils/types';
@@ -48,7 +48,7 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
         )}
       >
         {!isTeam &&
-          SortedHeroes?.filter(({ hero }) => filterPairs(hero)).map((heroData, i) => {
+          SortedHeroes?.filter(({ hero }) => unitCanBeInvested(hero)).map((heroData, i) => {
             const { hero } = heroData;
             const { matchesClass, matchesDamage, matchesFaction, matchesTier, validSearch } = filterHero(
               heroData,

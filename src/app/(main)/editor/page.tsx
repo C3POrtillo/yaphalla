@@ -6,7 +6,7 @@ import type { UnitFormationData } from '@/components/formation/types';
 import type { Dispatch, FC, SetStateAction } from 'react';
 
 import EditorAscension from '@/components/ascension-card/EditorAscension';
-import { filterPairs } from '@/components/ascension-card/utils';
+import { unitCanBeInvested } from '@/components/ascension-card/utils';
 import BenchmarkEditor from '@/components/benchmark/BenchmarkEditor';
 import Container from '@/components/container/Container';
 import FormationEditor from '@/components/formation/FormationEditor';
@@ -108,7 +108,7 @@ const Index: FC = () => {
         ({ units }) =>
           new Set(
             Object.values(units)
-              .filter(({ unit }) => filterPairs(unit))
+              .filter(({ unit }) => unitCanBeInvested(unit))
               .map(({ unit }) => unit),
           ),
       )}

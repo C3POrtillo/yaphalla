@@ -8,7 +8,7 @@ import type { FC, ReactNode } from 'react';
 import EditorAscension from '@/components/ascension-card/EditorAscension';
 import IconExWeapon from '@/components/ascension-card/IconExWeapon';
 import { ExWeapon } from '@/components/ascension-card/types';
-import { filterExWeapons, filterPairs } from '@/components/ascension-card/utils';
+import { filterExWeapons, unitCanBeInvested } from '@/components/ascension-card/utils';
 import BenchmarkValue from '@/components/benchmark/BenchmarkValue';
 import { cycle, getFactionPriorityOrder } from '@/components/benchmark/utils';
 import ButtonArtifact from '@/components/formation/ButtonArtifact';
@@ -257,7 +257,7 @@ const EditorArena: FC<EditorArena> = ({
                 new Set(
                   Object.values(units)
                     .map(({ unit }) => (unit in HeroPairMap ? HeroPairMap[unit] : unit))
-                    .filter(unit => filterPairs(unit))
+                    .filter(unit => unitCanBeInvested(unit))
                     .sort((a, b) => {
                       const orderA = getFactionPriorityOrder(a);
                       const orderB = getFactionPriorityOrder(b);

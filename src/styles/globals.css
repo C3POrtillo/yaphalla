@@ -196,31 +196,31 @@
     @apply bg-paragon-4/40;
   }
   .charm-blue {
-    @apply inset-ring-charm-blue bg-charm-blue-light border-charm-blue;
+    @apply ring-charm-blue bg-charm-blue-light border-charm-blue;
   }
   .charm-green {
-    @apply inset-ring-charm-green bg-charm-green-light border-charm-green;
+    @apply ring-charm-green bg-charm-green-light border-charm-green;
   }
   .charm-indigo {
-    @apply inset-ring-charm-indigo bg-charm-indigo-light border-charm-indigo;
+    @apply ring-charm-indigo bg-charm-indigo-light border-charm-indigo;
   }
   .charm-orange {
-    @apply inset-ring-charm-orange bg-charm-orange-light border-charm-orange;
+    @apply ring-charm-orange bg-charm-orange-light border-charm-orange;
   }
   .charm-purple {
-    @apply inset-ring-charm-purple bg-charm-purple-light border-charm-purple;
+    @apply ring-charm-purple bg-charm-purple-light border-charm-purple;
   }
   .charm-red {
-    @apply inset-ring-charm-red bg-charm-red-light border-charm-red;
+    @apply ring-charm-red bg-charm-red-light border-charm-red;
   }
   .charm-teal {
-    @apply inset-ring-charm-teal bg-charm-teal-light border-charm-teal;
+    @apply ring-charm-teal bg-charm-teal-light border-charm-teal;
   }
   .charm-white {
-    @apply inset-ring-charm-white bg-charm-white-light border-charm-white;
+    @apply ring-charm-white bg-charm-white-light border-charm-white;
   }
   .charm-yellow {
-    @apply inset-ring-charm-yellow bg-charm-yellow-light border-charm-yellow;
+    @apply ring-charm-yellow bg-charm-yellow-light border-charm-yellow;
   }
   .logo {
     @apply h-12;
@@ -412,6 +412,19 @@
     -1px -1px 0 #000,  
     1px -1px 0 #000,  
     -1px 1px 0 #000;
+  }
+  .white-image-outline {
+    -webkit-filter: 
+      drop-shadow(1px 0 0 white)
+      drop-shadow(-1px 0 0 white)
+      drop-shadow(0 1px 0 white)
+      drop-shadow(0 -1px 0 white);
+
+    filter:
+      drop-shadow(1px 0 0 white)
+      drop-shadow(-1px 0 0 white)
+      drop-shadow(0 1px 0 white)
+      drop-shadow(0 -1px 0 white);
   }
   .input-primary, .input-secondary, .input-tertiary, .input-warning, .group-primary, .group-secondary, .group-tertiary {
     @apply cursor-pointer hover:text-tertiary-300 disabled:text-neutral-400 disabled:cursor-auto;

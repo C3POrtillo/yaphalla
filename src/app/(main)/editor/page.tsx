@@ -95,6 +95,7 @@ const Index: FC = () => {
       Object.entries({
         unique: setUnique,
         teamIndex: setTeamIndex,
+        tab: setTab,
       }).forEach(([key, set]) => {
         let cookie: string | number | boolean | undefined = getCookie(`yapbuilder-${key}`);
         if (cookie) {
@@ -127,6 +128,7 @@ const Index: FC = () => {
         {
           unique,
           teamIndex,
+          tab,
         },
         'yapbuilder',
       ).forEach(cookie => {
@@ -134,7 +136,7 @@ const Index: FC = () => {
       });
     };
     saveCookies();
-  }, [unique, teamIndex]);
+  }, [unique, teamIndex, tab]);
 
   useEffect(() => {
     localStorage.setItem(FormationStorageKey, JSON.stringify(teams));

@@ -1,5 +1,5 @@
 import { Icon } from '@iconify/react/dist/iconify.js';
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 
 import type { TileData } from '@/components/formation/types';
 import type { ModeChanges } from '@/components/hex-tiles/types';
@@ -61,6 +61,8 @@ const EditorArena: FC<EditorArena> = ({
   const [lastPlayerRow, setLastPlayerRow] = useState<number>();
   const [rating, setRating] = useState<ExWeapon>('+25');
   const ratings = ExWeapon.filter(value => filterExWeapons(value, 'Supreme+'));
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [values, setValues] = useState<string[]>(['', '']);
 
   const ratingIsNone = !compareStrings(rating, 'None');
 
@@ -235,8 +237,9 @@ const EditorArena: FC<EditorArena> = ({
         <div id={id} className="relative flex flex-col w-full gap-2 items-center justify-start">
           <button
             className={joinStrings(
-              'group flex items-center justify-center hover:brightness-110 cursor-pointer pointer-events-auto w-32 h-8',
-              ratingIsNone && 'export-ignore',
+              'group relative flex items-center justify-center cursor-pointer pointer-events-auto w-32 h-8',
+              ratingIsNone && 'export-ignore input-tertiary rounded-sm',
+              !ratingIsNone && `benchmark-image-button ex-${rating.replaceAll('+', '')}-icon hover:scale-105`,
             )}
             onClick={() => {
               setRating(cycle(ratings, rating));
@@ -290,9 +293,19 @@ const EditorArena: FC<EditorArena> = ({
               <div className="flex flex-col">{tileDivs}</div>
             </div>
           </div>
-          <div className="flex flex-row gap-2 items-center justify-center mx-1">
-            <BenchmarkValue id={`${id}-0`} defaultAscension="Paragon 4" />
-            <BenchmarkValue id={`${id}-1`} />
+          <div
+            ref={containerRef}
+            className={joinStrings(
+              'flex flex-row gap-2 items-center justify-center mx-1',
+              values.every(value => !value) && 'export-ignore',
+            )}
+          >
+            <BenchmarkValue
+              id={`${id}-0`}
+              defaultAscension="Paragon 4"
+              callback={value => setValues(prev => [value, prev[1]])}
+            />
+            <BenchmarkValue id={`${id}-1`} callback={value => setValues(prev => [prev[0], value])} />
           </div>
         </div>
       </div>

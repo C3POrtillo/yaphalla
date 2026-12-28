@@ -542,7 +542,66 @@
   .natsu-fire {
     --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/misc/natsu/fire.png');
   }
-  .mode-icon::after {
+  .ex-0-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ex-weapon/card/0.png');
+  }
+  .ex-5-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ex-weapon/card/5.png');
+  }
+  .ex-10-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ex-weapon/card/10.png');
+  }
+  .ex-15-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ex-weapon/card/15.png');
+  }
+  .ex-20-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ex-weapon/card/20.png');
+  }
+  .ex-25-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ex-weapon/card/25.png');
+  }
+  .common-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/common.png');
+  }
+  .hard-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/hard.png');
+  }
+  .epic-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/epic.png');
+  }
+  .hell-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/hell.png');
+  }
+  .endless-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/endless.png');
+  }
+  .primal-lord-icon {
+    aspect-ratio: 116 / 105;
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/primal_lord.png');
+  }
+  .guild-supremacy-icon {
+    aspect-ratio: 27 / 29;
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/difficulty/guild_supremacy.png');
+  }
+  .common-icon, .hard-icon, .epic-icon, .hell-icon, .endless-icon {
+    aspect-ratio: 36 / 35;
+  }
+  .supreme-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ascension/icon/supreme_2B.png')
+  }
+  .paragon-1-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ascension/icon/paragon_1.png')
+  }
+  .paragon-2-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ascension/icon/paragon_2.png')
+  }
+  .paragon-3-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ascension/icon/paragon_3.png')
+  }
+  .paragon-4-icon {
+    --icon-mask: url('https://res.cloudinary.com/vvib7uec/image/upload/f_webp/q_auto:low/assets/images/ascension/icon/paragon_4.png')
+  }
+  .mode-icon::after, .benchmark-image-button::after{
     @apply absolute opacity-0 inset-0 pointer-events-none disabled:bg-none;
     content: "";
     mask-image: var(--icon-mask); 
@@ -552,7 +611,7 @@
     --webkit-transition: ease-in-out .1s;
     transition-propery: all;
   }
-  .mode-icon:hover::after {
+  .mode-icon:hover::after, .benchmark-image-button:hover::after {
     @apply bg-white opacity-20;
   }
   .ascension-icon {

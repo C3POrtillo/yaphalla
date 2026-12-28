@@ -10,9 +10,10 @@ interface IconDetail {
   src: string;
   size?: InputSizeTypes;
   className?: string;
+  aspectRatio?: string;
 }
 
-const IconDetail: FC<IconDetail> = ({ src, size = 'base', className }) => {
+const IconDetail: FC<IconDetail> = ({ src, size = 'base', className, aspectRatio = 'aspect-square' }) => {
   const formattedSrc = getDetailSrc(src);
   if (!formattedSrc) {
     return;
@@ -21,7 +22,8 @@ const IconDetail: FC<IconDetail> = ({ src, size = 'base', className }) => {
   return (
     <div
       className={joinStrings(
-        'aspect-square group relative flex justify-center items-center',
+        aspectRatio,
+        'group relative flex justify-center items-center',
         className || getDetailIconSize(size),
       )}
     >

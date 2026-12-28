@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 
 import type { FC } from 'react';
 
@@ -14,26 +14,61 @@ import { compareStrings, joinStrings, kebabCase } from '@/utils/utils';
 interface BenchmarkValue {
   id: string | number;
   defaultAscension?: Ascension;
+  callback?: (value: string) => void;
 }
 
-const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' }) => {
+const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+', callback }) => {
+  const [benchmark, setBenchmark] = useState<string>('');
+  const [name, setName] = useState<string>('');
+  const [resonance, setResonance] = useState<string>('240');
+  const [suffix, setSuffix] = useState<BenchmarkSuffixes>('M');
   const [difficulty, setDifficulty] = useState<Difficulties>('Endless');
   const difficulties = Difficulties.filter(data => data !== 'Ravaged Realm');
   const [ascension, setAscension] = useState<Ascension>(defaultAscension);
   const ascensions = Ascension.filter(data => data.includes('Paragon') || !compareStrings(data, 'Supreme+'));
-  const [suffix, setSuffix] = useState<BenchmarkSuffixes>('M');
-  const [value, setValue] = useState<string>('');
-  const [name, setName] = useState<string>('');
-  const [resonance, setResonance] = useState<string>('240');
   const buttonClasses =
-    'group flex items-center justify-center absolute hover:brightness-125 cursor-pointer pointer-events-auto z-10';
+    'benchmark-image-button group flex items-center justify-center absolute cursor-pointer pointer-events-auto z-10 hover:scale-105';
 
+  const storageData = useMemo(
+    () => ({
+      benchmark: { key: `value-${id}`, value: benchmark, set: setBenchmark },
+      name: { key: `name-${id}`, value: name, set: setName },
+      resonance: { key: `resonance-${id}`, value: resonance, set: setResonance },
+      suffix: { key: `suffix-${id}`, value: suffix, set: setSuffix },
+      difficulty: { key: `difficulty-${id}`, value: difficulty, set: setDifficulty },
+      ascension: { key: `ascension-${id}`, value: ascension, set: setAscension },
+    }),
+    [benchmark, name, resonance, suffix, difficulty, ascension, id],
+  );
+
+  useEffect(() => {
+    Object.values(storageData).forEach(({ key, set }) => {
+      const value = localStorage.getItem(key);
+      if (storageData) {
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        set(value === 'undefined' ? undefined : (value as any));
+      }
+    });
+  }, []);
+
+  useEffect(() => {
+    Object.values(storageData).forEach(({ key, value }) => {
+      localStorage.setItem(key, value);
+    });
+  }, [benchmark, name, resonance, suffix, difficulty, ascension]);
+
+  useEffect(() => {
+    callback?.(benchmark);
+  }, [benchmark]);
+
+  const difficultyClassName = `${difficulty.toLocaleLowerCase().replaceAll(' ', '-')}-icon`;
+  
   return (
-    <div className={joinStrings('flex flex-col gap-0.5', !value && 'export-ignore')}>
+    <div className={joinStrings('flex flex-col gap-0.5', !benchmark && 'export-ignore')}>
       <div className="flex flex-row items-center gap-2">
         <div className="relative flex flex-row items-center ml-4 mr-2 w-32">
           <button
-            className={joinStrings(buttonClasses, 'left-0 -translate-x-1/4 w-8')}
+            className={joinStrings(buttonClasses, 'left-0 -translate-x-1/4 w-8', difficultyClassName)}
             onClick={() => {
               setDifficulty(cycle(difficulties, difficulty));
             }}
@@ -46,7 +81,7 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
               setDifficulty(cycle(difficulties, difficulty, { reverse: true }));
             }}
           >
-            <IconDetail src={difficulty} className="w-full" />
+            <IconDetail src={difficulty} className={joinStrings('w-full', difficultyClassName)} aspectRatio="" />
             <Tooltip className="text-xs bottom-0 translate-y-full">
               <span>{difficulty}</span>
             </Tooltip>
@@ -55,7 +90,7 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
             className={joinStrings('flex flex-row px-5 ml-2 benchmark w-32 gap-1', ascension && kebabCase(ascension))}
           >
             <Text
-              id={`value-${id}`}
+              id={storageData.benchmark.key}
               className={joinStrings(
                 'font-afk-journey font-thin items-center justify-center pb-1 w-18 text-right placeholder:text-xs',
               )}
@@ -64,8 +99,8 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
               inputMode="numeric"
               pattern="[0-9]*"
               placeholder="Benchmark"
-              value={value}
-              setState={setValue}
+              value={benchmark}
+              setState={setBenchmark}
               variant="transparent"
               maxLength={7}
               hideLabel
@@ -88,7 +123,11 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
             </button>
           </div>
           <button
-            className={joinStrings(buttonClasses, 'right-0 translate-x-full')}
+            className={joinStrings(
+              buttonClasses,
+              'left-0 translate-x-[1000%]',
+              `${ascension.toLocaleLowerCase().replaceAll('+', '').replaceAll(' ', '-')}-icon`,
+            )}
             onClick={() => {
               setAscension(cycle(ascensions, ascension));
             }}
@@ -116,6 +155,7 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
           <IconDetail src="baseline_level" size="sm" />
           <span>Lvl.</span>
           <Text
+            id={storageData.resonance.key}
             className="text-xs flex w-full resonance !rounded-tl-none"
             label="Resonance"
             type="number"
@@ -131,7 +171,7 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+' 
         </div>
       </div>
       <Text
-        id={`name-${id}`}
+        id={storageData.name.key}
         className={joinStrings('ml-6 text-sm', !name && 'export-ignore')}
         label="Name"
         type="text"

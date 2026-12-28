@@ -13,7 +13,6 @@ interface SelectArenaPresetProps {
 
 const SelectArenaPreset: FC<SelectArenaPresetProps> = () => {
   const { preset, setPreset, setModalActive } = useFormation();
-  // const isPreset = preset !== undefined && preset !== 'Custom';
 
   return (
     <div

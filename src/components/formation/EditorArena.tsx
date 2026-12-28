@@ -50,7 +50,6 @@ const EditorArena: FC<EditorArena> = ({
 }) => {
   const {
     preset,
-    isPreset,
     tileData,
     currentTile,
     units,
@@ -98,7 +97,7 @@ const EditorArena: FC<EditorArena> = ({
 
   const formattedTiles = useMemo(
     () => processTileData(tileData, false, setFirstPlayerRow, setLastPlayerRow),
-    [preset, isPreset, tileData],
+    [preset, tileData],
   );
 
   const shouldOmitHex = (currentState: number, relativeIndex: number, tiles: TileData[]) => {

@@ -48,8 +48,6 @@ interface FormationContextType {
   setHideEmpty: Dispatch<SetStateAction<boolean>>;
   hideNumbers: boolean;
   setHideNumbers: Dispatch<SetStateAction<boolean>>;
-  isPreset: boolean;
-  setIsPreset: Dispatch<SetStateAction<boolean>>;
   currentArtifact: number | undefined;
   setCurrentArtifact: Dispatch<SetStateAction<number | undefined>>;
   isEditArena: boolean;
@@ -118,7 +116,6 @@ export const FormationProvider: FC<FormationProviderProps> = ({
   const [hideEmptyArtifact, setHideEmptyArtifact] = useState<boolean>(false);
   const [background, setBackground] = useState<boolean>(false);
   const [currentArtifact, setCurrentArtifact] = useState<number>();
-  const [isPreset, setIsPreset] = useState<boolean>(false);
   const [isEditArena, setEditArena] = useState<boolean>(false);
   const [playerFaction, setPlayerFaction] = useState<Talents>();
   const [enemyFaction, setHideEnemyFaction] = useState<Talents>();
@@ -614,8 +611,6 @@ export const FormationProvider: FC<FormationProviderProps> = ({
         setHideEmpty,
         hideNumbers,
         setHideNumbers,
-        isPreset,
-        setIsPreset,
         currentArtifact,
         setCurrentArtifact,
         isEditArena,

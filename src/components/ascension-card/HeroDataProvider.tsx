@@ -78,11 +78,14 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
         ascension: setAscension,
         exWeapon: setExWeapon,
       }).forEach(([key, set]) => {
-        const cookie = getCookie(`${exportId}-${key}`);
+        let cookie: string | number | boolean | undefined = getCookie(`${exportId}-${key}`);
 
         if (cookie) {
+          if (!compareStrings(cookie, 'undefined')) {
+            cookie = undefined;
+          }
           // eslint-disable-next-line @typescript-eslint/no-explicit-any
-          set(compareStrings(cookie, 'undefined') ? (cookie as any) : (undefined as any));
+          set(cookie as any);
         }
       });
 

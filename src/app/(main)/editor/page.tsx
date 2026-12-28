@@ -123,21 +123,17 @@ const Index: FC = () => {
         unique: setUnique,
         teamIndex: setTeamIndex,
       }).forEach(([key, set]) => {
-        const cookie = getCookie(`yapbuilder-${key}`);
+        let cookie: string | number | boolean | undefined = getCookie(`yapbuilder-${key}`);
         if (cookie) {
           if (!compareStrings(cookie, 'undefined')) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(undefined as any);
+            cookie = undefined;
           } else if (!compareStrings(key, 'unique')) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(!!Number(cookie) as any);
+            cookie = !!Number(cookie);
           } else if (cookie.match(/[0-9]+/)) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(Number(cookie) as any);
-          } else {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(cookie as any);
+            cookie = Number(cookie);
           }
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          set(cookie as any);
         }
       });
       setLoaded(true);

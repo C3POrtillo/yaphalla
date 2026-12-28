@@ -408,7 +408,7 @@ export const FormationProvider: FC<FormationProviderProps> = ({
 
   useEffect(() => {
     const loadCookies = async () => {
-      Object.entries({
+      const setters = {
         hideTalents: setHideTalents,
         hideEmpty: setHideEmpty,
         hideEnemy: setHideEnemy,
@@ -420,22 +420,17 @@ export const FormationProvider: FC<FormationProviderProps> = ({
         outline: setOutline,
         preset: setPreset,
         tileData: setTileData,
-      }).forEach(([key, set]) => {
-        const cookie = getCookie(`${id}-${key}`);
+      };
+      Object.entries(setters).forEach(([key, set]) => {
+        let cookie: string | number | boolean | undefined = getCookie(`${id}-${key}`);
         if (cookie) {
           if (!compareStrings(cookie, 'undefined')) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(undefined as any);
-            // } else if (!compareStrings(key, 'tileData')) {
-            //   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            //   set(atob(cookie).split(' ') as any);
+            cookie = undefined;
           } else if (cookie.match(/0|1/)) {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(!!Number(cookie) as any);
-          } else {
-            // eslint-disable-next-line @typescript-eslint/no-explicit-any
-            set(cookie as any);
+            cookie = !!Number(cookie);
           }
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          set(cookie as any);
         }
       });
       setLoaded(true);

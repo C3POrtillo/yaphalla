@@ -76,7 +76,7 @@ const Index: FC = () => {
           hasActiveBorder
           // disabled={isAscension}
         >
-          {`Team ${['A', 'B', 'C'][Math.floor(i / 5)] ?? ''}${(i % 5) + 1}`}
+          {`Team ${String.fromCharCode(65 + Math.floor(i / 5))}${(i % 5) + 1}`}
         </Button>
         {(i - 4) % 5 === 0 && i < maxTeams - 1 && (
           <hr key={`${i}-divider`} className="hidden h-full border-x-1 border-primary-750 2xl:block" />

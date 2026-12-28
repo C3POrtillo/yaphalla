@@ -44,7 +44,7 @@ const BenchmarkValue: FC<BenchmarkValue> = ({ id, defaultAscension = 'Supreme+',
   useEffect(() => {
     Object.values(storageData).forEach(({ key, set }) => {
       const value = localStorage.getItem(key);
-      if (storageData) {
+      if (value) {
         // eslint-disable-next-line @typescript-eslint/no-explicit-any
         set(value === 'undefined' ? undefined : (value as any));
       }

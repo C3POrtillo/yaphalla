@@ -9,13 +9,13 @@ import CachedAPIData from '@/utils/cachedAPIData';
 import { compareStrings } from '@/utils/utils';
 
 interface HeroDataProviderProps extends PropsWithChildren {
-  id: number;
+  id: number | string;
   hero: string;
   save?: boolean;
 }
 
 interface HeroDataContextType {
-  id: number;
+  id: number | string;
   hero: string;
   exportId: string;
   type: AscensionCardType;
@@ -59,7 +59,7 @@ export const HeroDataProvider: FC<HeroDataProviderProps> = ({ id, hero, children
 
     return ['None', ...charms];
   })();
-  const exportId = `${hero}-${id}`;
+  const exportId = `${id}-${hero}`;
 
   useEffect(() => {
     setExWeapon(forceExWeapon(exWeapon, ascension));

@@ -1,5 +1,5 @@
 'use-client';
-import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 
 import type { ArtifactFormationData, TileData, UnitFormationData } from '@/components/formation/types';
 import type { CommunityLogos } from '@/components/hex-tiles/types';
@@ -419,7 +419,6 @@ export const FormationProvider: FC<FormationProviderProps> = ({
         baseHex: setBaseHex,
         outline: setOutline,
         preset: setPreset,
-        tileData: setTileData,
       };
       Object.entries(setters).forEach(([key, set]) => {
         let cookie: string | number | boolean | undefined = getCookie(`${id}-${key}`);
@@ -455,7 +454,6 @@ export const FormationProvider: FC<FormationProviderProps> = ({
           baseHex,
           outline,
           preset,
-          // tileData: btoa(tileData.join(' ')),
         },
         id,
       ).forEach(cookie => {
@@ -475,7 +473,6 @@ export const FormationProvider: FC<FormationProviderProps> = ({
     baseHex,
     outline,
     preset,
-    tileData,
   ]);
 
   useEffect(() => {
@@ -575,6 +572,40 @@ export const FormationProvider: FC<FormationProviderProps> = ({
       return newUnits;
     });
   }, [playerFaction]);
+
+  const storageData = useMemo(
+    () => ({
+      title: { key: `title-${id}`, value: title, set: setTitle },
+      artifactData: { key: `artifacts-${id}`, value: artifactData, set: setArtifactData },
+      tileData: { key: `tiles-${id}`, value: tileData, set: setTileData },
+    }),
+    [title, artifactData, tileData, id],
+  );
+
+  useEffect(() => {
+    Object.values(storageData).forEach(({ key, value, set }) => {
+      const storedData = localStorage.getItem(key);
+      if (storedData) {
+        if (typeof value === 'string') {
+          // eslint-disable-next-line @typescript-eslint/no-explicit-any
+          set(storedData as any)
+        } else {
+          set(JSON.parse(storedData))
+        }
+      }
+    });
+  }, []);
+
+  useEffect(() =>{
+    Object.values(storageData).forEach(({ key, value }) => {
+      let convertedValue = value
+      if (typeof convertedValue !== 'string') {
+        convertedValue = JSON.stringify(value);
+      }
+
+      localStorage.setItem(key, convertedValue);
+    });
+  }, [title, artifactData, tileData])
 
   return (
     <FormationContext.Provider

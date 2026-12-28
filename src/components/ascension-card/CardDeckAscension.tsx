@@ -61,14 +61,14 @@ const CardDeckAscension: FC<CardDeckAscensionProps> = ({ units, hasLabel, label,
             const showCard = noFilter ? validSearch : withFilter;
 
             return (
-              <HeroDataProvider key={`${hero}-${i}`} id={i} hero={hero} save>
+              <HeroDataProvider key={`${hero}-${i}`} id={`invest-${i}`} hero={hero} save>
                 <CardAscension styleType={styleType} cardClassName={!showCard && 'hidden'} variant={variant} />
               </HeroDataProvider>
             );
           })}
         {isTeam &&
           Array.from(units, (hero, i) => (
-            <HeroDataProvider key={`${hero}-${i}`} id={i} hero={hero} save>
+            <HeroDataProvider key={`${hero}-${i}`} id={!hasLabel && label ? label : i} hero={hero} save>
               <CardAscension styleType={styleType} variant={variant} />
             </HeroDataProvider>
           ))}

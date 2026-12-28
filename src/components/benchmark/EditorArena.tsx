@@ -270,7 +270,7 @@ const EditorArena: FC<EditorArena> = ({
             placeholder="Title"
           />
           <div className="flex flex-row">
-            <CardDeckAscension units={benchmarkUnits} label="benchmark" variant="benchmark" />
+            <CardDeckAscension units={benchmarkUnits} label={id} variant="benchmark" />
             <div className="flex flex-row items-end relative ml-24">
               <div className="absolute flex flex-col w-min left-0 -translate-x-1 z-10">
                 {Array(1)
